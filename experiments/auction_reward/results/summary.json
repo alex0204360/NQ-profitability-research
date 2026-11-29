@@ -1,0 +1,276 @@
+{
+  "discovery40": {
+    "0": {
+      "original_trades": 394,
+      "decisions": 218,
+      "models": {
+        "pooled": {
+          "exits": 22,
+          "increment_usd": -134.0,
+          "margin_overrides": 191,
+          "mse": 4868.829180042166,
+          "without_three_best": -518.0,
+          "net": {
+            "3": 1500.5,
+            "6": 318.5,
+            "9": -863.5
+          }
+        },
+        "price": {
+          "exits": 43,
+          "increment_usd": -268.5,
+          "margin_overrides": 170,
+          "mse": 4870.673217640457,
+          "without_three_best": -765.5,
+          "net": {
+            "3": 1366.0,
+            "6": 184.0,
+            "9": -998.0
+          }
+        },
+        "joint": {
+          "exits": 42,
+          "increment_usd": -258.5,
+          "margin_overrides": 171,
+          "mse": 4870.734285432012,
+          "without_three_best": -755.5,
+          "net": {
+            "3": 1376.0,
+            "6": 194.0,
+            "9": -988.0
+          }
+        }
+      },
+      "paired": {
+        "mse_vs_zero": {
+          "value": 87.95303543201223,
+          "ci95": [
+            -51.06483646235019,
+            263.42038546509417
+          ]
+        },
+        "reward_vs_price": {
+          "value": 10.0,
+          "ci95": [
+            0.0,
+            30.0
+          ]
+        },
+        "reward_vs_pooled": {
+          "value": -124.5,
+          "ci95": [
+            -885.0,
+            688.5
+          ]
+        }
+      },
+      "always_exit_increment": -125.5
+    },
+    "1": {
+      "original_trades": 361,
+      "decisions": 181,
+      "models": {
+        "pooled": {
+          "exits": 0,
+          "increment_usd": 0.0,
+          "margin_overrides": 85,
+          "mse": 5684.521616468409,
+          "without_three_best": 0.0,
+          "net": {
+            "3": 759.5,
+            "6": -323.5,
+            "9": -1406.5
+          }
+        },
+        "price": {
+          "exits": 1,
+          "increment_usd": -50.0,
+          "margin_overrides": 91,
+          "mse": 5682.503481942777,
+          "without_three_best": -50.0,
+          "net": {
+            "3": 709.5,
+            "6": -373.5,
+            "9": -1456.5
+          }
+        },
+        "joint": {
+          "exits": 1,
+          "increment_usd": -50.0,
+          "margin_overrides": 91,
+          "mse": 5682.708237210429,
+          "without_three_best": -50.0,
+          "net": {
+            "3": 709.5,
+            "6": -373.5,
+            "9": -1456.5
+          }
+        }
+      },
+      "paired": {
+        "mse_vs_zero": {
+          "value": 53.73517091208525,
+          "ci95": [
+            -19.878186408294642,
+            168.28725417226948
+          ]
+        },
+        "reward_vs_price": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward_vs_pooled": {
+          "value": -50.0,
+          "ci95": [
+            -150.0,
+            0.0
+          ]
+        }
+      },
+      "always_exit_increment": 559.0
+    }
+  },
+  "external60": {
+    "0": {
+      "original_trades": 541,
+      "decisions": 272,
+      "models": {
+        "pooled": {
+          "exits": 39,
+          "increment_usd": -364.0,
+          "margin_overrides": 179,
+          "mse": 2688.7289747559917,
+          "without_three_best": -806.5,
+          "net": {
+            "3": -2562.0,
+            "6": -4185.0,
+            "9": -5808.0
+          }
+        },
+        "price": {
+          "exits": 45,
+          "increment_usd": -129.5,
+          "margin_overrides": 172,
+          "mse": 2687.269300990322,
+          "without_three_best": -572.0,
+          "net": {
+            "3": -2327.5,
+            "6": -3950.5,
+            "9": -5573.5
+          }
+        },
+        "joint": {
+          "exits": 47,
+          "increment_usd": -200.5,
+          "margin_overrides": 172,
+          "mse": 2687.3690577592884,
+          "without_three_best": -643.0,
+          "net": {
+            "3": -2398.5,
+            "6": -4021.5,
+            "9": -5644.5
+          }
+        }
+      },
+      "paired": {
+        "mse_vs_zero": {
+          "value": 1.1555926857587622,
+          "ci95": [
+            -50.32646217937828,
+            52.474593286894574
+          ]
+        },
+        "reward_vs_price": {
+          "value": -71.0,
+          "ci95": [
+            -468.0,
+            255.0
+          ]
+        },
+        "reward_vs_pooled": {
+          "value": 163.5,
+          "ci95": [
+            -117.0,
+            627.5
+          ]
+        }
+      },
+      "always_exit_increment": 133.5
+    },
+    "1": {
+      "original_trades": 509,
+      "decisions": 252,
+      "models": {
+        "pooled": {
+          "exits": 0,
+          "increment_usd": 0.0,
+          "margin_overrides": 151,
+          "mse": 2429.5620088387136,
+          "without_three_best": 0.0,
+          "net": {
+            "3": -1207.5,
+            "6": -2734.5,
+            "9": -4261.5
+          }
+        },
+        "price": {
+          "exits": 0,
+          "increment_usd": 0.0,
+          "margin_overrides": 147,
+          "mse": 2429.695985942908,
+          "without_three_best": 0.0,
+          "net": {
+            "3": -1207.5,
+            "6": -2734.5,
+            "9": -4261.5
+          }
+        },
+        "joint": {
+          "exits": 0,
+          "increment_usd": 0.0,
+          "margin_overrides": 145,
+          "mse": 2429.954680230698,
+          "without_three_best": 0.0,
+          "net": {
+            "3": -1207.5,
+            "6": -2734.5,
+            "9": -4261.5
+          }
+        }
+      },
+      "paired": {
+        "mse_vs_zero": {
+          "value": 11.361922294190219,
+          "ci95": [
+            -15.422623586016664,
+            38.12609378364377
+          ]
+        },
+        "reward_vs_price": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reward_vs_pooled": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "always_exit_increment": -67.0
+    }
+  },
+  "sha256": {
+    "hold_work/results/first-decisions.csv.gz": "546fca10f1056be1ff5db1528d568f5648f80f40879b587b6b374f92fa88f8d6",
+    "hold_work/results/activations.csv.gz": "ba531b958c53f5533742a880b8c001bc174702e0bc43ca8f948db3e50db828c3",
+    "capacity/results/scores.csv.gz": "3b053e5e565c79d919c77c5c7e1a6079376abffaa3ab6fa66ae333fd5ec80622",
+    "capacity/results/trades.csv.gz": "e964c29e9f44b90862113da0000904ce0f52df9e64d6db7d6f4497cbc46ca2c5"
+  }
+}

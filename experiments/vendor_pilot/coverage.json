@@ -1,0 +1,52 @@
+{
+  "contracts": {
+    "MNQ2022Z": {
+      "url": "https://portaradownloadersampledata.s3.amazonaws.com/1%20Minute/MNQ/MNQ2022Z.txt",
+      "bytes": 67601,
+      "md5": "2787d7df93221021764a27ee92bd4115",
+      "sha256": "6143d8cf5483df093a89a5fc0cc248b254cad2a92b5c4a9baee6b96c79b8e307",
+      "rows": 1000,
+      "coverage": {
+        "2022-12-06": {
+          "total_file_minutes": 867,
+          "cash_session_minutes": 387,
+          "first_cash_stamp": "2022-12-06T08:33:00-06:00",
+          "last_cash_stamp": "2022-12-06T14:59:00-06:00",
+          "complete": false
+        },
+        "2022-12-07": {
+          "total_file_minutes": 133,
+          "cash_session_minutes": 0,
+          "first_cash_stamp": null,
+          "last_cash_stamp": null,
+          "complete": false
+        }
+      }
+    },
+    "MNQ2023Z": {
+      "url": "https://portaradownloadersampledata.s3.amazonaws.com/1%20Minute/MNQ/MNQ2023Z.txt",
+      "bytes": 64935,
+      "md5": "3eb2164e2f2ffec695adb3e69786fe83",
+      "sha256": "c38430c0ff4ca2c9b86020f64ff9b11f2c7bfba532e1547d609cb2c816cbc34c",
+      "rows": 1000,
+      "coverage": {
+        "2023-12-14": {
+          "total_file_minutes": 510,
+          "cash_session_minutes": 54,
+          "first_cash_stamp": "2023-12-14T14:06:00-06:00",
+          "last_cash_stamp": "2023-12-14T14:59:00-06:00",
+          "complete": false
+        },
+        "2023-12-15": {
+          "total_file_minutes": 490,
+          "cash_session_minutes": 1,
+          "first_cash_stamp": "2023-12-15T11:18:00-06:00",
+          "last_cash_stamp": "2023-12-15T11:18:00-06:00",
+          "complete": false
+        }
+      }
+    }
+  },
+  "eligible_sessions": 0,
+  "issued_forecasts": 0
+}

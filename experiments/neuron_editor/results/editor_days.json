@@ -1,0 +1,3306 @@
+{
+  "discovery40": {
+    "2026-09-14": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": 0.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 0,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 0.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 0.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-09-15": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": 0.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 1,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 82.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 22.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-09-16": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -41.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -31.0,
+        "joint": 0.0
+      },
+      "prior_days": 2,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 46.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -15.5,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -18.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -31.0,
+        "joint": 0.0
+      }
+    },
+    "2026-09-17": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -235.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -235.5,
+        "joint": 0.0
+      },
+      "prior_days": 3,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -50.25,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -117.75,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -94.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -235.5,
+        "joint": 0.0
+      }
+    },
+    "2026-09-18": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -294.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -294.5,
+        "joint": 0.0
+      },
+      "prior_days": 4,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -124.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -191.5,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -153.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -294.5,
+        "joint": 0.0
+      }
+    },
+    "2026-09-21": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -203.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -294.5,
+        "joint": 0.0
+      },
+      "prior_days": 5,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -79.25,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -146.75,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -97.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -203.0,
+        "joint": 0.0
+      }
+    },
+    "2026-09-22": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -97.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -203.0,
+        "joint": 0.0
+      },
+      "prior_days": 6,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 191.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 124.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 61.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 68.0,
+        "joint": 0.0
+      }
+    },
+    "2026-09-23": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -85.5,
+        "pooled": 0.0,
+        "price": -60.0,
+        "unguarded": -227.0,
+        "joint": -60.0
+      },
+      "prior_days": 7,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 321.0,
+        "pooled": 0.0,
+        "price": -30.0,
+        "unguarded": 253.5,
+        "joint": -30.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 297.5,
+        "pooled": 0.0,
+        "price": -60.0,
+        "unguarded": 156.0,
+        "joint": -60.0
+      }
+    },
+    "2026-09-24": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -90.5,
+        "pooled": 0.0,
+        "price": -60.0,
+        "unguarded": -232.0,
+        "joint": -60.0
+      },
+      "prior_days": 8,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 254.5,
+        "pooled": 0.0,
+        "price": -30.0,
+        "unguarded": 187.0,
+        "joint": -30.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 216.5,
+        "pooled": 0.0,
+        "price": -60.0,
+        "unguarded": 151.0,
+        "joint": -60.0
+      }
+    },
+    "2026-09-25": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -30.0,
+        "pooled": 0.0,
+        "price": -60.0,
+        "unguarded": -23.5,
+        "joint": -60.0
+      },
+      "prior_days": 9,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 379.75,
+        "pooled": 0.0,
+        "price": -15.75,
+        "unguarded": 312.25,
+        "joint": -15.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 253.0,
+        "pooled": 0.0,
+        "price": -31.5,
+        "unguarded": 259.5,
+        "joint": -31.5
+      }
+    },
+    "2026-09-28": {
+      "selected": "unguarded",
+      "scores": {
+        "parent": 0.0,
+        "always": 253.0,
+        "pooled": 0.0,
+        "price": -31.5,
+        "unguarded": 259.5,
+        "joint": -31.5
+      },
+      "prior_days": 10,
+      "choices": {
+        "editor": "unguarded",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 759.5,
+        "pooled": 0.0,
+        "price": 115.0,
+        "unguarded": 692.0,
+        "joint": 120.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 600.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 607.0,
+        "joint": 0.0
+      }
+    },
+    "2026-09-29": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 523.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 523.0,
+        "joint": 0.0
+      },
+      "prior_days": 11,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 973.5,
+        "pooled": 79.0,
+        "price": 194.0,
+        "unguarded": 906.0,
+        "joint": 199.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 870.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 877.0,
+        "joint": 0.0
+      }
+    },
+    "2026-09-30": {
+      "selected": "unguarded",
+      "scores": {
+        "parent": 0.0,
+        "always": 585.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 592.0,
+        "joint": 0.0
+      },
+      "prior_days": 12,
+      "choices": {
+        "editor": "unguarded",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1110.0,
+        "pooled": 184.25,
+        "price": 299.25,
+        "unguarded": 1042.5,
+        "joint": 304.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 933.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 939.5,
+        "joint": 0.0
+      }
+    },
+    "2026-10-01": {
+      "selected": "unguarded",
+      "scores": {
+        "parent": 0.0,
+        "always": 443.5,
+        "pooled": 0.0,
+        "price": -50.0,
+        "unguarded": 450.0,
+        "joint": -50.0
+      },
+      "prior_days": 13,
+      "choices": {
+        "editor": "unguarded",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1034.25,
+        "pooled": 179.5,
+        "price": 269.5,
+        "unguarded": 966.75,
+        "joint": 274.5
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 791.0,
+        "pooled": 0.0,
+        "price": -50.0,
+        "unguarded": 797.5,
+        "joint": -50.0
+      }
+    },
+    "2026-10-02": {
+      "selected": "unguarded",
+      "scores": {
+        "parent": 0.0,
+        "always": 106.5,
+        "pooled": -344.5,
+        "price": -165.5,
+        "unguarded": 113.0,
+        "joint": -165.5
+      },
+      "prior_days": 14,
+      "choices": {
+        "editor": "unguarded",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 619.25,
+        "pooled": -67.0,
+        "price": 23.0,
+        "unguarded": 551.75,
+        "joint": 28.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 454.0,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": 460.5,
+        "joint": -50.0
+      }
+    },
+    "2026-10-05": {
+      "selected": "unguarded",
+      "scores": {
+        "parent": 0.0,
+        "always": 249.0,
+        "pooled": -344.5,
+        "price": -165.5,
+        "unguarded": 255.5,
+        "joint": -165.5
+      },
+      "prior_days": 15,
+      "choices": {
+        "editor": "unguarded",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 746.5,
+        "pooled": -67.0,
+        "price": 23.0,
+        "unguarded": 679.0,
+        "joint": 28.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 596.5,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": 603.0,
+        "joint": -50.0
+      }
+    },
+    "2026-10-06": {
+      "selected": "unguarded",
+      "scores": {
+        "parent": 0.0,
+        "always": 230.0,
+        "pooled": -344.5,
+        "price": -140.0,
+        "unguarded": 236.5,
+        "joint": -140.0
+      },
+      "prior_days": 16,
+      "choices": {
+        "editor": "unguarded",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 757.25,
+        "pooled": -67.0,
+        "price": 35.75,
+        "unguarded": 689.75,
+        "joint": 40.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 577.5,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": 584.0,
+        "joint": -50.0
+      }
+    },
+    "2026-10-07": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -71.5,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -65.0,
+        "joint": -257.0
+      },
+      "prior_days": 17,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 466.0,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": 398.5,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 276.0,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": 282.5,
+        "joint": -50.0
+      }
+    },
+    "2026-10-08": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 14.5,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -65.0,
+        "joint": -257.0
+      },
+      "prior_days": 18,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 566.25,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": 455.75,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 362.0,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": 282.5,
+        "joint": -50.0
+      }
+    },
+    "2026-10-09": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -461.0,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -540.5,
+        "joint": -257.0
+      },
+      "prior_days": 19,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 35.75,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": -74.75,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -113.5,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": -193.0,
+        "joint": -50.0
+      }
+    },
+    "2026-10-26": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -409.0,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -540.5,
+        "joint": -257.0
+      },
+      "prior_days": 20,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 153.25,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": 16.75,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -61.5,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": -193.0,
+        "joint": -50.0
+      }
+    },
+    "2026-10-27": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -367.0,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -540.5,
+        "joint": -257.0
+      },
+      "prior_days": 21,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 266.75,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": 109.25,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -19.5,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": -193.0,
+        "joint": -50.0
+      }
+    },
+    "2026-10-28": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -732.0,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -540.5,
+        "joint": -257.0
+      },
+      "prior_days": 22,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -65.0,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": -40.0,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -384.5,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": -193.0,
+        "joint": -50.0
+      }
+    },
+    "2026-10-29": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -665.0,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -540.5,
+        "joint": -257.0
+      },
+      "prior_days": 23,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 62.0,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": 53.5,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -317.5,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": -193.0,
+        "joint": -50.0
+      }
+    },
+    "2026-11-02": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -398.0,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -540.5,
+        "joint": -257.0
+      },
+      "prior_days": 24,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 249.5,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": 107.5,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -50.5,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": -193.0,
+        "joint": -50.0
+      }
+    },
+    "2026-11-03": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -489.5,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -540.5,
+        "joint": -257.0
+      },
+      "prior_days": 25,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 182.5,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": 86.25,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -142.0,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": -193.0,
+        "joint": -50.0
+      }
+    },
+    "2026-11-04": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -373.5,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -540.5,
+        "joint": -257.0
+      },
+      "prior_days": 26,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 292.25,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": 138.0,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -26.0,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": -193.0,
+        "joint": -50.0
+      }
+    },
+    "2026-11-05": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -302.0,
+        "pooled": -344.5,
+        "price": -257.0,
+        "unguarded": -469.0,
+        "joint": -257.0
+      },
+      "prior_days": 27,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 352.25,
+        "pooled": -67.0,
+        "price": -22.75,
+        "unguarded": 198.0,
+        "joint": -17.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 45.5,
+        "pooled": -134.0,
+        "price": -50.0,
+        "unguarded": -121.5,
+        "joint": -50.0
+      }
+    },
+    "2026-11-06": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -190.5,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -332.0,
+        "joint": -530.0
+      },
+      "prior_days": 28,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 326.0,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": 171.75,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 221.5,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": 80.0,
+        "joint": -258.5
+      }
+    },
+    "2026-11-09": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -586.0,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -727.5,
+        "joint": -530.0
+      },
+      "prior_days": 29,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -0.25,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -154.5,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -174.0,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -315.5,
+        "joint": -258.5
+      }
+    },
+    "2026-11-10": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -694.0,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -835.5,
+        "joint": -530.0
+      },
+      "prior_days": 30,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -182.5,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -336.75,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -282.0,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -423.5,
+        "joint": -258.5
+      }
+    },
+    "2026-11-11": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -1490.5,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -1632.0,
+        "joint": -530.0
+      },
+      "prior_days": 31,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -878.75,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -1048.75,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -1078.5,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -1220.0,
+        "joint": -258.5
+      }
+    },
+    "2026-11-12": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -1417.0,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -1558.5,
+        "joint": -530.0
+      },
+      "prior_days": 32,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -862.25,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -1012.0,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -1005.0,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -1146.5,
+        "joint": -258.5
+      }
+    },
+    "2026-11-13": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -1589.5,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -1731.0,
+        "joint": -530.0
+      },
+      "prior_days": 33,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -1045.5,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -1098.25,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -1177.5,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -1319.0,
+        "joint": -258.5
+      }
+    },
+    "2026-11-16": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -1575.0,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -1716.5,
+        "joint": -530.0
+      },
+      "prior_days": 34,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -1081.75,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -1091.0,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -1163.0,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -1304.5,
+        "joint": -258.5
+      }
+    },
+    "2026-11-17": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -1566.5,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -1708.0,
+        "joint": -530.0
+      },
+      "prior_days": 35,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -1081.5,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -1086.75,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -1154.5,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -1296.0,
+        "joint": -258.5
+      }
+    },
+    "2026-11-18": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -1873.5,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -2015.0,
+        "joint": -530.0
+      },
+      "prior_days": 36,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -1265.0,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -1240.25,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -1461.5,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -1603.0,
+        "joint": -258.5
+      }
+    },
+    "2026-11-19": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -1510.5,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -1652.0,
+        "joint": -530.0
+      },
+      "prior_days": 37,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -892.5,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -1058.75,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -1098.5,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -1240.0,
+        "joint": -258.5
+      }
+    },
+    "2026-11-20": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -1098.5,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -1262.5,
+        "joint": -530.0
+      },
+      "prior_days": 38,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -266.0,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -790.5,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -562.0,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -877.5,
+        "joint": -258.5
+      }
+    },
+    "2026-11-25": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -1538.0,
+        "pooled": -344.5,
+        "price": -530.0,
+        "unguarded": -1679.5,
+        "joint": -530.0
+      },
+      "prior_days": 39,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -709.75,
+        "pooled": -67.0,
+        "price": -159.25,
+        "unguarded": -1010.25,
+        "joint": -154.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -1001.5,
+        "pooled": -134.0,
+        "price": -268.5,
+        "unguarded": -1143.0,
+        "joint": -258.5
+      }
+    }
+  },
+  "external60": {
+    "2026-01-20": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": 0.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 0,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 0.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 0.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-01-21": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -89.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 1,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -76.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -89.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-01-22": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -310.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 2,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -273.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -310.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-01-23": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -421.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 3,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -393.75,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -421.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-01-26": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -421.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 4,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -211.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -256.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-01-27": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -386.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 5,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -169.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -221.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-01-28": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -407.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 6,
+      "choices": {
+        "editor": "parent",
+        "raw": "parent",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": -191.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -242.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-01-29": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -242.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "prior_days": 7,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 48.75,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -33.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 0.0,
+        "joint": 0.0
+      }
+    },
+    "2026-01-30": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -261.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -47.5,
+        "joint": 0.0
+      },
+      "prior_days": 8,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 15.75,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -0.75,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -52.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -47.5,
+        "joint": 0.0
+      }
+    },
+    "2026-02-02": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -236.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -47.5,
+        "joint": 0.0
+      },
+      "prior_days": 9,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 253.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 224.25,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -27.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 46.0,
+        "joint": 0.0
+      }
+    },
+    "2026-02-03": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -367.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": -51.5,
+        "joint": 0.0
+      },
+      "prior_days": 10,
+      "choices": {
+        "editor": "parent",
+        "raw": "unguarded",
+        "worst_delay": "unguarded"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 185.75,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 233.25,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -158.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 68.0,
+        "joint": 0.0
+      }
+    },
+    "2026-02-04": {
+      "selected": "unguarded",
+      "scores": {
+        "parent": 0.0,
+        "always": -158.0,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 22.0,
+        "joint": 0.0
+      },
+      "prior_days": 11,
+      "choices": {
+        "editor": "unguarded",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 528.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 423.75,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 146.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 68.0,
+        "joint": 0.0
+      }
+    },
+    "2026-02-05": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 146.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 68.0,
+        "joint": 0.0
+      },
+      "prior_days": 12,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 918.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 742.5,
+        "joint": 0.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 525.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 304.5,
+        "joint": 0.0
+      }
+    },
+    "2026-02-06": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 398.0,
+        "pooled": 0.0,
+        "price": -143.5,
+        "unguarded": 304.5,
+        "joint": -58.5
+      },
+      "prior_days": 13,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1061.0,
+        "pooled": 0.0,
+        "price": -71.75,
+        "unguarded": 885.0,
+        "joint": -29.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 777.0,
+        "pooled": 0.0,
+        "price": -143.5,
+        "unguarded": 556.0,
+        "joint": -58.5
+      }
+    },
+    "2026-02-09": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 165.5,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 72.0,
+        "joint": -235.0
+      },
+      "prior_days": 14,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 856.5,
+        "pooled": -88.25,
+        "price": -160.0,
+        "unguarded": 680.5,
+        "joint": -117.5
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 544.5,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 323.5,
+        "joint": -235.0
+      }
+    },
+    "2026-02-10": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 263.0,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 169.5,
+        "joint": -235.0
+      },
+      "prior_days": 15,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 966.0,
+        "pooled": -88.25,
+        "price": -160.0,
+        "unguarded": 790.0,
+        "joint": -117.5
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 642.0,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 421.0,
+        "joint": -235.0
+      }
+    },
+    "2026-02-11": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 199.5,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 106.0,
+        "joint": -235.0
+      },
+      "prior_days": 16,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 921.25,
+        "pooled": -88.25,
+        "price": -160.0,
+        "unguarded": 745.25,
+        "joint": -117.5
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 578.5,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 357.5,
+        "joint": -235.0
+      }
+    },
+    "2026-02-12": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 519.0,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 357.5,
+        "joint": -235.0
+      },
+      "prior_days": 17,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1226.75,
+        "pooled": -88.25,
+        "price": -160.0,
+        "unguarded": 1050.75,
+        "joint": -117.5
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 898.0,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 677.0,
+        "joint": -235.0
+      }
+    },
+    "2026-02-13": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 565.5,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 404.0,
+        "joint": -235.0
+      },
+      "prior_days": 18,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1171.75,
+        "pooled": -88.25,
+        "price": -120.75,
+        "unguarded": 995.75,
+        "joint": -78.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 944.5,
+        "pooled": -176.5,
+        "price": -241.5,
+        "unguarded": 723.5,
+        "joint": -156.5
+      }
+    },
+    "2026-02-17": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 611.0,
+        "pooled": -176.5,
+        "price": -320.0,
+        "unguarded": 449.5,
+        "joint": -235.0
+      },
+      "prior_days": 19,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1280.5,
+        "pooled": -88.25,
+        "price": -120.75,
+        "unguarded": 1104.5,
+        "joint": -78.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 990.0,
+        "pooled": -176.5,
+        "price": -241.5,
+        "unguarded": 769.0,
+        "joint": -156.5
+      }
+    },
+    "2026-02-18": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 784.0,
+        "pooled": -176.5,
+        "price": -241.5,
+        "unguarded": 622.5,
+        "joint": -156.5
+      },
+      "prior_days": 20,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1492.25,
+        "pooled": -88.25,
+        "price": -49.0,
+        "unguarded": 1316.25,
+        "joint": -6.5
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1163.0,
+        "pooled": -176.5,
+        "price": -98.0,
+        "unguarded": 942.0,
+        "joint": -13.0
+      }
+    },
+    "2026-02-19": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 764.0,
+        "pooled": -176.5,
+        "price": -241.0,
+        "unguarded": 602.5,
+        "joint": -156.0
+      },
+      "prior_days": 21,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1482.5,
+        "pooled": -88.0,
+        "price": -48.75,
+        "unguarded": 1306.5,
+        "joint": -6.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1143.0,
+        "pooled": -176.0,
+        "price": -97.5,
+        "unguarded": 922.0,
+        "joint": -12.5
+      }
+    },
+    "2026-02-20": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 1001.5,
+        "pooled": -176.0,
+        "price": -97.5,
+        "unguarded": 840.0,
+        "joint": -12.5
+      },
+      "prior_days": 22,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1691.0,
+        "pooled": 1.75,
+        "price": 41.0,
+        "unguarded": 1515.0,
+        "joint": 83.5
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1380.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 1159.5,
+        "joint": 0.0
+      }
+    },
+    "2026-02-23": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 1225.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 1064.0,
+        "joint": 0.0
+      },
+      "prior_days": 23,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1952.0,
+        "pooled": 150.75,
+        "price": 190.0,
+        "unguarded": 1776.0,
+        "joint": 232.5
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1604.5,
+        "pooled": 0.0,
+        "price": 0.0,
+        "unguarded": 1383.5,
+        "joint": 0.0
+      }
+    },
+    "2026-02-24": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 975.0,
+        "pooled": -329.5,
+        "price": -251.0,
+        "unguarded": 813.5,
+        "joint": -166.0
+      },
+      "prior_days": 24,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1660.25,
+        "pooled": -15.75,
+        "price": 23.5,
+        "unguarded": 1484.25,
+        "joint": 66.0
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1354.0,
+        "pooled": -31.5,
+        "price": 0.0,
+        "unguarded": 1133.0,
+        "joint": 0.0
+      }
+    },
+    "2026-02-25": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 933.0,
+        "pooled": -320.0,
+        "price": -241.5,
+        "unguarded": 771.5,
+        "joint": -156.5
+      },
+      "prior_days": 25,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1644.0,
+        "pooled": -11.0,
+        "price": 28.25,
+        "unguarded": 1468.0,
+        "joint": 70.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1312.0,
+        "pooled": -22.0,
+        "price": 0.0,
+        "unguarded": 1091.0,
+        "joint": 0.0
+      }
+    },
+    "2026-02-26": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 963.5,
+        "pooled": -324.0,
+        "price": -245.5,
+        "unguarded": 802.0,
+        "joint": -160.5
+      },
+      "prior_days": 26,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1657.25,
+        "pooled": -13.0,
+        "price": 26.25,
+        "unguarded": 1481.25,
+        "joint": 68.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1342.5,
+        "pooled": -26.0,
+        "price": 0.0,
+        "unguarded": 1121.5,
+        "joint": 0.0
+      }
+    },
+    "2026-02-27": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 953.5,
+        "pooled": -491.0,
+        "price": -412.5,
+        "unguarded": 792.0,
+        "joint": -327.5
+      },
+      "prior_days": 27,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1568.75,
+        "pooled": -96.5,
+        "price": -57.25,
+        "unguarded": 1392.75,
+        "joint": -14.75
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1332.5,
+        "pooled": -193.0,
+        "price": -114.5,
+        "unguarded": 1111.5,
+        "joint": -29.5
+      }
+    },
+    "2026-03-02": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 734.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 572.5,
+        "joint": -498.5
+      },
+      "prior_days": 28,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1373.5,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 1197.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1113.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 892.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-03": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 653.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 491.5,
+        "joint": -498.5
+      },
+      "prior_days": 29,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1241.5,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 1065.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1032.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 811.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-04": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 614.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 453.0,
+        "joint": -498.5
+      },
+      "prior_days": 30,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1167.5,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 991.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 993.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 772.5,
+        "joint": -200.5
+      }
+    },
+    "2026-03-05": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 533.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 372.0,
+        "joint": -498.5
+      },
+      "prior_days": 31,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1091.5,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 915.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 912.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 691.5,
+        "joint": -200.5
+      }
+    },
+    "2026-03-06": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 106.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -55.5,
+        "joint": -498.5
+      },
+      "prior_days": 32,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 698.5,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 522.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 485.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 264.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-09": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 12.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -55.5,
+        "joint": -498.5
+      },
+      "prior_days": 33,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 626.0,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 497.0,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 391.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 264.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-10": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 62.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -55.5,
+        "joint": -498.5
+      },
+      "prior_days": 34,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 697.0,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 543.0,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 441.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 264.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-11": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 441.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -55.5,
+        "joint": -498.5
+      },
+      "prior_days": 35,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1087.0,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 726.75,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 853.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 264.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-12": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 198.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -298.5,
+        "joint": -498.5
+      },
+      "prior_days": 36,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 851.25,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 491.0,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 610.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 21.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-13": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 241.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -255.5,
+        "joint": -498.5
+      },
+      "prior_days": 37,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 944.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 584.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 653.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 64.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-16": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 547.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 51.0,
+        "joint": -498.5
+      },
+      "prior_days": 38,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1167.5,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 807.25,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 960.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 370.5,
+        "joint": -200.5
+      }
+    },
+    "2026-03-17": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 718.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 222.0,
+        "joint": -498.5
+      },
+      "prior_days": 39,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1275.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 915.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1131.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 541.5,
+        "joint": -200.5
+      }
+    },
+    "2026-03-18": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 693.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 197.0,
+        "joint": -498.5
+      },
+      "prior_days": 40,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1291.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 931.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1106.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 516.5,
+        "joint": -200.5
+      }
+    },
+    "2026-03-19": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 589.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 92.5,
+        "joint": -498.5
+      },
+      "prior_days": 41,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1215.0,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 854.75,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1001.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 412.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-20": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 804.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 308.0,
+        "joint": -498.5
+      },
+      "prior_days": 42,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1520.25,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 1160.0,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1217.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 627.5,
+        "joint": -200.5
+      }
+    },
+    "2026-03-23": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 796.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 299.5,
+        "joint": -498.5
+      },
+      "prior_days": 43,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1497.0,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 1136.75,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1208.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 619.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-24": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 536.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 40.0,
+        "joint": -498.5
+      },
+      "prior_days": 44,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1222.25,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 862.0,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 949.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 359.5,
+        "joint": -200.5
+      }
+    },
+    "2026-03-25": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 684.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": 187.5,
+        "joint": -498.5
+      },
+      "prior_days": 45,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1399.0,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 1038.75,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 1096.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 507.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-26": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 449.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -47.5,
+        "joint": -498.5
+      },
+      "prior_days": 46,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 1085.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 725.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 861.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 272.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-27": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 341.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -155.5,
+        "joint": -498.5
+      },
+      "prior_days": 47,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 969.5,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 609.25,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 753.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 164.0,
+        "joint": -200.5
+      }
+    },
+    "2026-03-30": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 285.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -211.0,
+        "joint": -498.5
+      },
+      "prior_days": 48,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 947.25,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 587.0,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 698.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": 108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-03-31": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 68.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 49,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 735.0,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 374.75,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 481.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-01": {
+      "selected": "always",
+      "scores": {
+        "parent": 0.0,
+        "always": 63.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 50,
+      "choices": {
+        "editor": "always",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 774.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 417.25,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 475.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-02": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -163.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 51,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 570.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 326.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 249.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-06": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -559.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 52,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 192.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 146.25,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -146.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-07": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -585.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 53,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "parent"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 110.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 77.25,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": -172.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-08": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -172.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 54,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 900.0,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 307.25,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 770.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-09": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -401.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 55,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 681.0,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 202.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 542.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-10": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -552.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 56,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 589.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 182.25,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 391.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-13": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -794.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 57,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 380.5,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 213.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 148.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-14": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -875.0,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 58,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 292.75,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 213.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 68.0,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    },
+    "2026-04-15": {
+      "selected": "parent",
+      "scores": {
+        "parent": 0.0,
+        "always": -834.5,
+        "pooled": -662.0,
+        "price": -427.5,
+        "unguarded": -428.0,
+        "joint": -498.5
+      },
+      "prior_days": 59,
+      "choices": {
+        "editor": "parent",
+        "raw": "always",
+        "worst_delay": "always"
+      },
+      "raw_scores": {
+        "parent": 0.0,
+        "always": 284.5,
+        "pooled": -182.0,
+        "price": -64.75,
+        "unguarded": 213.5,
+        "joint": -100.25
+      },
+      "worst_delay_scores": {
+        "parent": 0.0,
+        "always": 108.5,
+        "pooled": -364.0,
+        "price": -129.5,
+        "unguarded": -108.5,
+        "joint": -200.5
+      }
+    }
+  }
+}

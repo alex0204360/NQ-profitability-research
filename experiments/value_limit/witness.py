@@ -37,7 +37,7 @@ def replay(move):
     assert row.direction==1 and row.discretionary
     assert row.original_exit_time.strftime("%H:%M")=="15:55" and row.next_executable_time==u
     assert z.at[t,"reservoir"]>0 and z.at[t,"reservoir"]/z.at[t,"scale"]<=z.at[t,"stock"]
-    return dict(move_pts=move,original_exit_reason=str(trades.iloc[-1].reason),
+    return dict(move_pts=move,minutes_to_parent_exit=(row.original_exit_time-row.next_executable_time).total_seconds()/60,original_exit_reason=str(trades.iloc[-1].reason),
         original_side=str(row.side),start_forecast=float(z.at[t,"reservoir"]),
         start_stock=float(z.at[t,"stock"]),signed_hold_pts=float(row.original_exit_price-row.next_executable_price),
         next_forecast=float(z.at[u,"reservoir"]),next_stock=float(z.at[u,"stock"]),
@@ -58,6 +58,7 @@ def witness():
         for key in ("start_forecast","start_stock","next_forecast","next_stock","next_charge","flip"):
             assert a[key]==b[key]
         assert a["original_exit_reason"]==b["original_exit_reason"]=="time"
+        assert a["minutes_to_parent_exit"]==b["minutes_to_parent_exit"]==1
     assert cases["A"]["adverse_tail"]==cases["B"]["adverse_tail"]==[.5]*17
     assert [x["expected_signed_hold_pts"] for x in cases.values()]==[-8.,8.]
     return cases

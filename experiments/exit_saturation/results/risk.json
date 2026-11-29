@@ -1,0 +1,1997 @@
+{
+  "inputs_sha256": {
+    "exit_saturation/results/decisions.csv.gz": "d090f61cfb2b26586d0211f5eecd8f57654feb09b954b3b0f45d6a8969dd96a1",
+    "capacity/results/trades.csv.gz": "e964c29e9f44b90862113da0000904ce0f52df9e64d6db7d6f4497cbc46ca2c5",
+    "capacity/results/scores.csv.gz": "3b053e5e565c79d919c77c5c7e1a6079376abffaa3ab6fa66ae333fd5ec80622"
+  },
+  "results": {
+    "discovery40": {
+      "0": {
+        "original_trades": 394,
+        "decision_rows": 355,
+        "extension_overlap_check": {
+          "checked": 355,
+          "exceptions": []
+        },
+        "policies": {
+          "original": {
+            "changed_trades": 0,
+            "gross_improvement_usd": 0.0,
+            "without_three_largest_savings_usd": 0.0,
+            "top_three_savings_usd": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 163,
+                "original_losers": 228,
+                "original_breakeven": 3,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "6": {
+                "original_winners": 157,
+                "original_losers": 237,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "9": {
+                "original_winners": 153,
+                "original_losers": 241,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 1634.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 1954.5,
+                "intrabar_drawdown_lower": 1985.0,
+                "intrabar_drawdown_upper": 1985.0,
+                "marked_budget_margin": -454.5,
+                "intrabar_upper_budget_margin": -485.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": 452.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 2600.0,
+                "intrabar_drawdown_lower": 2648.0,
+                "intrabar_drawdown_upper": 2648.0,
+                "marked_budget_margin": -1100.0,
+                "intrabar_upper_budget_margin": -1148.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -729.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 3311.0,
+                "intrabar_drawdown_lower": 3359.0,
+                "intrabar_drawdown_upper": 3359.0,
+                "marked_budget_margin": -1811.0,
+                "intrabar_upper_budget_margin": -1859.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "zero": {
+            "changed_trades": 0,
+            "gross_improvement_usd": 0.0,
+            "without_three_largest_savings_usd": 0.0,
+            "top_three_savings_usd": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 163,
+                "original_losers": 228,
+                "original_breakeven": 3,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "6": {
+                "original_winners": 157,
+                "original_losers": 237,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "9": {
+                "original_winners": 153,
+                "original_losers": 241,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 1634.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 1954.5,
+                "intrabar_drawdown_lower": 1985.0,
+                "intrabar_drawdown_upper": 1985.0,
+                "marked_budget_margin": -454.5,
+                "intrabar_upper_budget_margin": -485.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": 452.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 2600.0,
+                "intrabar_drawdown_lower": 2648.0,
+                "intrabar_drawdown_upper": 2648.0,
+                "marked_budget_margin": -1100.0,
+                "intrabar_upper_budget_margin": -1148.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -729.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 3311.0,
+                "intrabar_drawdown_lower": 3359.0,
+                "intrabar_drawdown_upper": 3359.0,
+                "marked_budget_margin": -1811.0,
+                "intrabar_upper_budget_margin": -1859.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "pooled": {
+            "changed_trades": 58,
+            "gross_improvement_usd": -137.5,
+            "without_three_largest_savings_usd": -210.5,
+            "top_three_savings_usd": [
+              28.0,
+              26.5,
+              18.5
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 163,
+                "original_losers": 228,
+                "original_breakeven": 3,
+                "winner_net_change_usd": 51.5,
+                "loser_net_change_usd": -183.0,
+                "breakeven_net_change_usd": -6.0,
+                "winner_gains_added_usd": 160.0,
+                "winner_gains_surrendered_usd": 108.5,
+                "loser_losses_saved_usd": 69.0,
+                "loser_losses_added_usd": 252.0
+              },
+              "6": {
+                "original_winners": 157,
+                "original_losers": 237,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 42.5,
+                "loser_net_change_usd": -180.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 151.0,
+                "winner_gains_surrendered_usd": 108.5,
+                "loser_losses_saved_usd": 78.0,
+                "loser_losses_added_usd": 258.0
+              },
+              "9": {
+                "original_winners": 153,
+                "original_losers": 241,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 27.5,
+                "loser_net_change_usd": -165.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 136.0,
+                "winner_gains_surrendered_usd": 108.5,
+                "loser_losses_saved_usd": 93.0,
+                "loser_losses_added_usd": 258.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 1497.0,
+                "net_increment_vs_original_usd": -137.5,
+                "marked_drawdown": 2086.0,
+                "intrabar_drawdown_lower": 2116.5,
+                "intrabar_drawdown_upper": 2116.5,
+                "marked_budget_margin": -586.0,
+                "intrabar_upper_budget_margin": -616.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": 315.0,
+                "net_increment_vs_original_usd": -137.5,
+                "marked_drawdown": 2731.5,
+                "intrabar_drawdown_lower": 2779.5,
+                "intrabar_drawdown_upper": 2779.5,
+                "marked_budget_margin": -1231.5,
+                "intrabar_upper_budget_margin": -1279.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -867.0,
+                "net_increment_vs_original_usd": -137.5,
+                "marked_drawdown": 3442.5,
+                "intrabar_drawdown_lower": 3490.5,
+                "intrabar_drawdown_upper": 3490.5,
+                "marked_budget_margin": -1942.5,
+                "intrabar_upper_budget_margin": -1990.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "clipped": {
+            "changed_trades": 67,
+            "gross_improvement_usd": 193.5,
+            "without_three_largest_savings_usd": -12.0,
+            "top_three_savings_usd": [
+              94.5,
+              60.0,
+              51.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 163,
+                "original_losers": 228,
+                "original_breakeven": 3,
+                "winner_net_change_usd": 344.5,
+                "loser_net_change_usd": -145.0,
+                "breakeven_net_change_usd": -6.0,
+                "winner_gains_added_usd": 453.0,
+                "winner_gains_surrendered_usd": 108.5,
+                "loser_losses_saved_usd": 107.0,
+                "loser_losses_added_usd": 252.0
+              },
+              "6": {
+                "original_winners": 157,
+                "original_losers": 237,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 335.5,
+                "loser_net_change_usd": -142.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 444.0,
+                "winner_gains_surrendered_usd": 108.5,
+                "loser_losses_saved_usd": 116.0,
+                "loser_losses_added_usd": 258.0
+              },
+              "9": {
+                "original_winners": 153,
+                "original_losers": 241,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 320.5,
+                "loser_net_change_usd": -127.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 429.0,
+                "winner_gains_surrendered_usd": 108.5,
+                "loser_losses_saved_usd": 131.0,
+                "loser_losses_added_usd": 258.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 1828.0,
+                "net_increment_vs_original_usd": 193.5,
+                "marked_drawdown": 2086.0,
+                "intrabar_drawdown_lower": 2116.5,
+                "intrabar_drawdown_upper": 2116.5,
+                "marked_budget_margin": -586.0,
+                "intrabar_upper_budget_margin": -616.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": 646.0,
+                "net_increment_vs_original_usd": 193.5,
+                "marked_drawdown": 2731.5,
+                "intrabar_drawdown_lower": 2779.5,
+                "intrabar_drawdown_upper": 2779.5,
+                "marked_budget_margin": -1231.5,
+                "intrabar_upper_budget_margin": -1279.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -536.0,
+                "net_increment_vs_original_usd": 193.5,
+                "marked_drawdown": 3442.5,
+                "intrabar_drawdown_lower": 3490.5,
+                "intrabar_drawdown_upper": 3490.5,
+                "marked_budget_margin": -1942.5,
+                "intrabar_upper_budget_margin": -1990.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "tail": {
+            "changed_trades": 66,
+            "gross_improvement_usd": 204.5,
+            "without_three_largest_savings_usd": -1.0,
+            "top_three_savings_usd": [
+              94.5,
+              60.0,
+              51.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 163,
+                "original_losers": 228,
+                "original_breakeven": 3,
+                "winner_net_change_usd": 344.5,
+                "loser_net_change_usd": -134.0,
+                "breakeven_net_change_usd": -6.0,
+                "winner_gains_added_usd": 453.0,
+                "winner_gains_surrendered_usd": 108.5,
+                "loser_losses_saved_usd": 107.0,
+                "loser_losses_added_usd": 241.0
+              },
+              "6": {
+                "original_winners": 157,
+                "original_losers": 237,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 335.5,
+                "loser_net_change_usd": -131.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 444.0,
+                "winner_gains_surrendered_usd": 108.5,
+                "loser_losses_saved_usd": 116.0,
+                "loser_losses_added_usd": 247.0
+              },
+              "9": {
+                "original_winners": 153,
+                "original_losers": 241,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 320.5,
+                "loser_net_change_usd": -116.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 429.0,
+                "winner_gains_surrendered_usd": 108.5,
+                "loser_losses_saved_usd": 131.0,
+                "loser_losses_added_usd": 247.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 1839.0,
+                "net_increment_vs_original_usd": 204.5,
+                "marked_drawdown": 2075.0,
+                "intrabar_drawdown_lower": 2105.5,
+                "intrabar_drawdown_upper": 2105.5,
+                "marked_budget_margin": -575.0,
+                "intrabar_upper_budget_margin": -605.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": 657.0,
+                "net_increment_vs_original_usd": 204.5,
+                "marked_drawdown": 2720.5,
+                "intrabar_drawdown_lower": 2768.5,
+                "intrabar_drawdown_upper": 2768.5,
+                "marked_budget_margin": -1220.5,
+                "intrabar_upper_budget_margin": -1268.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -525.0,
+                "net_increment_vs_original_usd": 204.5,
+                "marked_drawdown": 3431.5,
+                "intrabar_drawdown_lower": 3479.5,
+                "intrabar_drawdown_upper": 3479.5,
+                "marked_budget_margin": -1931.5,
+                "intrabar_upper_budget_margin": -1979.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "always": {
+            "changed_trades": 349,
+            "gross_improvement_usd": -89.0,
+            "without_three_largest_savings_usd": -375.0,
+            "top_three_savings_usd": [
+              97.5,
+              94.5,
+              94.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 163,
+                "original_losers": 228,
+                "original_breakeven": 3,
+                "winner_net_change_usd": 508.0,
+                "loser_net_change_usd": -550.0,
+                "breakeven_net_change_usd": -47.0,
+                "winner_gains_added_usd": 1680.0,
+                "winner_gains_surrendered_usd": 1172.0,
+                "loser_losses_saved_usd": 1773.5,
+                "loser_losses_added_usd": 2323.5
+              },
+              "6": {
+                "original_winners": 157,
+                "original_losers": 237,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 485.0,
+                "loser_net_change_usd": -574.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1651.5,
+                "winner_gains_surrendered_usd": 1166.5,
+                "loser_losses_saved_usd": 1802.0,
+                "loser_losses_added_usd": 2376.0
+              },
+              "9": {
+                "original_winners": 153,
+                "original_losers": 241,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 468.0,
+                "loser_net_change_usd": -557.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1623.5,
+                "winner_gains_surrendered_usd": 1155.5,
+                "loser_losses_saved_usd": 1830.0,
+                "loser_losses_added_usd": 2387.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 1545.5,
+                "net_increment_vs_original_usd": -89.0,
+                "marked_drawdown": 2449.5,
+                "intrabar_drawdown_lower": 2497.5,
+                "intrabar_drawdown_upper": 2497.5,
+                "marked_budget_margin": -949.5,
+                "intrabar_upper_budget_margin": -997.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": 363.5,
+                "net_increment_vs_original_usd": -89.0,
+                "marked_drawdown": 3160.5,
+                "intrabar_drawdown_lower": 3208.5,
+                "intrabar_drawdown_upper": 3208.5,
+                "marked_budget_margin": -1660.5,
+                "intrabar_upper_budget_margin": -1708.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -818.5,
+                "net_increment_vs_original_usd": -89.0,
+                "marked_drawdown": 3871.5,
+                "intrabar_drawdown_lower": 3919.5,
+                "intrabar_drawdown_upper": 3919.5,
+                "marked_budget_margin": -2371.5,
+                "intrabar_upper_budget_margin": -2419.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          }
+        }
+      },
+      "1": {
+        "original_trades": 361,
+        "decision_rows": 326,
+        "extension_overlap_check": {
+          "checked": 326,
+          "exceptions": []
+        },
+        "policies": {
+          "original": {
+            "changed_trades": 0,
+            "gross_improvement_usd": 0.0,
+            "without_three_largest_savings_usd": 0.0,
+            "top_three_savings_usd": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 153,
+                "original_losers": 208,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "6": {
+                "original_winners": 151,
+                "original_losers": 210,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "9": {
+                "original_winners": 145,
+                "original_losers": 214,
+                "original_breakeven": 2,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 759.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 2661.5,
+                "intrabar_drawdown_lower": 2709.5,
+                "intrabar_drawdown_upper": 2709.5,
+                "marked_budget_margin": -1161.5,
+                "intrabar_upper_budget_margin": -1209.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -323.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 3084.0,
+                "intrabar_drawdown_lower": 3128.5,
+                "intrabar_drawdown_upper": 3128.5,
+                "marked_budget_margin": -1584.0,
+                "intrabar_upper_budget_margin": -1628.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -1406.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 3858.0,
+                "intrabar_drawdown_lower": 3902.5,
+                "intrabar_drawdown_upper": 3902.5,
+                "marked_budget_margin": -2358.0,
+                "intrabar_upper_budget_margin": -2402.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "zero": {
+            "changed_trades": 0,
+            "gross_improvement_usd": 0.0,
+            "without_three_largest_savings_usd": 0.0,
+            "top_three_savings_usd": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 153,
+                "original_losers": 208,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "6": {
+                "original_winners": 151,
+                "original_losers": 210,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "9": {
+                "original_winners": 145,
+                "original_losers": 214,
+                "original_breakeven": 2,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 759.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 2661.5,
+                "intrabar_drawdown_lower": 2709.5,
+                "intrabar_drawdown_upper": 2709.5,
+                "marked_budget_margin": -1161.5,
+                "intrabar_upper_budget_margin": -1209.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -323.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 3084.0,
+                "intrabar_drawdown_lower": 3128.5,
+                "intrabar_drawdown_upper": 3128.5,
+                "marked_budget_margin": -1584.0,
+                "intrabar_upper_budget_margin": -1628.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -1406.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 3858.0,
+                "intrabar_drawdown_lower": 3902.5,
+                "intrabar_drawdown_upper": 3902.5,
+                "marked_budget_margin": -2358.0,
+                "intrabar_upper_budget_margin": -2402.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "pooled": {
+            "changed_trades": 12,
+            "gross_improvement_usd": -49.5,
+            "without_three_largest_savings_usd": -56.5,
+            "top_three_savings_usd": [
+              7.0,
+              0.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 153,
+                "original_losers": 208,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -12.5,
+                "loser_net_change_usd": -37.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": 12.5,
+                "loser_losses_saved_usd": 7.0,
+                "loser_losses_added_usd": 44.0
+              },
+              "6": {
+                "original_winners": 151,
+                "original_losers": 210,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -12.5,
+                "loser_net_change_usd": -37.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": 12.5,
+                "loser_losses_saved_usd": 7.0,
+                "loser_losses_added_usd": 44.0
+              },
+              "9": {
+                "original_winners": 145,
+                "original_losers": 214,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -12.5,
+                "loser_net_change_usd": -37.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": 12.5,
+                "loser_losses_saved_usd": 7.0,
+                "loser_losses_added_usd": 44.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 710.0,
+                "net_increment_vs_original_usd": -49.5,
+                "marked_drawdown": 2711.0,
+                "intrabar_drawdown_lower": 2759.0,
+                "intrabar_drawdown_upper": 2759.0,
+                "marked_budget_margin": -1211.0,
+                "intrabar_upper_budget_margin": -1259.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -373.0,
+                "net_increment_vs_original_usd": -49.5,
+                "marked_drawdown": 3133.5,
+                "intrabar_drawdown_lower": 3178.0,
+                "intrabar_drawdown_upper": 3178.0,
+                "marked_budget_margin": -1633.5,
+                "intrabar_upper_budget_margin": -1678.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -1456.0,
+                "net_increment_vs_original_usd": -49.5,
+                "marked_drawdown": 3907.5,
+                "intrabar_drawdown_lower": 3952.0,
+                "intrabar_drawdown_upper": 3952.0,
+                "marked_budget_margin": -2407.5,
+                "intrabar_upper_budget_margin": -2452.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "clipped": {
+            "changed_trades": 17,
+            "gross_improvement_usd": -92.5,
+            "without_three_largest_savings_usd": -105.5,
+            "top_three_savings_usd": [
+              7.0,
+              6.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 153,
+                "original_losers": 208,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -27.0,
+                "loser_net_change_usd": -65.5,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": 27.0,
+                "loser_losses_saved_usd": 13.0,
+                "loser_losses_added_usd": 78.5
+              },
+              "6": {
+                "original_winners": 151,
+                "original_losers": 210,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -27.0,
+                "loser_net_change_usd": -65.5,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": 27.0,
+                "loser_losses_saved_usd": 13.0,
+                "loser_losses_added_usd": 78.5
+              },
+              "9": {
+                "original_winners": 145,
+                "original_losers": 214,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -27.0,
+                "loser_net_change_usd": -65.5,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": 27.0,
+                "loser_losses_saved_usd": 13.0,
+                "loser_losses_added_usd": 78.5
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 667.0,
+                "net_increment_vs_original_usd": -92.5,
+                "marked_drawdown": 2739.5,
+                "intrabar_drawdown_lower": 2787.5,
+                "intrabar_drawdown_upper": 2787.5,
+                "marked_budget_margin": -1239.5,
+                "intrabar_upper_budget_margin": -1287.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -416.0,
+                "net_increment_vs_original_usd": -92.5,
+                "marked_drawdown": 3176.5,
+                "intrabar_drawdown_lower": 3221.0,
+                "intrabar_drawdown_upper": 3221.0,
+                "marked_budget_margin": -1676.5,
+                "intrabar_upper_budget_margin": -1721.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -1499.0,
+                "net_increment_vs_original_usd": -92.5,
+                "marked_drawdown": 3950.5,
+                "intrabar_drawdown_lower": 3995.0,
+                "intrabar_drawdown_upper": 3995.0,
+                "marked_budget_margin": -2450.5,
+                "intrabar_upper_budget_margin": -2495.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "tail": {
+            "changed_trades": 19,
+            "gross_improvement_usd": -91.5,
+            "without_three_largest_savings_usd": -112.0,
+            "top_three_savings_usd": [
+              7.5,
+              7.0,
+              6.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 153,
+                "original_losers": 208,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -27.0,
+                "loser_net_change_usd": -64.5,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": 27.0,
+                "loser_losses_saved_usd": 20.5,
+                "loser_losses_added_usd": 85.0
+              },
+              "6": {
+                "original_winners": 151,
+                "original_losers": 210,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -27.0,
+                "loser_net_change_usd": -64.5,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": 27.0,
+                "loser_losses_saved_usd": 20.5,
+                "loser_losses_added_usd": 85.0
+              },
+              "9": {
+                "original_winners": 145,
+                "original_losers": 214,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -27.0,
+                "loser_net_change_usd": -64.5,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": 27.0,
+                "loser_losses_saved_usd": 20.5,
+                "loser_losses_added_usd": 85.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 668.0,
+                "net_increment_vs_original_usd": -91.5,
+                "marked_drawdown": 2738.5,
+                "intrabar_drawdown_lower": 2786.5,
+                "intrabar_drawdown_upper": 2786.5,
+                "marked_budget_margin": -1238.5,
+                "intrabar_upper_budget_margin": -1286.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -415.0,
+                "net_increment_vs_original_usd": -91.5,
+                "marked_drawdown": 3175.5,
+                "intrabar_drawdown_lower": 3220.0,
+                "intrabar_drawdown_upper": 3220.0,
+                "marked_budget_margin": -1675.5,
+                "intrabar_upper_budget_margin": -1720.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -1498.0,
+                "net_increment_vs_original_usd": -91.5,
+                "marked_drawdown": 3949.5,
+                "intrabar_drawdown_lower": 3994.0,
+                "intrabar_drawdown_upper": 3994.0,
+                "marked_budget_margin": -2449.5,
+                "intrabar_upper_budget_margin": -2494.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "always": {
+            "changed_trades": 321,
+            "gross_improvement_usd": -482.0,
+            "without_three_largest_savings_usd": -783.0,
+            "top_three_savings_usd": [
+              110.0,
+              97.0,
+              94.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 153,
+                "original_losers": 208,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -68.5,
+                "loser_net_change_usd": -413.5,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1432.5,
+                "winner_gains_surrendered_usd": 1501.0,
+                "loser_losses_saved_usd": 1494.5,
+                "loser_losses_added_usd": 1908.0
+              },
+              "6": {
+                "original_winners": 151,
+                "original_losers": 210,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -65.0,
+                "loser_net_change_usd": -417.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1430.0,
+                "winner_gains_surrendered_usd": 1495.0,
+                "loser_losses_saved_usd": 1497.0,
+                "loser_losses_added_usd": 1914.0
+              },
+              "9": {
+                "original_winners": 145,
+                "original_losers": 214,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -67.0,
+                "loser_net_change_usd": -408.0,
+                "breakeven_net_change_usd": -7.0,
+                "winner_gains_added_usd": 1401.0,
+                "winner_gains_surrendered_usd": 1468.0,
+                "loser_losses_saved_usd": 1526.0,
+                "loser_losses_added_usd": 1934.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": 277.5,
+                "net_increment_vs_original_usd": -482.0,
+                "marked_drawdown": 3128.0,
+                "intrabar_drawdown_lower": 3172.5,
+                "intrabar_drawdown_upper": 3172.5,
+                "marked_budget_margin": -1628.0,
+                "intrabar_upper_budget_margin": -1672.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -805.5,
+                "net_increment_vs_original_usd": -482.0,
+                "marked_drawdown": 3902.0,
+                "intrabar_drawdown_lower": 3946.5,
+                "intrabar_drawdown_upper": 3946.5,
+                "marked_budget_margin": -2402.0,
+                "intrabar_upper_budget_margin": -2446.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -1888.5,
+                "net_increment_vs_original_usd": -482.0,
+                "marked_drawdown": 4676.0,
+                "intrabar_drawdown_lower": 4720.5,
+                "intrabar_drawdown_upper": 4720.5,
+                "marked_budget_margin": -3176.0,
+                "intrabar_upper_budget_margin": -3220.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "external60": {
+      "0": {
+        "original_trades": 541,
+        "decision_rows": 492,
+        "extension_overlap_check": {
+          "checked": 492,
+          "exceptions": []
+        },
+        "policies": {
+          "original": {
+            "changed_trades": 0,
+            "gross_improvement_usd": 0.0,
+            "without_three_largest_savings_usd": 0.0,
+            "top_three_savings_usd": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 210,
+                "original_losers": 328,
+                "original_breakeven": 3,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "6": {
+                "original_winners": 205,
+                "original_losers": 335,
+                "original_breakeven": 1,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "9": {
+                "original_winners": 198,
+                "original_losers": 343,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -2198.0,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 4638.0,
+                "intrabar_drawdown_lower": 4656.0,
+                "intrabar_drawdown_upper": 4656.0,
+                "marked_budget_margin": -3138.0,
+                "intrabar_upper_budget_margin": -3156.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3821.0,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 5689.5,
+                "intrabar_drawdown_lower": 5719.5,
+                "intrabar_drawdown_upper": 5719.5,
+                "marked_budget_margin": -4189.5,
+                "intrabar_upper_budget_margin": -4219.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -5444.0,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 6759.0,
+                "intrabar_drawdown_lower": 6799.5,
+                "intrabar_drawdown_upper": 6799.5,
+                "marked_budget_margin": -5259.0,
+                "intrabar_upper_budget_margin": -5299.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "zero": {
+            "changed_trades": 0,
+            "gross_improvement_usd": 0.0,
+            "without_three_largest_savings_usd": 0.0,
+            "top_three_savings_usd": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 210,
+                "original_losers": 328,
+                "original_breakeven": 3,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "6": {
+                "original_winners": 205,
+                "original_losers": 335,
+                "original_breakeven": 1,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "9": {
+                "original_winners": 198,
+                "original_losers": 343,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -2198.0,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 4638.0,
+                "intrabar_drawdown_lower": 4656.0,
+                "intrabar_drawdown_upper": 4656.0,
+                "marked_budget_margin": -3138.0,
+                "intrabar_upper_budget_margin": -3156.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3821.0,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 5689.5,
+                "intrabar_drawdown_lower": 5719.5,
+                "intrabar_drawdown_upper": 5719.5,
+                "marked_budget_margin": -4189.5,
+                "intrabar_upper_budget_margin": -4219.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -5444.0,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 6759.0,
+                "intrabar_drawdown_lower": 6799.5,
+                "intrabar_drawdown_upper": 6799.5,
+                "marked_budget_margin": -5259.0,
+                "intrabar_upper_budget_margin": -5299.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "pooled": {
+            "changed_trades": 478,
+            "gross_improvement_usd": 338.0,
+            "without_three_largest_savings_usd": 25.0,
+            "top_three_savings_usd": [
+              119.0,
+              100.0,
+              94.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 210,
+                "original_losers": 328,
+                "original_breakeven": 3,
+                "winner_net_change_usd": -341.0,
+                "loser_net_change_usd": 629.0,
+                "breakeven_net_change_usd": 50.0,
+                "winner_gains_added_usd": 1222.0,
+                "winner_gains_surrendered_usd": 1563.0,
+                "loser_losses_saved_usd": 2651.5,
+                "loser_losses_added_usd": 2022.5
+              },
+              "6": {
+                "original_winners": 205,
+                "original_losers": 335,
+                "original_breakeven": 1,
+                "winner_net_change_usd": -353.0,
+                "loser_net_change_usd": 669.5,
+                "breakeven_net_change_usd": 21.5,
+                "winner_gains_added_usd": 1189.5,
+                "winner_gains_surrendered_usd": 1542.5,
+                "loser_losses_saved_usd": 2712.5,
+                "loser_losses_added_usd": 2043.0
+              },
+              "9": {
+                "original_winners": 198,
+                "original_losers": 343,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -386.0,
+                "loser_net_change_usd": 724.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1144.0,
+                "winner_gains_surrendered_usd": 1530.0,
+                "loser_losses_saved_usd": 2779.5,
+                "loser_losses_added_usd": 2055.5
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1860.0,
+                "net_increment_vs_original_usd": 338.0,
+                "marked_drawdown": 4108.0,
+                "intrabar_drawdown_lower": 4141.0,
+                "intrabar_drawdown_upper": 4141.0,
+                "marked_budget_margin": -2608.0,
+                "intrabar_upper_budget_margin": -2641.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3483.0,
+                "net_increment_vs_original_usd": 338.0,
+                "marked_drawdown": 5134.0,
+                "intrabar_drawdown_lower": 5167.0,
+                "intrabar_drawdown_upper": 5167.0,
+                "marked_budget_margin": -3634.0,
+                "intrabar_upper_budget_margin": -3667.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -5106.0,
+                "net_increment_vs_original_usd": 338.0,
+                "marked_drawdown": 6367.5,
+                "intrabar_drawdown_lower": 6412.0,
+                "intrabar_drawdown_upper": 6412.0,
+                "marked_budget_margin": -4867.5,
+                "intrabar_upper_budget_margin": -4912.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "clipped": {
+            "changed_trades": 477,
+            "gross_improvement_usd": 330.0,
+            "without_three_largest_savings_usd": 17.0,
+            "top_three_savings_usd": [
+              119.0,
+              100.0,
+              94.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 210,
+                "original_losers": 328,
+                "original_breakeven": 3,
+                "winner_net_change_usd": -341.0,
+                "loser_net_change_usd": 621.0,
+                "breakeven_net_change_usd": 50.0,
+                "winner_gains_added_usd": 1222.0,
+                "winner_gains_surrendered_usd": 1563.0,
+                "loser_losses_saved_usd": 2643.5,
+                "loser_losses_added_usd": 2022.5
+              },
+              "6": {
+                "original_winners": 205,
+                "original_losers": 335,
+                "original_breakeven": 1,
+                "winner_net_change_usd": -353.0,
+                "loser_net_change_usd": 661.5,
+                "breakeven_net_change_usd": 21.5,
+                "winner_gains_added_usd": 1189.5,
+                "winner_gains_surrendered_usd": 1542.5,
+                "loser_losses_saved_usd": 2704.5,
+                "loser_losses_added_usd": 2043.0
+              },
+              "9": {
+                "original_winners": 198,
+                "original_losers": 343,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -386.0,
+                "loser_net_change_usd": 716.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1144.0,
+                "winner_gains_surrendered_usd": 1530.0,
+                "loser_losses_saved_usd": 2771.5,
+                "loser_losses_added_usd": 2055.5
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1868.0,
+                "net_increment_vs_original_usd": 330.0,
+                "marked_drawdown": 4108.0,
+                "intrabar_drawdown_lower": 4141.0,
+                "intrabar_drawdown_upper": 4141.0,
+                "marked_budget_margin": -2608.0,
+                "intrabar_upper_budget_margin": -2641.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3491.0,
+                "net_increment_vs_original_usd": 330.0,
+                "marked_drawdown": 5134.0,
+                "intrabar_drawdown_lower": 5167.0,
+                "intrabar_drawdown_upper": 5167.0,
+                "marked_budget_margin": -3634.0,
+                "intrabar_upper_budget_margin": -3667.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -5114.0,
+                "net_increment_vs_original_usd": 330.0,
+                "marked_drawdown": 6367.5,
+                "intrabar_drawdown_lower": 6412.0,
+                "intrabar_drawdown_upper": 6412.0,
+                "marked_budget_margin": -4867.5,
+                "intrabar_upper_budget_margin": -4912.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "tail": {
+            "changed_trades": 476,
+            "gross_improvement_usd": 329.5,
+            "without_three_largest_savings_usd": 16.5,
+            "top_three_savings_usd": [
+              119.0,
+              100.0,
+              94.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 210,
+                "original_losers": 328,
+                "original_breakeven": 3,
+                "winner_net_change_usd": -341.5,
+                "loser_net_change_usd": 621.0,
+                "breakeven_net_change_usd": 50.0,
+                "winner_gains_added_usd": 1221.5,
+                "winner_gains_surrendered_usd": 1563.0,
+                "loser_losses_saved_usd": 2643.5,
+                "loser_losses_added_usd": 2022.5
+              },
+              "6": {
+                "original_winners": 205,
+                "original_losers": 335,
+                "original_breakeven": 1,
+                "winner_net_change_usd": -353.5,
+                "loser_net_change_usd": 661.5,
+                "breakeven_net_change_usd": 21.5,
+                "winner_gains_added_usd": 1189.0,
+                "winner_gains_surrendered_usd": 1542.5,
+                "loser_losses_saved_usd": 2704.5,
+                "loser_losses_added_usd": 2043.0
+              },
+              "9": {
+                "original_winners": 198,
+                "original_losers": 343,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -386.5,
+                "loser_net_change_usd": 716.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1143.5,
+                "winner_gains_surrendered_usd": 1530.0,
+                "loser_losses_saved_usd": 2771.5,
+                "loser_losses_added_usd": 2055.5
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1868.5,
+                "net_increment_vs_original_usd": 329.5,
+                "marked_drawdown": 4108.0,
+                "intrabar_drawdown_lower": 4141.0,
+                "intrabar_drawdown_upper": 4141.0,
+                "marked_budget_margin": -2608.0,
+                "intrabar_upper_budget_margin": -2641.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3491.5,
+                "net_increment_vs_original_usd": 329.5,
+                "marked_drawdown": 5134.0,
+                "intrabar_drawdown_lower": 5167.0,
+                "intrabar_drawdown_upper": 5167.0,
+                "marked_budget_margin": -3634.0,
+                "intrabar_upper_budget_margin": -3667.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -5114.5,
+                "net_increment_vs_original_usd": 329.5,
+                "marked_drawdown": 6367.5,
+                "intrabar_drawdown_lower": 6412.0,
+                "intrabar_drawdown_upper": 6412.0,
+                "marked_budget_margin": -4867.5,
+                "intrabar_upper_budget_margin": -4912.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "always": {
+            "changed_trades": 485,
+            "gross_improvement_usd": 373.5,
+            "without_three_largest_savings_usd": 60.5,
+            "top_three_savings_usd": [
+              119.0,
+              100.0,
+              94.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 210,
+                "original_losers": 328,
+                "original_breakeven": 3,
+                "winner_net_change_usd": -302.5,
+                "loser_net_change_usd": 626.0,
+                "breakeven_net_change_usd": 50.0,
+                "winner_gains_added_usd": 1260.5,
+                "winner_gains_surrendered_usd": 1563.0,
+                "loser_losses_saved_usd": 2677.5,
+                "loser_losses_added_usd": 2051.5
+              },
+              "6": {
+                "original_winners": 205,
+                "original_losers": 335,
+                "original_breakeven": 1,
+                "winner_net_change_usd": -314.5,
+                "loser_net_change_usd": 666.5,
+                "breakeven_net_change_usd": 21.5,
+                "winner_gains_added_usd": 1228.0,
+                "winner_gains_surrendered_usd": 1542.5,
+                "loser_losses_saved_usd": 2738.5,
+                "loser_losses_added_usd": 2072.0
+              },
+              "9": {
+                "original_winners": 198,
+                "original_losers": 343,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -347.5,
+                "loser_net_change_usd": 721.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1182.5,
+                "winner_gains_surrendered_usd": 1530.0,
+                "loser_losses_saved_usd": 2805.5,
+                "loser_losses_added_usd": 2084.5
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1824.5,
+                "net_increment_vs_original_usd": 373.5,
+                "marked_drawdown": 4108.0,
+                "intrabar_drawdown_lower": 4141.0,
+                "intrabar_drawdown_upper": 4141.0,
+                "marked_budget_margin": -2608.0,
+                "intrabar_upper_budget_margin": -2641.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3447.5,
+                "net_increment_vs_original_usd": 373.5,
+                "marked_drawdown": 5134.0,
+                "intrabar_drawdown_lower": 5167.0,
+                "intrabar_drawdown_upper": 5167.0,
+                "marked_budget_margin": -3634.0,
+                "intrabar_upper_budget_margin": -3667.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -5070.5,
+                "net_increment_vs_original_usd": 373.5,
+                "marked_drawdown": 6367.5,
+                "intrabar_drawdown_lower": 6412.0,
+                "intrabar_drawdown_upper": 6412.0,
+                "marked_budget_margin": -4867.5,
+                "intrabar_upper_budget_margin": -4912.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          }
+        }
+      },
+      "1": {
+        "original_trades": 509,
+        "decision_rows": 463,
+        "extension_overlap_check": {
+          "checked": 463,
+          "exceptions": []
+        },
+        "policies": {
+          "original": {
+            "changed_trades": 0,
+            "gross_improvement_usd": 0.0,
+            "without_three_largest_savings_usd": 0.0,
+            "top_three_savings_usd": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 217,
+                "original_losers": 290,
+                "original_breakeven": 2,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "6": {
+                "original_winners": 211,
+                "original_losers": 298,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "9": {
+                "original_winners": 200,
+                "original_losers": 307,
+                "original_breakeven": 2,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1207.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 3534.0,
+                "intrabar_drawdown_lower": 3600.5,
+                "intrabar_drawdown_upper": 3600.5,
+                "marked_budget_margin": -2034.0,
+                "intrabar_upper_budget_margin": -2100.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -2734.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 4578.0,
+                "intrabar_drawdown_lower": 4641.5,
+                "intrabar_drawdown_upper": 4641.5,
+                "marked_budget_margin": -3078.0,
+                "intrabar_upper_budget_margin": -3141.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -4261.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 5633.0,
+                "intrabar_drawdown_lower": 5692.5,
+                "intrabar_drawdown_upper": 5692.5,
+                "marked_budget_margin": -4133.0,
+                "intrabar_upper_budget_margin": -4192.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "zero": {
+            "changed_trades": 0,
+            "gross_improvement_usd": 0.0,
+            "without_three_largest_savings_usd": 0.0,
+            "top_three_savings_usd": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 217,
+                "original_losers": 290,
+                "original_breakeven": 2,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "6": {
+                "original_winners": 211,
+                "original_losers": 298,
+                "original_breakeven": 0,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              },
+              "9": {
+                "original_winners": 200,
+                "original_losers": 307,
+                "original_breakeven": 2,
+                "winner_net_change_usd": 0.0,
+                "loser_net_change_usd": 0.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 0.0,
+                "winner_gains_surrendered_usd": -0.0,
+                "loser_losses_saved_usd": 0.0,
+                "loser_losses_added_usd": -0.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1207.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 3534.0,
+                "intrabar_drawdown_lower": 3600.5,
+                "intrabar_drawdown_upper": 3600.5,
+                "marked_budget_margin": -2034.0,
+                "intrabar_upper_budget_margin": -2100.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -2734.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 4578.0,
+                "intrabar_drawdown_lower": 4641.5,
+                "intrabar_drawdown_upper": 4641.5,
+                "marked_budget_margin": -3078.0,
+                "intrabar_upper_budget_margin": -3141.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -4261.5,
+                "net_increment_vs_original_usd": 0.0,
+                "marked_drawdown": 5633.0,
+                "intrabar_drawdown_lower": 5692.5,
+                "intrabar_drawdown_upper": 5692.5,
+                "marked_budget_margin": -4133.0,
+                "intrabar_upper_budget_margin": -4192.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "pooled": {
+            "changed_trades": 427,
+            "gross_improvement_usd": -542.0,
+            "without_three_largest_savings_usd": -756.5,
+            "top_three_savings_usd": [
+              89.0,
+              63.5,
+              62.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 217,
+                "original_losers": 290,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -185.0,
+                "loser_net_change_usd": -359.0,
+                "breakeven_net_change_usd": 2.0,
+                "winner_gains_added_usd": 1374.5,
+                "winner_gains_surrendered_usd": 1559.5,
+                "loser_losses_saved_usd": 1735.5,
+                "loser_losses_added_usd": 2094.5
+              },
+              "6": {
+                "original_winners": 211,
+                "original_losers": 298,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -195.5,
+                "loser_net_change_usd": -346.5,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1357.0,
+                "winner_gains_surrendered_usd": 1552.5,
+                "loser_losses_saved_usd": 1758.5,
+                "loser_losses_added_usd": 2105.0
+              },
+              "9": {
+                "original_winners": 200,
+                "original_losers": 307,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -73.5,
+                "loser_net_change_usd": -453.5,
+                "breakeven_net_change_usd": -15.0,
+                "winner_gains_added_usd": 1284.5,
+                "winner_gains_surrendered_usd": 1358.0,
+                "loser_losses_saved_usd": 1816.0,
+                "loser_losses_added_usd": 2269.5
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1749.5,
+                "net_increment_vs_original_usd": -542.0,
+                "marked_drawdown": 4117.5,
+                "intrabar_drawdown_lower": 4203.5,
+                "intrabar_drawdown_upper": 4203.5,
+                "marked_budget_margin": -2617.5,
+                "intrabar_upper_budget_margin": -2703.5,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3276.5,
+                "net_increment_vs_original_usd": -542.0,
+                "marked_drawdown": 5158.5,
+                "intrabar_drawdown_lower": 5244.5,
+                "intrabar_drawdown_upper": 5244.5,
+                "marked_budget_margin": -3658.5,
+                "intrabar_upper_budget_margin": -3744.5,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -4803.5,
+                "net_increment_vs_original_usd": -542.0,
+                "marked_drawdown": 6199.5,
+                "intrabar_drawdown_lower": 6285.5,
+                "intrabar_drawdown_upper": 6285.5,
+                "marked_budget_margin": -4699.5,
+                "intrabar_upper_budget_margin": -4785.5,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "clipped": {
+            "changed_trades": 363,
+            "gross_improvement_usd": -472.5,
+            "without_three_largest_savings_usd": -687.0,
+            "top_three_savings_usd": [
+              89.0,
+              63.5,
+              62.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 217,
+                "original_losers": 290,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -153.0,
+                "loser_net_change_usd": -316.0,
+                "breakeven_net_change_usd": -3.5,
+                "winner_gains_added_usd": 1287.5,
+                "winner_gains_surrendered_usd": 1440.5,
+                "loser_losses_saved_usd": 1497.0,
+                "loser_losses_added_usd": 1813.0
+              },
+              "6": {
+                "original_winners": 211,
+                "original_losers": 298,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -163.5,
+                "loser_net_change_usd": -309.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1270.0,
+                "winner_gains_surrendered_usd": 1433.5,
+                "loser_losses_saved_usd": 1514.5,
+                "loser_losses_added_usd": 1823.5
+              },
+              "9": {
+                "original_winners": 200,
+                "original_losers": 307,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -47.5,
+                "loser_net_change_usd": -410.0,
+                "breakeven_net_change_usd": -15.0,
+                "winner_gains_added_usd": 1197.5,
+                "winner_gains_surrendered_usd": 1245.0,
+                "loser_losses_saved_usd": 1572.0,
+                "loser_losses_added_usd": 1982.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1680.0,
+                "net_increment_vs_original_usd": -472.5,
+                "marked_drawdown": 4100.0,
+                "intrabar_drawdown_lower": 4186.0,
+                "intrabar_drawdown_upper": 4186.0,
+                "marked_budget_margin": -2600.0,
+                "intrabar_upper_budget_margin": -2686.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3207.0,
+                "net_increment_vs_original_usd": -472.5,
+                "marked_drawdown": 5141.0,
+                "intrabar_drawdown_lower": 5227.0,
+                "intrabar_drawdown_upper": 5227.0,
+                "marked_budget_margin": -3641.0,
+                "intrabar_upper_budget_margin": -3727.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -4734.0,
+                "net_increment_vs_original_usd": -472.5,
+                "marked_drawdown": 6182.0,
+                "intrabar_drawdown_lower": 6268.0,
+                "intrabar_drawdown_upper": 6268.0,
+                "marked_budget_margin": -4682.0,
+                "intrabar_upper_budget_margin": -4768.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "tail": {
+            "changed_trades": 362,
+            "gross_improvement_usd": -520.5,
+            "without_three_largest_savings_usd": -735.0,
+            "top_three_savings_usd": [
+              89.0,
+              63.5,
+              62.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 217,
+                "original_losers": 290,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -193.0,
+                "loser_net_change_usd": -324.0,
+                "breakeven_net_change_usd": -3.5,
+                "winner_gains_added_usd": 1268.0,
+                "winner_gains_surrendered_usd": 1461.0,
+                "loser_losses_saved_usd": 1511.0,
+                "loser_losses_added_usd": 1835.0
+              },
+              "6": {
+                "original_winners": 211,
+                "original_losers": 298,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -203.5,
+                "loser_net_change_usd": -317.0,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1250.5,
+                "winner_gains_surrendered_usd": 1454.0,
+                "loser_losses_saved_usd": 1528.5,
+                "loser_losses_added_usd": 1845.5
+              },
+              "9": {
+                "original_winners": 200,
+                "original_losers": 307,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -72.5,
+                "loser_net_change_usd": -418.0,
+                "breakeven_net_change_usd": -30.0,
+                "winner_gains_added_usd": 1193.0,
+                "winner_gains_surrendered_usd": 1265.5,
+                "loser_losses_saved_usd": 1586.0,
+                "loser_losses_added_usd": 2004.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1728.0,
+                "net_increment_vs_original_usd": -520.5,
+                "marked_drawdown": 4139.0,
+                "intrabar_drawdown_lower": 4225.0,
+                "intrabar_drawdown_upper": 4225.0,
+                "marked_budget_margin": -2639.0,
+                "intrabar_upper_budget_margin": -2725.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3255.0,
+                "net_increment_vs_original_usd": -520.5,
+                "marked_drawdown": 5180.0,
+                "intrabar_drawdown_lower": 5266.0,
+                "intrabar_drawdown_upper": 5266.0,
+                "marked_budget_margin": -3680.0,
+                "intrabar_upper_budget_margin": -3766.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -4782.0,
+                "net_increment_vs_original_usd": -520.5,
+                "marked_drawdown": 6221.0,
+                "intrabar_drawdown_lower": 6307.0,
+                "intrabar_drawdown_upper": 6307.0,
+                "marked_budget_margin": -4721.0,
+                "intrabar_upper_budget_margin": -4807.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          },
+          "always": {
+            "changed_trades": 460,
+            "gross_improvement_usd": -279.0,
+            "without_three_largest_savings_usd": -493.5,
+            "top_three_savings_usd": [
+              89.0,
+              63.5,
+              62.0
+            ],
+            "gap_fills": 0,
+            "attribution_by_cost": {
+              "3": {
+                "original_winners": 217,
+                "original_losers": 290,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -118.0,
+                "loser_net_change_usd": -163.0,
+                "breakeven_net_change_usd": 2.0,
+                "winner_gains_added_usd": 1461.0,
+                "winner_gains_surrendered_usd": 1579.0,
+                "loser_losses_saved_usd": 1971.0,
+                "loser_losses_added_usd": 2134.0
+              },
+              "6": {
+                "original_winners": 211,
+                "original_losers": 298,
+                "original_breakeven": 0,
+                "winner_net_change_usd": -139.5,
+                "loser_net_change_usd": -139.5,
+                "breakeven_net_change_usd": 0.0,
+                "winner_gains_added_usd": 1432.5,
+                "winner_gains_surrendered_usd": 1572.0,
+                "loser_losses_saved_usd": 2005.0,
+                "loser_losses_added_usd": 2144.5
+              },
+              "9": {
+                "original_winners": 200,
+                "original_losers": 307,
+                "original_breakeven": 2,
+                "winner_net_change_usd": -17.5,
+                "loser_net_change_usd": -246.5,
+                "breakeven_net_change_usd": -15.0,
+                "winner_gains_added_usd": 1360.0,
+                "winner_gains_surrendered_usd": 1377.5,
+                "loser_losses_saved_usd": 2062.5,
+                "loser_losses_added_usd": 2309.0
+              }
+            },
+            "costs": {
+              "3": {
+                "net_usd": -1486.5,
+                "net_increment_vs_original_usd": -279.0,
+                "marked_drawdown": 3974.0,
+                "intrabar_drawdown_lower": 4060.0,
+                "intrabar_drawdown_upper": 4060.0,
+                "marked_budget_margin": -2474.0,
+                "intrabar_upper_budget_margin": -2560.0,
+                "drawdown_budget": 1500.0
+              },
+              "6": {
+                "net_usd": -3013.5,
+                "net_increment_vs_original_usd": -279.0,
+                "marked_drawdown": 5015.0,
+                "intrabar_drawdown_lower": 5101.0,
+                "intrabar_drawdown_upper": 5101.0,
+                "marked_budget_margin": -3515.0,
+                "intrabar_upper_budget_margin": -3601.0,
+                "drawdown_budget": 1500.0
+              },
+              "9": {
+                "net_usd": -4540.5,
+                "net_increment_vs_original_usd": -279.0,
+                "marked_drawdown": 6056.0,
+                "intrabar_drawdown_lower": 6142.0,
+                "intrabar_drawdown_upper": 6142.0,
+                "marked_budget_margin": -4556.0,
+                "intrabar_upper_budget_margin": -4642.0,
+                "drawdown_budget": 1500.0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

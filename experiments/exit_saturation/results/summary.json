@@ -1,0 +1,354 @@
+{
+  "discovery40": {
+    "0": {
+      "original_trades": 394,
+      "signal_exits": 355,
+      "scheduled": 355,
+      "saturated": 71,
+      "gap_fills": 0,
+      "changed_vs_clipped": 1,
+      "models": {
+        "zero": {
+          "extensions": 0,
+          "increment_usd": 0.0,
+          "net": {
+            "3": 1634.5,
+            "6": 452.5,
+            "9": -729.5
+          },
+          "mse": 229.4031690140845,
+          "mse_saturated": 397.2007042253521
+        },
+        "pooled": {
+          "extensions": 61,
+          "increment_usd": -137.5,
+          "net": {
+            "3": 1497.0,
+            "6": 315.0,
+            "9": -867.0
+          },
+          "mse": 229.21453717156513,
+          "mse_saturated": 389.9615872975578
+        },
+        "clipped": {
+          "extensions": 71,
+          "increment_usd": 193.5,
+          "net": {
+            "3": 1828.0,
+            "6": 646.0,
+            "9": -536.0
+          },
+          "mse": 227.44973778779587,
+          "mse_saturated": 385.5578353363072
+        },
+        "tail": {
+          "extensions": 70,
+          "increment_usd": 204.5,
+          "net": {
+            "3": 1839.0,
+            "6": 657.0,
+            "9": -525.0
+          },
+          "mse": 227.76256142639602,
+          "mse_saturated": 386.91871839397777
+        },
+        "always": {
+          "extensions": 355,
+          "increment_usd": -89.0,
+          "net": {
+            "3": 1545.5,
+            "6": 363.5,
+            "9": -818.5
+          }
+        }
+      },
+      "paired": {
+        "mse_minus_zero": {
+          "delta": -1.6406075876885136,
+          "ci95": [
+            -5.646960751984792,
+            1.280980630403512
+          ]
+        },
+        "mse_minus_clipped": {
+          "delta": 0.3128236386001344,
+          "ci95": [
+            0.051300052529609945,
+            0.6417225898081947
+          ]
+        },
+        "increment_minus_clipped_usd": {
+          "delta": 11.0,
+          "ci95": [
+            0.0,
+            33.0
+          ]
+        }
+      }
+    },
+    "1": {
+      "original_trades": 361,
+      "signal_exits": 326,
+      "scheduled": 326,
+      "saturated": 68,
+      "gap_fills": 0,
+      "changed_vs_clipped": 2,
+      "models": {
+        "zero": {
+          "extensions": 0,
+          "increment_usd": 0.0,
+          "net": {
+            "3": 759.5,
+            "6": -323.5,
+            "9": -1406.5
+          },
+          "mse": 216.26457055214723,
+          "mse_saturated": 360.52757352941177
+        },
+        "pooled": {
+          "extensions": 13,
+          "increment_usd": -49.5,
+          "net": {
+            "3": 710.0,
+            "6": -373.0,
+            "9": -1456.0
+          },
+          "mse": 215.29901780406888,
+          "mse_saturated": 355.3885213473252
+        },
+        "clipped": {
+          "extensions": 18,
+          "increment_usd": -92.5,
+          "net": {
+            "3": 667.0,
+            "6": -416.0,
+            "9": -1499.0
+          },
+          "mse": 215.9626832259773,
+          "mse_saturated": 358.28915777091237
+        },
+        "tail": {
+          "extensions": 20,
+          "increment_usd": -91.5,
+          "net": {
+            "3": 668.0,
+            "6": -415.0,
+            "9": -1498.0
+          },
+          "mse": 216.27573974660402,
+          "mse_saturated": 359.70121371991524
+        },
+        "always": {
+          "extensions": 326,
+          "increment_usd": -482.0,
+          "net": {
+            "3": 277.5,
+            "6": -805.5,
+            "9": -1888.5
+          }
+        }
+      },
+      "paired": {
+        "mse_minus_zero": {
+          "delta": 0.011169194456766313,
+          "ci95": [
+            -4.250582326607197,
+            3.8609937459413444
+          ]
+        },
+        "mse_minus_clipped": {
+          "delta": 0.3130565206267338,
+          "ci95": [
+            -0.02067742183795475,
+            0.6816807691351037
+          ]
+        },
+        "increment_minus_clipped_usd": {
+          "delta": 1.0,
+          "ci95": [
+            0.0,
+            3.0
+          ]
+        }
+      }
+    }
+  },
+  "external60": {
+    "0": {
+      "original_trades": 541,
+      "signal_exits": 492,
+      "scheduled": 492,
+      "saturated": 92,
+      "gap_fills": 0,
+      "changed_vs_clipped": 1,
+      "models": {
+        "zero": {
+          "extensions": 0,
+          "increment_usd": 0.0,
+          "net": {
+            "3": -2198.0,
+            "6": -3821.0,
+            "9": -5444.0
+          },
+          "mse": 135.50673272357724,
+          "mse_saturated": 201.37703804347825
+        },
+        "pooled": {
+          "extensions": 485,
+          "increment_usd": 338.0,
+          "net": {
+            "3": -1860.0,
+            "6": -3483.0,
+            "9": -5106.0
+          },
+          "mse": 136.05986172263675,
+          "mse_saturated": 199.13095846039715
+        },
+        "clipped": {
+          "extensions": 484,
+          "increment_usd": 330.0,
+          "net": {
+            "3": -1868.0,
+            "6": -3491.0,
+            "9": -5114.0
+          },
+          "mse": 136.4145288584822,
+          "mse_saturated": 201.295251521475
+        },
+        "tail": {
+          "extensions": 483,
+          "increment_usd": 329.5,
+          "net": {
+            "3": -1868.5,
+            "6": -3491.5,
+            "9": -5114.5
+          },
+          "mse": 136.6948020055686,
+          "mse_saturated": 202.3087779461557
+        },
+        "always": {
+          "extensions": 492,
+          "increment_usd": 373.5,
+          "net": {
+            "3": -1824.5,
+            "6": -3447.5,
+            "9": -5070.5
+          }
+        }
+      },
+      "paired": {
+        "mse_minus_zero": {
+          "delta": 1.188069281991363,
+          "ci95": [
+            -2.347779673616302,
+            4.257015423496413
+          ]
+        },
+        "mse_minus_clipped": {
+          "delta": 0.2802731470863492,
+          "ci95": [
+            0.005739954304367027,
+            0.6152807148984851
+          ]
+        },
+        "increment_minus_clipped_usd": {
+          "delta": -0.5,
+          "ci95": [
+            -1.5,
+            0.0
+          ]
+        }
+      }
+    },
+    "1": {
+      "original_trades": 509,
+      "signal_exits": 463,
+      "scheduled": 463,
+      "saturated": 74,
+      "gap_fills": 0,
+      "changed_vs_clipped": 11,
+      "models": {
+        "zero": {
+          "extensions": 0,
+          "increment_usd": 0.0,
+          "net": {
+            "3": -1207.5,
+            "6": -2734.5,
+            "9": -4261.5
+          },
+          "mse": 117.28023758099351,
+          "mse_saturated": 205.38175675675674
+        },
+        "pooled": {
+          "extensions": 430,
+          "increment_usd": -542.0,
+          "net": {
+            "3": -1749.5,
+            "6": -3276.5,
+            "9": -4803.5
+          },
+          "mse": 118.37074461250123,
+          "mse_saturated": 207.1414009641128
+        },
+        "clipped": {
+          "extensions": 365,
+          "increment_usd": -472.5,
+          "net": {
+            "3": -1680.0,
+            "6": -3207.0,
+            "9": -4734.0
+          },
+          "mse": 118.41028327772129,
+          "mse_saturated": 207.97679990875164
+        },
+        "tail": {
+          "extensions": 364,
+          "increment_usd": -520.5,
+          "net": {
+            "3": -1728.0,
+            "6": -3255.0,
+            "9": -4782.0
+          },
+          "mse": 118.75297805475523,
+          "mse_saturated": 210.5763633127305
+        },
+        "always": {
+          "extensions": 463,
+          "increment_usd": -279.0,
+          "net": {
+            "3": -1486.5,
+            "6": -3013.5,
+            "9": -4540.5
+          }
+        }
+      },
+      "paired": {
+        "mse_minus_zero": {
+          "delta": 1.4727404737617293,
+          "ci95": [
+            -0.6826412632664008,
+            3.8247593704735676
+          ]
+        },
+        "mse_minus_clipped": {
+          "delta": 0.3426947770339628,
+          "ci95": [
+            -0.25287434542625115,
+            1.3034208342584213
+          ]
+        },
+        "increment_minus_clipped_usd": {
+          "delta": -48.0,
+          "ci95": [
+            -125.5,
+            15.5
+          ]
+        }
+      }
+    }
+  },
+  "sha256": {
+    "scores.csv.gz": "3b053e5e565c79d919c77c5c7e1a6079376abffaa3ab6fa66ae333fd5ec80622",
+    "trades.csv.gz": "e964c29e9f44b90862113da0000904ce0f52df9e64d6db7d6f4497cbc46ca2c5"
+  }
+}

@@ -1,0 +1,1313 @@
+{
+  "contract": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q4-2023.csv?datasetVersionNumber=1",
+    "etag": "543e97077b62c2303efd5bc29bf5b5ee",
+    "sha256": "a5d7bc9c2dcbb055a62d4ba968d0486d43a44bfa050f796f6575c7945b239469",
+    "bytes": 6951785,
+    "symbol": "MNQZ3",
+    "instrument_id": 34070,
+    "source_rows": 74937,
+    "rtype": 33,
+    "publisher_id": 1
+  },
+  "coverage": {
+    "2023-10-02": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-03": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-04": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-05": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-06": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-09": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-10": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-11": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-12": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-13": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-16": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-17": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-18": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-19": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-20": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-23": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-24": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-25": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-26": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-27": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-30": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-10-31": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-11-01": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-11-02": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-11-03": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-11-06": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-11-07": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-11-08": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-11-09": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    },
+    "2023-11-10": {
+      "bars": 390,
+      "valid_fields": true,
+      "eligible": true
+    }
+  },
+  "eligible_sessions": 30,
+  "primary_passed": true,
+  "max_abs_stream_probability_error": {
+    "constant": 0.0,
+    "feasibility": 0.0,
+    "laplace": 0.0,
+    "grid": 0.0
+  },
+  "daily": {
+    "2023-10-02": {
+      "warnings": 352,
+      "reachable": 75,
+      "flips": 21,
+      "prior_n": 0,
+      "brier": {
+        "constant": 0.24890625,
+        "feasibility": 0.2025,
+        "laplace": 0.19060127860010298,
+        "grid": 0.1906099590783059
+      }
+    },
+    "2023-10-03": {
+      "warnings": 350,
+      "reachable": 72,
+      "flips": 23,
+      "prior_n": 352,
+      "brier": {
+        "constant": 0.2848087869021467,
+        "feasibility": 0.2194936903662665,
+        "laplace": 0.1779883386442759,
+        "grid": 0.17506518381975136
+      }
+    },
+    "2023-10-04": {
+      "warnings": 352,
+      "reachable": 59,
+      "flips": 19,
+      "prior_n": 702,
+      "brier": {
+        "constant": 0.2855960746827358,
+        "feasibility": 0.21914721252714306,
+        "laplace": 0.17648520713602325,
+        "grid": 0.16871150488773456
+      }
+    },
+    "2023-10-05": {
+      "warnings": 317,
+      "reachable": 54,
+      "flips": 13,
+      "prior_n": 1054,
+      "brier": {
+        "constant": 0.2155158323864369,
+        "feasibility": 0.1864019630876864,
+        "laplace": 0.16042192817847187,
+        "grid": 0.1636963430257589
+      }
+    },
+    "2023-10-06": {
+      "warnings": 328,
+      "reachable": 47,
+      "flips": 13,
+      "prior_n": 1371,
+      "brier": {
+        "constant": 0.24895813250134788,
+        "feasibility": 0.20025157403386878,
+        "laplace": 0.17550944902909585,
+        "grid": 0.17743746696502613
+      }
+    },
+    "2023-10-09": {
+      "warnings": 235,
+      "reachable": 30,
+      "flips": 7,
+      "prior_n": 1699,
+      "brier": {
+        "constant": 0.21158905735134914,
+        "feasibility": 0.18181877694544976,
+        "laplace": 0.14063727566578527,
+        "grid": 0.13908995893975734
+      }
+    },
+    "2023-10-10": {
+      "warnings": 353,
+      "reachable": 46,
+      "flips": 20,
+      "prior_n": 1934,
+      "brier": {
+        "constant": 0.39398162929046676,
+        "feasibility": 0.26881101971905563,
+        "laplace": 0.22751841365593803,
+        "grid": 0.22474283595546482
+      }
+    },
+    "2023-10-11": {
+      "warnings": 353,
+      "reachable": 47,
+      "flips": 23,
+      "prior_n": 2287,
+      "brier": {
+        "constant": 0.4422025108202639,
+        "feasibility": 0.2856507663931736,
+        "laplace": 0.2545033981923461,
+        "grid": 0.2513309499784742
+      }
+    },
+    "2023-10-12": {
+      "warnings": 270,
+      "reachable": 48,
+      "flips": 13,
+      "prior_n": 2640,
+      "brier": {
+        "constant": 0.2450536379718092,
+        "feasibility": 0.1999,
+        "laplace": 0.15510844460820686,
+        "grid": 0.15310840531302994
+      }
+    },
+    "2023-10-13": {
+      "warnings": 350,
+      "reachable": 61,
+      "flips": 15,
+      "prior_n": 2910,
+      "brier": {
+        "constant": 0.2229141642187608,
+        "feasibility": 0.19024475015077763,
+        "laplace": 0.2093021829631075,
+        "grid": 0.21251790497416173
+      }
+    },
+    "2023-10-16": {
+      "warnings": 353,
+      "reachable": 40,
+      "flips": 13,
+      "prior_n": 3260,
+      "brier": {
+        "constant": 0.294289026481633,
+        "feasibility": 0.2196745562130177,
+        "laplace": 0.19995748766619587,
+        "grid": 0.20024843341639603
+      }
+    },
+    "2023-10-17": {
+      "warnings": 318,
+      "reachable": 25,
+      "flips": 6,
+      "prior_n": 3613,
+      "brier": {
+        "constant": 0.21854185082321428,
+        "feasibility": 0.18714005813807655,
+        "laplace": 0.17041888352203763,
+        "grid": 0.17390261889665581
+      }
+    },
+    "2023-10-18": {
+      "warnings": 352,
+      "reachable": 46,
+      "flips": 5,
+      "prior_n": 3931,
+      "brier": {
+        "constant": 0.10063891456087512,
+        "feasibility": 0.13584533469828203,
+        "laplace": 0.14476227933236147,
+        "grid": 0.14912536793454134
+      }
+    },
+    "2023-10-19": {
+      "warnings": 353,
+      "reachable": 54,
+      "flips": 13,
+      "prior_n": 4283,
+      "brier": {
+        "constant": 0.2212251832164571,
+        "feasibility": 0.1854675214309877,
+        "laplace": 0.20189884658652874,
+        "grid": 0.2065808240835288
+      }
+    },
+    "2023-10-20": {
+      "warnings": 353,
+      "reachable": 72,
+      "flips": 16,
+      "prior_n": 4636,
+      "brier": {
+        "constant": 0.20457312294787444,
+        "feasibility": 0.1772553493483105,
+        "laplace": 0.1503440657369195,
+        "grid": 0.15083549533552254
+      }
+    },
+    "2023-10-23": {
+      "warnings": 310,
+      "reachable": 69,
+      "flips": 21,
+      "prior_n": 4989,
+      "brier": {
+        "constant": 0.27941247143685466,
+        "feasibility": 0.2121904447955311,
+        "laplace": 0.17478095384656123,
+        "grid": 0.17360561568647997
+      }
+    },
+    "2023-10-24": {
+      "warnings": 353,
+      "reachable": 67,
+      "flips": 29,
+      "prior_n": 5299,
+      "brier": {
+        "constant": 0.3954837143816925,
+        "feasibility": 0.2675242252435242,
+        "laplace": 0.21540452215202668,
+        "grid": 0.2084099722399795
+      }
+    },
+    "2023-10-25": {
+      "warnings": 352,
+      "reachable": 62,
+      "flips": 22,
+      "prior_n": 5652,
+      "brier": {
+        "constant": 0.32318706835630806,
+        "feasibility": 0.23250117055733382,
+        "laplace": 0.20686299485256904,
+        "grid": 0.20502147681322958
+      }
+    },
+    "2023-10-26": {
+      "warnings": 283,
+      "reachable": 47,
+      "flips": 8,
+      "prior_n": 6004,
+      "brier": {
+        "constant": 0.1560105256767074,
+        "feasibility": 0.15777319424057507,
+        "laplace": 0.1610046961597503,
+        "grid": 0.16661638234179219
+      }
+    },
+    "2023-10-27": {
+      "warnings": 344,
+      "reachable": 54,
+      "flips": 18,
+      "prior_n": 6287,
+      "brier": {
+        "constant": 0.3037718443187382,
+        "feasibility": 0.22385000752066342,
+        "laplace": 0.17846879766814241,
+        "grid": 0.17680585620491204
+      }
+    },
+    "2023-10-30": {
+      "warnings": 301,
+      "reachable": 63,
+      "flips": 18,
+      "prior_n": 6631,
+      "brier": {
+        "constant": 0.26058957132126653,
+        "feasibility": 0.2041674336588954,
+        "laplace": 0.18805166711764734,
+        "grid": 0.1899014883079233
+      }
+    },
+    "2023-10-31": {
+      "warnings": 343,
+      "reachable": 59,
+      "flips": 13,
+      "prior_n": 6932,
+      "brier": {
+        "constant": 0.20131449582520694,
+        "feasibility": 0.17728560212615072,
+        "laplace": 0.18716049452605174,
+        "grid": 0.19130251167770368
+      }
+    },
+    "2023-11-01": {
+      "warnings": 347,
+      "reachable": 48,
+      "flips": 13,
+      "prior_n": 7275,
+      "brier": {
+        "constant": 0.24713183519904267,
+        "feasibility": 0.19788447610733276,
+        "laplace": 0.19239408436263505,
+        "grid": 0.19182524999398823
+      }
+    },
+    "2023-11-02": {
+      "warnings": 353,
+      "reachable": 76,
+      "flips": 27,
+      "prior_n": 7622,
+      "brier": {
+        "constant": 0.32374886998559943,
+        "feasibility": 0.23329506294756255,
+        "laplace": 0.18512506326879055,
+        "grid": 0.18279860749929924
+      }
+    },
+    "2023-11-03": {
+      "warnings": 353,
+      "reachable": 69,
+      "flips": 30,
+      "prior_n": 7975,
+      "brier": {
+        "constant": 0.3947201899612224,
+        "feasibility": 0.2656198021767793,
+        "laplace": 0.2476501658530216,
+        "grid": 0.24391194952377146
+      }
+    },
+    "2023-11-06": {
+      "warnings": 313,
+      "reachable": 65,
+      "flips": 20,
+      "prior_n": 8328,
+      "brier": {
+        "constant": 0.2792472416132657,
+        "feasibility": 0.21306651499498938,
+        "laplace": 0.1785507394931002,
+        "grid": 0.17812183207913268
+      }
+    },
+    "2023-11-07": {
+      "warnings": 343,
+      "reachable": 63,
+      "flips": 17,
+      "prior_n": 8641,
+      "brier": {
+        "constant": 0.24499232022307185,
+        "feasibility": 0.1979988819122402,
+        "laplace": 0.18386011255529638,
+        "grid": 0.18625945798076762
+      }
+    },
+    "2023-11-08": {
+      "warnings": 353,
+      "reachable": 64,
+      "flips": 19,
+      "prior_n": 8984,
+      "brier": {
+        "constant": 0.269301514054492,
+        "feasibility": 0.20874844215293198,
+        "laplace": 0.18346283392102514,
+        "grid": 0.1808272652638568
+      }
+    },
+    "2023-11-09": {
+      "warnings": 323,
+      "reachable": 34,
+      "flips": 12,
+      "prior_n": 9337,
+      "brier": {
+        "constant": 0.31960394982639156,
+        "feasibility": 0.2312162671742938,
+        "laplace": 0.18741188291482194,
+        "grid": 0.18683160008594196
+      }
+    },
+    "2023-11-10": {
+      "warnings": 353,
+      "reachable": 84,
+      "flips": 24,
+      "prior_n": 9660,
+      "brier": {
+        "constant": 0.2594360693879163,
+        "feasibility": 0.20430720934065602,
+        "laplace": 0.1802633479721553,
+        "grid": 0.18062195139667064
+      }
+    }
+  },
+  "subsets": {
+    "all": {
+      "n": 10013,
+      "reversals": 511,
+      "prevalence": 0.051033656246879056,
+      "models": {
+        "constant": {
+          "brier": 0.04845447133166621,
+          "log_loss": 0.20181194624823207,
+          "mean_probability": 0.050782328544981145,
+          "spearman": -0.006865878025442177,
+          "auc": 0.49099870209629365,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 5068,
+              "mean_predicted": 0.04735936573295899,
+              "observed": 0.05110497237569061
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 4945,
+              "mean_predicted": 0.05429043279803035,
+              "observed": 0.05096056622851365
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            }
+          ]
+        },
+        "feasibility": {
+          "brier": 0.03579394600642552,
+          "log_loss": 0.1040398789057008,
+          "mean_probability": 0.049809505515029814,
+          "spearman": 0.5059164313955405,
+          "auc": 0.9340398416483335,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 8313,
+              "mean_predicted": 0.0,
+              "observed": 0.0
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 1700,
+              "mean_predicted": 0.29337798748352556,
+              "observed": 0.30058823529411766
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            }
+          ]
+        },
+        "laplace": {
+          "brier": 0.03177746836025247,
+          "log_loss": 0.09368566078220296,
+          "mean_probability": 0.049050726957269836,
+          "spearman": 0.5405765359437119,
+          "auc": 0.9637791776043853,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 8313,
+              "mean_predicted": 0.0,
+              "observed": 0.0
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 179,
+              "mean_predicted": 0.08293874536011082,
+              "observed": 0.0446927374301676
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 390,
+              "mean_predicted": 0.14576312735333202,
+              "observed": 0.15897435897435896
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 470,
+              "mean_predicted": 0.27471248875261156,
+              "observed": 0.2851063829787234
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 661,
+              "mean_predicted": 0.43923813044199117,
+              "observed": 0.46444780635400906
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            }
+          ]
+        },
+        "grid": {
+          "brier": 0.03171130191926179,
+          "log_loss": 0.09342735456357017,
+          "mean_probability": 0.05089446918795703,
+          "spearman": 0.5407478148991239,
+          "auc": 0.9639261236999853,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 8338,
+              "mean_predicted": 0.00014359861207008907,
+              "observed": 0.00023986567522187575
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 204,
+              "mean_predicted": 0.07413375436282686,
+              "observed": 0.05392156862745098
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 321,
+              "mean_predicted": 0.14744032419841763,
+              "observed": 0.16510903426791276
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 405,
+              "mean_predicted": 0.2756511121265602,
+              "observed": 0.2814814814814815
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 605,
+              "mean_predicted": 0.43460901286908543,
+              "observed": 0.42644628099173554
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 140,
+              "mean_predicted": 0.5098586542629361,
+              "observed": 0.5214285714285715
+            }
+          ]
+        }
+      },
+      "paired": {
+        "constant": {
+          "grid_minus_control": -0.01674316941240441,
+          "ci95": [
+            -0.020005123966084577,
+            -0.012330850413632306
+          ]
+        },
+        "feasibility": {
+          "grid_minus_control": -0.004082644087163729,
+          "ci95": [
+            -0.0054122464228712535,
+            -0.0024317286388464278
+          ]
+        },
+        "laplace": {
+          "grid_minus_control": -6.616644099067711e-05,
+          "ci95": [
+            -0.00022254772409448795,
+            0.00012209170964373647
+          ]
+        }
+      }
+    },
+    "reachable": {
+      "n": 1700,
+      "reversals": 511,
+      "prevalence": 0.30058823529411766,
+      "models": {
+        "constant": {
+          "brier": 0.2726742269684207,
+          "log_loss": 0.9337791110752195,
+          "mean_probability": 0.0508043693505653,
+          "spearman": 0.0013249624029599868,
+          "auc": 0.5008336364489226,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 857,
+              "mean_predicted": 0.04714834002511629,
+              "observed": 0.30221703617269546
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 843,
+              "mean_predicted": 0.054521115651763166,
+              "observed": 0.298932384341637
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            }
+          ]
+        },
+        "feasibility": {
+          "brier": 0.21082634197784633,
+          "log_loss": 0.6127899967521326,
+          "mean_probability": 0.29337798748352556,
+          "spearman": -0.04311425043313924,
+          "auc": 0.47287348641082066,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 1700,
+              "mean_predicted": 0.29337798748352556,
+              "observed": 0.30058823529411766
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            }
+          ]
+        },
+        "laplace": {
+          "brier": 0.18716928864188703,
+          "log_loss": 0.5518036520047305,
+          "mean_probability": 0.28890878177831936,
+          "spearman": 0.3344057705792029,
+          "auc": 0.7105380534876946,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 179,
+              "mean_predicted": 0.08293874536011082,
+              "observed": 0.0446927374301676
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 390,
+              "mean_predicted": 0.14576312735333202,
+              "observed": 0.15897435897435896
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 470,
+              "mean_predicted": 0.27471248875261156,
+              "observed": 0.2851063829787234
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 661,
+              "mean_predicted": 0.43923813044199117,
+              "observed": 0.46444780635400906
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            }
+          ]
+        },
+        "grid": {
+          "brier": 0.18677956830445194,
+          "log_loss": 0.5502822283769833,
+          "mean_probability": 0.29976842351706695,
+          "spearman": 0.3362710093333665,
+          "auc": 0.7117123863728009,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 25,
+              "mean_predicted": 0.04789300909761611,
+              "observed": 0.08
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 204,
+              "mean_predicted": 0.07413375436282686,
+              "observed": 0.05392156862745098
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 321,
+              "mean_predicted": 0.14744032419841763,
+              "observed": 0.16510903426791276
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 405,
+              "mean_predicted": 0.2756511121265602,
+              "observed": 0.2814814814814815
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 605,
+              "mean_predicted": 0.43460901286908543,
+              "observed": 0.42644628099173554
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 140,
+              "mean_predicted": 0.5098586542629361,
+              "observed": 0.5214285714285715
+            }
+          ]
+        }
+      },
+      "paired": {
+        "constant": {
+          "grid_minus_control": -0.08589465866396874,
+          "ci95": [
+            -0.10170671002392549,
+            -0.06506792013115308
+          ]
+        },
+        "feasibility": {
+          "grid_minus_control": -0.02404677367339436,
+          "ci95": [
+            -0.03057133174779761,
+            -0.015466564327252408
+          ]
+        },
+        "laplace": {
+          "grid_minus_control": -0.00038972033743508815,
+          "ci95": [
+            -0.0012504906101963279,
+            0.0007732879656324444
+          ]
+        }
+      }
+    },
+    "held_reachable": {
+      "n": 882,
+      "reversals": 228,
+      "prevalence": 0.2585034013605442,
+      "models": {
+        "constant": {
+          "brier": 0.23492923336179766,
+          "log_loss": 0.8109101879722037,
+          "mean_probability": 0.05080596748313922,
+          "spearman": -0.0018574924187172125,
+          "auc": 0.4987760877729492,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 433,
+              "mean_predicted": 0.04718565175957432,
+              "observed": 0.2586605080831409
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 449,
+              "mean_predicted": 0.05429727418314724,
+              "observed": 0.2583518930957684
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            }
+          ]
+        },
+        "feasibility": {
+          "brier": 0.19313035935491105,
+          "log_loss": 0.5749955161961813,
+          "mean_probability": 0.29497356621630966,
+          "spearman": -0.023628321370147993,
+          "auc": 0.484431165835077,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 882,
+              "mean_predicted": 0.29497356621630966,
+              "observed": 0.2585034013605442
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            }
+          ]
+        },
+        "laplace": {
+          "brier": 0.17557739943152936,
+          "log_loss": 0.5262002758087712,
+          "mean_probability": 0.2700854630339234,
+          "spearman": 0.29450292423366636,
+          "auc": 0.6941828960781158,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 106,
+              "mean_predicted": 0.08284549817516884,
+              "observed": 0.03773584905660377
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 230,
+              "mean_predicted": 0.14450246973244968,
+              "observed": 0.16956521739130434
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 254,
+              "mean_predicted": 0.27238491864653097,
+              "observed": 0.24803149606299213
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 292,
+              "mean_predicted": 0.4349740349817474,
+              "observed": 0.4178082191780822
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 0,
+              "mean_predicted": null,
+              "observed": null
+            }
+          ]
+        },
+        "grid": {
+          "brier": 0.1761594368698336,
+          "log_loss": 0.5263410669389547,
+          "mean_probability": 0.2796526358654806,
+          "spearman": 0.2976305265325073,
+          "auc": 0.6962451043510918,
+          "bins": [
+            {
+              "low": 0.0,
+              "high": 0.05,
+              "n": 13,
+              "mean_predicted": 0.047355933253642596,
+              "observed": 0.0
+            },
+            {
+              "low": 0.05,
+              "high": 0.1,
+              "n": 128,
+              "mean_predicted": 0.0738369750606199,
+              "observed": 0.0625
+            },
+            {
+              "low": 0.1,
+              "high": 0.2,
+              "n": 186,
+              "mean_predicted": 0.14778682682031086,
+              "observed": 0.1774193548387097
+            },
+            {
+              "low": 0.2,
+              "high": 0.35,
+              "n": 217,
+              "mean_predicted": 0.27284346446909485,
+              "observed": 0.2488479262672811
+            },
+            {
+              "low": 0.35,
+              "high": 0.5,
+              "n": 285,
+              "mean_predicted": 0.4312861337002716,
+              "observed": 0.3684210526315789
+            },
+            {
+              "low": 0.5,
+              "high": 1.0,
+              "n": 53,
+              "mean_predicted": 0.5089610417046863,
+              "observed": 0.5283018867924528
+            }
+          ]
+        }
+      },
+      "paired": {
+        "constant": {
+          "grid_minus_control": -0.05876979649196406,
+          "ci95": [
+            -0.07288697847194892,
+            -0.04434495468955064
+          ]
+        },
+        "feasibility": {
+          "grid_minus_control": -0.016970922485077446,
+          "ci95": [
+            -0.024066395019774315,
+            -0.010321085198213894
+          ]
+        },
+        "laplace": {
+          "grid_minus_control": 0.0005820374383042168,
+          "ci95": [
+            -0.0002163877250917428,
+            0.0013841479813862852
+          ]
+        }
+      }
+    }
+  },
+  "parent_economics": {
+    "0": {
+      "trades": 212,
+      "gross": 68.0,
+      "costs": {
+        "3": {
+          "net": -568.0,
+          "without_three_best": -1347.5,
+          "marked_drawdown": 2037.0,
+          "intrabar_drawdown_lower": 2059.5,
+          "intrabar_drawdown_upper": 2059.5,
+          "marked_budget_margin": -537.0,
+          "intrabar_upper_budget_margin": -559.5,
+          "drawdown_budget": 1500.0
+        },
+        "6": {
+          "net": -1204.0,
+          "without_three_best": -1974.5,
+          "marked_drawdown": 2295.0,
+          "intrabar_drawdown_lower": 2317.5,
+          "intrabar_drawdown_upper": 2317.5,
+          "marked_budget_margin": -795.0,
+          "intrabar_upper_budget_margin": -817.5,
+          "drawdown_budget": 1500.0
+        },
+        "9": {
+          "net": -1840.0,
+          "without_three_best": -2601.5,
+          "marked_drawdown": 2562.5,
+          "intrabar_drawdown_lower": 2589.0,
+          "intrabar_drawdown_upper": 2589.0,
+          "marked_budget_margin": -1062.5,
+          "intrabar_upper_budget_margin": -1089.0,
+          "drawdown_budget": 1500.0
+        }
+      }
+    },
+    "1": {
+      "trades": 204,
+      "gross": 249.5,
+      "costs": {
+        "3": {
+          "net": -362.5,
+          "without_three_best": -1230.5,
+          "marked_drawdown": 1649.0,
+          "intrabar_drawdown_lower": 1677.0,
+          "intrabar_drawdown_upper": 1677.0,
+          "marked_budget_margin": -149.0,
+          "intrabar_upper_budget_margin": -177.0,
+          "drawdown_budget": 1500.0
+        },
+        "6": {
+          "net": -974.5,
+          "without_three_best": -1833.5,
+          "marked_drawdown": 1868.0,
+          "intrabar_drawdown_lower": 1899.0,
+          "intrabar_drawdown_upper": 1899.0,
+          "marked_budget_margin": -368.0,
+          "intrabar_upper_budget_margin": -399.0,
+          "drawdown_budget": 1500.0
+        },
+        "9": {
+          "net": -1586.5,
+          "without_three_best": -2436.5,
+          "marked_drawdown": 2155.5,
+          "intrabar_drawdown_lower": 2179.5,
+          "intrabar_drawdown_upper": 2179.5,
+          "marked_budget_margin": -655.5,
+          "intrabar_upper_budget_margin": -679.5,
+          "drawdown_budget": 1500.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "contracts": {
+    "2022": {
+      "receipt": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q4-2022.csv?datasetVersionNumber=1",
+        "etag": "7202a6fa1e5ae51f07295b31ab822680",
+        "sha256": "17f2b64bcf90ac22dbee62158be02e82f278a7998afed388c338e3304d6f8cc8",
+        "bytes": 3080162,
+        "symbol": "MNQZ2",
+        "instrument_id": 20332,
+        "source_rows": 30727,
+        "rtype": 33,
+        "publisher_id": 1,
+        "portara_sha256": "6143d8cf5483df093a89a5fc0cc248b254cad2a92b5c4a9baee6b96c79b8e307"
+      },
+      "rth_vendor_minutes": 387,
+      "shift": {
+        "-1": {
+          "n": 387,
+          "median_close_error_pts": 4.0,
+          "within_one_point": 0.12661498708010335,
+          "volume_within_tolerance": 0.08785529715762273,
+          "field_exact": {
+            "open": 0.028423772609819122,
+            "high": 0.031007751937984496,
+            "low": 0.031007751937984496,
+            "close": 0.023255813953488372,
+            "volume": 0.002583979328165375
+          },
+          "all_ohlcv_exact": 0
+        },
+        "0": {
+          "n": 387,
+          "median_close_error_pts": 0.0,
+          "within_one_point": 0.9974160206718347,
+          "volume_within_tolerance": 1.0,
+          "field_exact": {
+            "open": 0.9896640826873385,
+            "high": 1.0,
+            "low": 1.0,
+            "close": 0.9844961240310077,
+            "volume": 0.9638242894056848
+          },
+          "all_ohlcv_exact": 372
+        },
+        "1": {
+          "n": 387,
+          "median_close_error_pts": 4.0,
+          "within_one_point": 0.12661498708010335,
+          "volume_within_tolerance": 0.09302325581395349,
+          "field_exact": {
+            "open": 0.028423772609819122,
+            "high": 0.031007751937984496,
+            "low": 0.031007751937984496,
+            "close": 0.023255813953488372,
+            "volume": 0.002583979328165375
+          },
+          "all_ohlcv_exact": 0
+        }
+      },
+      "all_clock_concordance": {
+        "n": 1000,
+        "median_close_error_pts": 0.0,
+        "within_one_point": 0.999,
+        "volume_within_tolerance": 1.0,
+        "field_exact": {
+          "open": 0.996,
+          "high": 1.0,
+          "low": 1.0,
+          "close": 0.994,
+          "volume": 0.986
+        },
+        "all_ohlcv_exact": 985
+      }
+    },
+    "2023": {
+      "receipt": {
+        "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q4-2023.csv?datasetVersionNumber=1",
+        "etag": "543e97077b62c2303efd5bc29bf5b5ee",
+        "sha256": "a5d7bc9c2dcbb055a62d4ba968d0486d43a44bfa050f796f6575c7945b239469",
+        "bytes": 6951785,
+        "symbol": "MNQZ3",
+        "instrument_id": 34070,
+        "source_rows": 74937,
+        "rtype": 33,
+        "publisher_id": 1,
+        "portara_sha256": "c38430c0ff4ca2c9b86020f64ff9b11f2c7bfba532e1547d609cb2c816cbc34c"
+      },
+      "rth_vendor_minutes": 55,
+      "shift": {
+        "-1": {
+          "n": 54,
+          "median_close_error_pts": 4.125,
+          "within_one_point": 0.18518518518518517,
+          "volume_within_tolerance": 0.16666666666666666,
+          "field_exact": {
+            "open": 0.05555555555555555,
+            "high": 0.018518518518518517,
+            "low": 0.037037037037037035,
+            "close": 0.037037037037037035,
+            "volume": 0.018518518518518517
+          },
+          "all_ohlcv_exact": 0
+        },
+        "0": {
+          "n": 54,
+          "median_close_error_pts": 0.0,
+          "within_one_point": 0.9814814814814815,
+          "volume_within_tolerance": 1.0,
+          "field_exact": {
+            "open": 0.9814814814814815,
+            "high": 1.0,
+            "low": 0.9814814814814815,
+            "close": 0.9814814814814815,
+            "volume": 0.9629629629629629
+          },
+          "all_ohlcv_exact": 51
+        },
+        "1": {
+          "n": 54,
+          "median_close_error_pts": 4.0,
+          "within_one_point": 0.18518518518518517,
+          "volume_within_tolerance": 0.16666666666666666,
+          "field_exact": {
+            "open": 0.05555555555555555,
+            "high": 0.018518518518518517,
+            "low": 0.05555555555555555,
+            "close": 0.037037037037037035,
+            "volume": 0.018518518518518517
+          },
+          "all_ohlcv_exact": 0
+        }
+      },
+      "all_clock_concordance": {
+        "n": 999,
+        "median_close_error_pts": 0.0,
+        "within_one_point": 0.998998998998999,
+        "volume_within_tolerance": 0.997997997997998,
+        "field_exact": {
+          "open": 0.997997997997998,
+          "high": 1.0,
+          "low": 0.997997997997998,
+          "close": 0.997997997997998,
+          "volume": 0.995995995995996
+        },
+        "all_ohlcv_exact": 994
+      }
+    }
+  },
+  "pooled_rth": {
+    "-1": {
+      "n": 441,
+      "median_close_error_pts": 4.0,
+      "within_one_point": 0.13378684807256236,
+      "volume_within_tolerance": 0.09750566893424037,
+      "field_exact": {
+        "open": 0.031746031746031744,
+        "high": 0.02947845804988662,
+        "low": 0.031746031746031744,
+        "close": 0.024943310657596373,
+        "volume": 0.0045351473922902496
+      },
+      "all_ohlcv_exact": 0
+    },
+    "0": {
+      "n": 441,
+      "median_close_error_pts": 0.0,
+      "within_one_point": 0.9954648526077098,
+      "volume_within_tolerance": 1.0,
+      "field_exact": {
+        "open": 0.9886621315192744,
+        "high": 1.0,
+        "low": 0.9977324263038548,
+        "close": 0.9841269841269841,
+        "volume": 0.963718820861678
+      },
+      "all_ohlcv_exact": 423
+    },
+    "1": {
+      "n": 441,
+      "median_close_error_pts": 4.0,
+      "within_one_point": 0.13378684807256236,
+      "volume_within_tolerance": 0.10204081632653061,
+      "field_exact": {
+        "open": 0.031746031746031744,
+        "high": 0.02947845804988662,
+        "low": 0.034013605442176874,
+        "close": 0.024943310657596373,
+        "volume": 0.0045351473922902496
+      },
+      "all_ohlcv_exact": 0
+    }
+  },
+  "passed": true
+}

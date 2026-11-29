@@ -1,0 +1,1008 @@
+{
+  "source": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q4-2024.csv?datasetVersionNumber=1",
+    "bytes": 7648205,
+    "md5": "87eecb03892d4c3954708864838e165c",
+    "sha256": "faad2f3fffb8e19ef93e1866a5c7c9c1102a78f059fc4ba8846e5a13ea8a4308",
+    "symbol": "MNQZ4",
+    "publisher_id": 1,
+    "rtype": 33,
+    "observation_cross_checked": false,
+    "archive_rows": 90341,
+    "source_rows": 80371,
+    "instrument_id": 42008411
+  },
+  "duration_reference": "e0d2b6a",
+  "session_timezone": "America/New_York",
+  "coverage": {
+    "expected_sessions": 40,
+    "complete_sessions": 40,
+    "expected_minutes": 15600,
+    "qualified_minutes": 15600,
+    "daily": [
+      {
+        "date": "2024-10-01",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-02",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-03",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-04",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-07",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-08",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-09",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-10",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-11",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-14",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-15",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-16",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-17",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-18",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-21",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-22",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-23",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-24",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-25",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-28",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-29",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-30",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-10-31",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-01",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-04",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-05",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-06",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-07",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-08",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-11",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-12",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-13",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-14",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-15",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-18",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-19",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-20",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-21",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-22",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      },
+      {
+        "date": "2024-11-25",
+        "qualified_minutes": 390,
+        "missing_minutes": []
+      }
+    ]
+  },
+  "warmup_matured_outcomes": 20,
+  "bootstrap": {
+    "draws": 10000,
+    "block_length_sessions": 5,
+    "seed": 2711,
+    "resampling": "circular",
+    "weighting": "positions"
+  },
+  "primary_minimum_scored_positions": 100,
+  "primary_minimum_scored_sessions": 20,
+  "primary": {
+    "extra_delay_minutes": 0,
+    "original_positions": 383,
+    "first_decisions": 199,
+    "executable_outcomes": 199,
+    "scored_positions": 179,
+    "warmup_outcomes": 20,
+    "scored_dates": [
+      "2024-10-07",
+      "2024-10-08",
+      "2024-10-09",
+      "2024-10-10",
+      "2024-10-11",
+      "2024-10-14",
+      "2024-10-15",
+      "2024-10-16",
+      "2024-10-17",
+      "2024-10-18",
+      "2024-10-21",
+      "2024-10-22",
+      "2024-10-23",
+      "2024-10-24",
+      "2024-10-25",
+      "2024-10-28",
+      "2024-10-29",
+      "2024-10-30",
+      "2024-10-31",
+      "2024-11-01",
+      "2024-11-04",
+      "2024-11-05",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-14",
+      "2024-11-15",
+      "2024-11-18",
+      "2024-11-19",
+      "2024-11-20",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-25"
+    ],
+    "post_warmup_dates": [
+      "2024-10-07",
+      "2024-10-08",
+      "2024-10-09",
+      "2024-10-10",
+      "2024-10-11",
+      "2024-10-14",
+      "2024-10-15",
+      "2024-10-16",
+      "2024-10-17",
+      "2024-10-18",
+      "2024-10-21",
+      "2024-10-22",
+      "2024-10-23",
+      "2024-10-24",
+      "2024-10-25",
+      "2024-10-28",
+      "2024-10-29",
+      "2024-10-30",
+      "2024-10-31",
+      "2024-11-01",
+      "2024-11-04",
+      "2024-11-05",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-14",
+      "2024-11-15",
+      "2024-11-18",
+      "2024-11-19",
+      "2024-11-20",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-25"
+    ],
+    "scored_session_count": 36,
+    "post_warmup_session_count": 36,
+    "median_actual_minutes": 15.0,
+    "forecasts": {
+      "conditioned": {
+        "log_mse": 0.8981744462162313,
+        "median_prediction_minutes": 13.377096342560195
+      },
+      "unconditional": {
+        "log_mse": 0.9355489492832253,
+        "median_prediction_minutes": 12.289521313079224
+      }
+    },
+    "paired_conditioned_minus_unconditional": {
+      "difference": -0.03737450306699406,
+      "ci95": [
+        -0.059482254812024835,
+        -0.016229125058617882
+      ]
+    },
+    "daily": [
+      {
+        "date": "2024-10-01",
+        "original_positions": 8,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 0
+      },
+      {
+        "date": "2024-10-02",
+        "original_positions": 9,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 0
+      },
+      {
+        "date": "2024-10-03",
+        "original_positions": 8,
+        "first_decisions": 2,
+        "executable_outcomes": 2,
+        "scored_positions": 0
+      },
+      {
+        "date": "2024-10-04",
+        "original_positions": 11,
+        "first_decisions": 8,
+        "executable_outcomes": 8,
+        "scored_positions": 0
+      },
+      {
+        "date": "2024-10-07",
+        "original_positions": 11,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-10-08",
+        "original_positions": 13,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-10-09",
+        "original_positions": 13,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-10-10",
+        "original_positions": 11,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-10-11",
+        "original_positions": 6,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-14",
+        "original_positions": 9,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-15",
+        "original_positions": 9,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-10-16",
+        "original_positions": 8,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-10-17",
+        "original_positions": 7,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-10-18",
+        "original_positions": 10,
+        "first_decisions": 7,
+        "executable_outcomes": 7,
+        "scored_positions": 7
+      },
+      {
+        "date": "2024-10-21",
+        "original_positions": 10,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-10-22",
+        "original_positions": 6,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-23",
+        "original_positions": 12,
+        "first_decisions": 7,
+        "executable_outcomes": 7,
+        "scored_positions": 7
+      },
+      {
+        "date": "2024-10-24",
+        "original_positions": 11,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-10-25",
+        "original_positions": 14,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-10-28",
+        "original_positions": 11,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-29",
+        "original_positions": 9,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-10-30",
+        "original_positions": 11,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-10-31",
+        "original_positions": 14,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-11-01",
+        "original_positions": 12,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-11-04",
+        "original_positions": 10,
+        "first_decisions": 8,
+        "executable_outcomes": 8,
+        "scored_positions": 8
+      },
+      {
+        "date": "2024-11-05",
+        "original_positions": 11,
+        "first_decisions": 8,
+        "executable_outcomes": 8,
+        "scored_positions": 8
+      },
+      {
+        "date": "2024-11-06",
+        "original_positions": 9,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-11-07",
+        "original_positions": 11,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-11-08",
+        "original_positions": 6,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-11-11",
+        "original_positions": 8,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-11-12",
+        "original_positions": 7,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-11-13",
+        "original_positions": 9,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-11-14",
+        "original_positions": 10,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-11-15",
+        "original_positions": 12,
+        "first_decisions": 7,
+        "executable_outcomes": 7,
+        "scored_positions": 7
+      },
+      {
+        "date": "2024-11-18",
+        "original_positions": 9,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-11-19",
+        "original_positions": 10,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-11-20",
+        "original_positions": 8,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-11-21",
+        "original_positions": 7,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-11-22",
+        "original_positions": 7,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-11-25",
+        "original_positions": 6,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      }
+    ]
+  },
+  "secondary": {
+    "extra_delay_minutes": 1,
+    "original_positions": 364,
+    "first_decisions": 180,
+    "executable_outcomes": 180,
+    "scored_positions": 160,
+    "warmup_outcomes": 20,
+    "scored_dates": [
+      "2024-10-07",
+      "2024-10-08",
+      "2024-10-09",
+      "2024-10-10",
+      "2024-10-11",
+      "2024-10-14",
+      "2024-10-15",
+      "2024-10-16",
+      "2024-10-17",
+      "2024-10-18",
+      "2024-10-21",
+      "2024-10-22",
+      "2024-10-23",
+      "2024-10-24",
+      "2024-10-25",
+      "2024-10-28",
+      "2024-10-29",
+      "2024-10-30",
+      "2024-10-31",
+      "2024-11-01",
+      "2024-11-04",
+      "2024-11-05",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-14",
+      "2024-11-15",
+      "2024-11-18",
+      "2024-11-19",
+      "2024-11-20",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-25"
+    ],
+    "post_warmup_dates": [
+      "2024-10-07",
+      "2024-10-08",
+      "2024-10-09",
+      "2024-10-10",
+      "2024-10-11",
+      "2024-10-14",
+      "2024-10-15",
+      "2024-10-16",
+      "2024-10-17",
+      "2024-10-18",
+      "2024-10-21",
+      "2024-10-22",
+      "2024-10-23",
+      "2024-10-24",
+      "2024-10-25",
+      "2024-10-28",
+      "2024-10-29",
+      "2024-10-30",
+      "2024-10-31",
+      "2024-11-01",
+      "2024-11-04",
+      "2024-11-05",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-14",
+      "2024-11-15",
+      "2024-11-18",
+      "2024-11-19",
+      "2024-11-20",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-25"
+    ],
+    "scored_session_count": 36,
+    "post_warmup_session_count": 36,
+    "median_actual_minutes": 16.0,
+    "forecasts": {
+      "conditioned": {
+        "log_mse": 1.0190689598530716,
+        "median_prediction_minutes": 13.040148068335924
+      },
+      "unconditional": {
+        "log_mse": 1.0406452555225778,
+        "median_prediction_minutes": 12.196876848074679
+      }
+    },
+    "paired_conditioned_minus_unconditional": {
+      "difference": -0.021576295669506262,
+      "ci95": [
+        -0.04843140028912435,
+        0.004894984569419076
+      ]
+    },
+    "daily": [
+      {
+        "date": "2024-10-01",
+        "original_positions": 8,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 0
+      },
+      {
+        "date": "2024-10-02",
+        "original_positions": 7,
+        "first_decisions": 2,
+        "executable_outcomes": 2,
+        "scored_positions": 0
+      },
+      {
+        "date": "2024-10-03",
+        "original_positions": 8,
+        "first_decisions": 2,
+        "executable_outcomes": 2,
+        "scored_positions": 0
+      },
+      {
+        "date": "2024-10-04",
+        "original_positions": 11,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 0
+      },
+      {
+        "date": "2024-10-07",
+        "original_positions": 10,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 1
+      },
+      {
+        "date": "2024-10-08",
+        "original_positions": 11,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-09",
+        "original_positions": 13,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-10",
+        "original_positions": 10,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-11",
+        "original_positions": 6,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-14",
+        "original_positions": 9,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-10-15",
+        "original_positions": 9,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-16",
+        "original_positions": 7,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-17",
+        "original_positions": 7,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-10-18",
+        "original_positions": 10,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-10-21",
+        "original_positions": 10,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-10-22",
+        "original_positions": 6,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-10-23",
+        "original_positions": 12,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-10-24",
+        "original_positions": 11,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-10-25",
+        "original_positions": 14,
+        "first_decisions": 7,
+        "executable_outcomes": 7,
+        "scored_positions": 7
+      },
+      {
+        "date": "2024-10-28",
+        "original_positions": 10,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-10-29",
+        "original_positions": 8,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-10-30",
+        "original_positions": 8,
+        "first_decisions": 2,
+        "executable_outcomes": 2,
+        "scored_positions": 2
+      },
+      {
+        "date": "2024-10-31",
+        "original_positions": 12,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-11-01",
+        "original_positions": 11,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-11-04",
+        "original_positions": 10,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-11-05",
+        "original_positions": 11,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-11-06",
+        "original_positions": 9,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-11-07",
+        "original_positions": 11,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-11-08",
+        "original_positions": 6,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-11-11",
+        "original_positions": 7,
+        "first_decisions": 7,
+        "executable_outcomes": 7,
+        "scored_positions": 7
+      },
+      {
+        "date": "2024-11-12",
+        "original_positions": 7,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-11-13",
+        "original_positions": 9,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-11-14",
+        "original_positions": 10,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-11-15",
+        "original_positions": 11,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-11-18",
+        "original_positions": 9,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      },
+      {
+        "date": "2024-11-19",
+        "original_positions": 9,
+        "first_decisions": 4,
+        "executable_outcomes": 4,
+        "scored_positions": 4
+      },
+      {
+        "date": "2024-11-20",
+        "original_positions": 7,
+        "first_decisions": 6,
+        "executable_outcomes": 6,
+        "scored_positions": 6
+      },
+      {
+        "date": "2024-11-21",
+        "original_positions": 7,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-11-22",
+        "original_positions": 7,
+        "first_decisions": 5,
+        "executable_outcomes": 5,
+        "scored_positions": 5
+      },
+      {
+        "date": "2024-11-25",
+        "original_positions": 6,
+        "first_decisions": 3,
+        "executable_outcomes": 3,
+        "scored_positions": 3
+      }
+    ]
+  },
+  "primary_result": "passed"
+}

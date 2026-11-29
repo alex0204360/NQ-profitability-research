@@ -1,0 +1,678 @@
+{
+  "discovery40": {
+    "0": {
+      "decisions": 218,
+      "original_trades": 394,
+      "models": {
+        "zero": {
+          "mse": 4782.78125,
+          "early": 0,
+          "increment_usd": 0.0,
+          "without_three_best": 0.0,
+          "costs": {
+            "3": {
+              "net": 1634.5,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            },
+            "6": {
+              "net": 452.5,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            },
+            "9": {
+              "net": -729.5,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            }
+          }
+        },
+        "pooled": {
+          "mse": 4881.944725723038,
+          "early": 213,
+          "increment_usd": -267.0,
+          "without_three_best": -2126.0,
+          "costs": {
+            "3": {
+              "net": 1367.5,
+              "saved_on_losers": 7207.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1444.5
+            },
+            "6": {
+              "net": 185.5,
+              "saved_on_losers": 7420.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1296.5
+            },
+            "9": {
+              "net": -996.5,
+              "saved_on_losers": 7488.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1228.0
+            }
+          }
+        },
+        "price": {
+          "mse": 4885.689167978387,
+          "early": 213,
+          "increment_usd": -267.0,
+          "without_three_best": -2126.0,
+          "costs": {
+            "3": {
+              "net": 1367.5,
+              "saved_on_losers": 7207.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1444.5
+            },
+            "6": {
+              "net": 185.5,
+              "saved_on_losers": 7420.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1296.5
+            },
+            "9": {
+              "net": -996.5,
+              "saved_on_losers": 7488.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1228.0
+            }
+          }
+        },
+        "volume_only": {
+          "mse": 4882.744606972635,
+          "early": 213,
+          "increment_usd": -267.0,
+          "without_three_best": -2126.0,
+          "costs": {
+            "3": {
+              "net": 1367.5,
+              "saved_on_losers": 7207.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1444.5
+            },
+            "6": {
+              "net": 185.5,
+              "saved_on_losers": 7420.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1296.5
+            },
+            "9": {
+              "net": -996.5,
+              "saved_on_losers": 7488.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1228.0
+            }
+          }
+        },
+        "joint": {
+          "mse": 4886.490733190968,
+          "early": 213,
+          "increment_usd": -267.0,
+          "without_three_best": -2126.0,
+          "costs": {
+            "3": {
+              "net": 1367.5,
+              "saved_on_losers": 7207.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1444.5
+            },
+            "6": {
+              "net": 185.5,
+              "saved_on_losers": 7420.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1296.5
+            },
+            "9": {
+              "net": -996.5,
+              "saved_on_losers": 7488.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8983.5,
+              "added_gain_on_winners": 1228.0
+            }
+          }
+        }
+      },
+      "paired_mse": {
+        "zero": {
+          "mean": 103.7094831909685,
+          "ci95": [
+            -30.894261547206774,
+            276.27234265616374
+          ]
+        },
+        "price": {
+          "mean": 0.8015652125825213,
+          "ci95": [
+            0.0056440834297484055,
+            1.8281840799851934
+          ]
+        }
+      }
+    },
+    "1": {
+      "decisions": 181,
+      "original_trades": 361,
+      "models": {
+        "zero": {
+          "mse": 5628.973066298343,
+          "early": 0,
+          "increment_usd": 0.0,
+          "without_three_best": 0.0,
+          "costs": {
+            "3": {
+              "net": 759.5,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            },
+            "6": {
+              "net": -323.5,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            },
+            "9": {
+              "net": -1406.5,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            }
+          }
+        },
+        "pooled": {
+          "mse": 5689.018769419219,
+          "early": 85,
+          "increment_usd": -250.0,
+          "without_three_best": -1106.0,
+          "costs": {
+            "3": {
+              "net": 509.5,
+              "saved_on_losers": 2020.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3127.5,
+              "added_gain_on_winners": 857.0
+            },
+            "6": {
+              "net": -573.5,
+              "saved_on_losers": 2052.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3127.5,
+              "added_gain_on_winners": 825.0
+            },
+            "9": {
+              "net": -1656.5,
+              "saved_on_losers": 2052.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3127.5,
+              "added_gain_on_winners": 820.5
+            }
+          }
+        },
+        "price": {
+          "mse": 5693.58558566915,
+          "early": 83,
+          "increment_usd": -413.0,
+          "without_three_best": -1269.0,
+          "costs": {
+            "3": {
+              "net": 346.5,
+              "saved_on_losers": 2057.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3253.0,
+              "added_gain_on_winners": 783.0
+            },
+            "6": {
+              "net": -736.5,
+              "saved_on_losers": 2089.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3253.0,
+              "added_gain_on_winners": 751.0
+            },
+            "9": {
+              "net": -1819.5,
+              "saved_on_losers": 2089.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3253.0,
+              "added_gain_on_winners": 746.5
+            }
+          }
+        },
+        "volume_only": {
+          "mse": 5690.028073091738,
+          "early": 89,
+          "increment_usd": -326.0,
+          "without_three_best": -1182.0,
+          "costs": {
+            "3": {
+              "net": 433.5,
+              "saved_on_losers": 2020.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3223.5,
+              "added_gain_on_winners": 877.0
+            },
+            "6": {
+              "net": -649.5,
+              "saved_on_losers": 2052.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3223.5,
+              "added_gain_on_winners": 845.0
+            },
+            "9": {
+              "net": -1732.5,
+              "saved_on_losers": 2052.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3223.5,
+              "added_gain_on_winners": 840.5
+            }
+          }
+        },
+        "joint": {
+          "mse": 5694.797416466408,
+          "early": 82,
+          "increment_usd": -387.0,
+          "without_three_best": -1243.0,
+          "costs": {
+            "3": {
+              "net": 372.5,
+              "saved_on_losers": 2057.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3227.0,
+              "added_gain_on_winners": 783.0
+            },
+            "6": {
+              "net": -710.5,
+              "saved_on_losers": 2089.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3227.0,
+              "added_gain_on_winners": 751.0
+            },
+            "9": {
+              "net": -1793.5,
+              "saved_on_losers": 2089.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 3227.0,
+              "added_gain_on_winners": 746.5
+            }
+          }
+        }
+      },
+      "paired_mse": {
+        "zero": {
+          "mean": 65.8243501680653,
+          "ci95": [
+            -28.72107180227798,
+            209.06423938280616
+          ]
+        },
+        "price": {
+          "mean": 1.2118307972584481,
+          "ci95": [
+            -0.1540721475681509,
+            2.431282999267001
+          ]
+        }
+      }
+    }
+  },
+  "external60": {
+    "0": {
+      "decisions": 272,
+      "original_trades": 541,
+      "models": {
+        "zero": {
+          "mse": 2686.2134650735293,
+          "early": 0,
+          "increment_usd": 0.0,
+          "without_three_best": 0.0,
+          "costs": {
+            "3": {
+              "net": -2198.0,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            },
+            "6": {
+              "net": -3821.0,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            },
+            "9": {
+              "net": -5444.0,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            }
+          }
+        },
+        "pooled": {
+          "mse": 2689.89749130466,
+          "early": 218,
+          "increment_usd": -154.0,
+          "without_three_best": -975.0,
+          "costs": {
+            "3": {
+              "net": -2352.0,
+              "saved_on_losers": 5941.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 7787.0,
+              "added_gain_on_winners": 1587.0
+            },
+            "6": {
+              "net": -3975.0,
+              "saved_on_losers": 6115.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 7787.0,
+              "added_gain_on_winners": 1517.5
+            },
+            "9": {
+              "net": -5598.0,
+              "saved_on_losers": 6196.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 7787.0,
+              "added_gain_on_winners": 1436.5
+            }
+          }
+        },
+        "price": {
+          "mse": 2690.8079940682337,
+          "early": 226,
+          "increment_usd": 481.5,
+          "without_three_best": -581.5,
+          "costs": {
+            "3": {
+              "net": -1716.5,
+              "saved_on_losers": 6663.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 7981.5,
+              "added_gain_on_winners": 1694.5
+            },
+            "6": {
+              "net": -3339.5,
+              "saved_on_losers": 6838.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 7981.5,
+              "added_gain_on_winners": 1625.0
+            },
+            "9": {
+              "net": -4962.5,
+              "saved_on_losers": 6919.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 7981.5,
+              "added_gain_on_winners": 1544.0
+            }
+          }
+        },
+        "volume_only": {
+          "mse": 2690.6338920195035,
+          "early": 221,
+          "increment_usd": 339.5,
+          "without_three_best": -723.5,
+          "costs": {
+            "3": {
+              "net": -1858.5,
+              "saved_on_losers": 6435.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 7895.0,
+              "added_gain_on_winners": 1694.5
+            },
+            "6": {
+              "net": -3481.5,
+              "saved_on_losers": 6609.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 7895.0,
+              "added_gain_on_winners": 1625.0
+            },
+            "9": {
+              "net": -5104.5,
+              "saved_on_losers": 6690.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 7895.0,
+              "added_gain_on_winners": 1544.0
+            }
+          }
+        },
+        "joint": {
+          "mse": 2691.2634962760417,
+          "early": 227,
+          "increment_usd": 388.0,
+          "without_three_best": -675.0,
+          "costs": {
+            "3": {
+              "net": -1810.0,
+              "saved_on_losers": 6663.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8075.0,
+              "added_gain_on_winners": 1694.5
+            },
+            "6": {
+              "net": -3433.0,
+              "saved_on_losers": 6838.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8075.0,
+              "added_gain_on_winners": 1625.0
+            },
+            "9": {
+              "net": -5056.0,
+              "saved_on_losers": 6919.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 8075.0,
+              "added_gain_on_winners": 1544.0
+            }
+          }
+        }
+      },
+      "paired_mse": {
+        "zero": {
+          "mean": 5.050031202512221,
+          "ci95": [
+            -55.107805483092335,
+            64.90980996218734
+          ]
+        },
+        "price": {
+          "mean": 0.45550220780771333,
+          "ci95": [
+            -3.273966325191898,
+            3.8299094505934326
+          ]
+        }
+      }
+    },
+    "1": {
+      "decisions": 252,
+      "original_trades": 509,
+      "models": {
+        "zero": {
+          "mse": 2418.592757936508,
+          "early": 0,
+          "increment_usd": 0.0,
+          "without_three_best": 0.0,
+          "costs": {
+            "3": {
+              "net": -1207.5,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            },
+            "6": {
+              "net": -2734.5,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            },
+            "9": {
+              "net": -4261.5,
+              "saved_on_losers": 0.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": -0.0,
+              "added_gain_on_winners": 0.0
+            }
+          }
+        },
+        "pooled": {
+          "mse": 2430.783648310317,
+          "early": 151,
+          "increment_usd": -28.0,
+          "without_three_best": -792.0,
+          "costs": {
+            "3": {
+              "net": -1235.5,
+              "saved_on_losers": 4152.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 5092.0,
+              "added_gain_on_winners": 912.0
+            },
+            "6": {
+              "net": -2762.5,
+              "saved_on_losers": 4168.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 5092.0,
+              "added_gain_on_winners": 896.0
+            },
+            "9": {
+              "net": -4289.5,
+              "saved_on_losers": 4302.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 5092.0,
+              "added_gain_on_winners": 761.5
+            }
+          }
+        },
+        "price": {
+          "mse": 2435.7829280130386,
+          "early": 148,
+          "increment_usd": -52.5,
+          "without_three_best": -816.5,
+          "costs": {
+            "3": {
+              "net": -1260.0,
+              "saved_on_losers": 4058.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 5022.5,
+              "added_gain_on_winners": 912.0
+            },
+            "6": {
+              "net": -2787.0,
+              "saved_on_losers": 4074.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 5022.5,
+              "added_gain_on_winners": 896.0
+            },
+            "9": {
+              "net": -4314.0,
+              "saved_on_losers": 4208.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 5022.5,
+              "added_gain_on_winners": 761.5
+            }
+          }
+        },
+        "volume_only": {
+          "mse": 2428.122400784412,
+          "early": 149,
+          "increment_usd": -329.0,
+          "without_three_best": -1093.0,
+          "costs": {
+            "3": {
+              "net": -1536.5,
+              "saved_on_losers": 3890.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 5153.0,
+              "added_gain_on_winners": 934.0
+            },
+            "6": {
+              "net": -3063.5,
+              "saved_on_losers": 3906.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 5153.0,
+              "added_gain_on_winners": 918.0
+            },
+            "9": {
+              "net": -4590.5,
+              "saved_on_losers": 4062.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 5153.0,
+              "added_gain_on_winners": 761.5
+            }
+          }
+        },
+        "joint": {
+          "mse": 2432.7188157077453,
+          "early": 139,
+          "increment_usd": -94.5,
+          "without_three_best": -858.5,
+          "costs": {
+            "3": {
+              "net": -1302.0,
+              "saved_on_losers": 3758.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 4764.5,
+              "added_gain_on_winners": 912.0
+            },
+            "6": {
+              "net": -2829.0,
+              "saved_on_losers": 3774.0,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 4764.5,
+              "added_gain_on_winners": 896.0
+            },
+            "9": {
+              "net": -4356.0,
+              "saved_on_losers": 3908.5,
+              "added_loss_on_losers": -0.0,
+              "surrendered_on_winners": 4764.5,
+              "added_gain_on_winners": 761.5
+            }
+          }
+        }
+      },
+      "paired_mse": {
+        "zero": {
+          "mean": 14.126057771237326,
+          "ci95": [
+            -21.46261033797803,
+            48.80093318669224
+          ]
+        },
+        "price": {
+          "mean": -3.0641123052934374,
+          "ci95": [
+            -9.732644774803564,
+            2.717731512407923
+          ]
+        }
+      }
+    }
+  },
+  "sha256": {
+    "first-decisions.csv.gz": "546fca10f1056be1ff5db1528d568f5648f80f40879b587b6b374f92fa88f8d6",
+    "trades.csv.gz": "c3b17ebf2451b19836e96c9359681dc0c7189305d06457724bbd7a0d97af0060"
+  }
+}

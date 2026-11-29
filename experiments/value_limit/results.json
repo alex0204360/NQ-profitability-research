@@ -1,0 +1,102 @@
+{
+  "A": {
+    "paths": [
+      {
+        "move_pts": 8,
+        "original_exit_reason": "time",
+        "original_side": "long",
+        "start_forecast": 0.8975906372070312,
+        "start_stock": 4.618006706237793,
+        "signed_hold_pts": 8.0,
+        "next_forecast": 33.1114387512207,
+        "next_stock": 0.0,
+        "next_charge": 0.0,
+        "flip": false
+      },
+      {
+        "move_pts": -24,
+        "original_exit_reason": "time",
+        "original_side": "long",
+        "start_forecast": 0.8975906372070312,
+        "start_stock": 4.618006706237793,
+        "signed_hold_pts": -24.0,
+        "next_forecast": -31.5406551361084,
+        "next_stock": 0.0,
+        "next_charge": 0.0,
+        "flip": true
+      }
+    ],
+    "adverse_tail": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "p_flip": 0.5,
+    "expected_signed_hold_pts": -8.0,
+    "expected_increment_usd": -16.0
+  },
+  "B": {
+    "paths": [
+      {
+        "move_pts": 24,
+        "original_exit_reason": "time",
+        "original_side": "long",
+        "start_forecast": 0.8975906372070312,
+        "start_stock": 4.618006706237793,
+        "signed_hold_pts": 24.0,
+        "next_forecast": 33.1114387512207,
+        "next_stock": 0.0,
+        "next_charge": 0.0,
+        "flip": false
+      },
+      {
+        "move_pts": -8,
+        "original_exit_reason": "time",
+        "original_side": "long",
+        "start_forecast": 0.8975906372070312,
+        "start_stock": 4.618006706237793,
+        "signed_hold_pts": -8.0,
+        "next_forecast": -31.5406551361084,
+        "next_stock": 0.0,
+        "next_charge": 0.0,
+        "flip": true
+      }
+    ],
+    "adverse_tail": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "p_flip": 0.5,
+    "expected_signed_hold_pts": 8.0,
+    "expected_increment_usd": 16.0
+  }
+}

@@ -83,6 +83,34 @@ class ReplayTest(unittest.TestCase):
         self.assertEqual(result["summary"]["drawdown_upper"], 10)
         self.assertEqual(result["summary"]["drawdown_close"], 10)
 
+    def test_scheduled_exits_preserve_matched_entries_and_remark_risk(self):
+        bars = session()
+        change(bars, 593, 100, high=102, low=99)
+        change(bars, 594, 101, high=101, low=95, close=95)
+        change(bars, 613, 100, high=101, low=99)
+        change(bars, 615, 102, high=103, low=80)
+        signals = pulse(590, 610)
+        original = simulate(bars, signals, delay=2, cost=2)
+        shortened = simulate(bars, signals, delay=2, cost=2, exit_schedule={
+            (bars[0]["date"], 590): 594, (bars[0]["date"], 610): 615,
+        })
+        fields = ("signal_minute", "entry_minute", "side", "entry_price")
+        self.assertEqual(
+            [tuple(t[field] for field in fields) for t in original["trades"]],
+            [tuple(t[field] for field in fields) for t in shortened["trades"]],
+        )
+        self.assertEqual([t["exit_minute"] for t in shortened["trades"]], [594, 615])
+        self.assertEqual([t["pnl"] for t in shortened["trades"]], [0, -6])
+        self.assertEqual(shortened["summary"]["drawdown_upper"], 9)
+        self.assertEqual(shortened["summary"]["drawdown_close"], 6)
+        self.assertGreater(original["summary"]["drawdown_upper"], 9)
+
+    def test_scheduled_exit_must_follow_entry_and_fit_original_window(self):
+        bars = session()
+        for exit_minute in (590, 591, 604, 592.0, None):
+            with self.subTest(exit_minute=exit_minute), self.assertRaisesRegex(ValueError, "invalid scheduled exit"):
+                simulate(bars, pulse(590), exit_schedule={(bars[0]["date"], 590): exit_minute})
+
     def test_signal_window_and_exact_session_minutes(self):
         bars = session()
         result = simulate(bars, pulse(942, 589, 943), delay=3)

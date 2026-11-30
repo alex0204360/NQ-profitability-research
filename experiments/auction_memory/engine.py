@@ -43,11 +43,13 @@ def _sessions(bars):
     return sessions
 
 
-def simulate(bars, signals, delay=0, cost=6.0):
+def simulate(bars, signals, delay=0, cost=6.0, exit_schedule=None):
     """Replay aligned signed entry pulses and return trades, daily P&L, and risk.
 
     Delay is the number of additional minutes before the next-open fill. It
     moves both fill times equally. Cost is the round-trip dollar charge.
+    An exit schedule keyed by (date, signal minute) may shorten a filled
+    trade's hold to a specified open after entry.
     Drawdowns are positive dollar magnitudes. Close drawdown samples marked
     equity at each close. The upper bound includes opens and fills and assumes
     the more favorable equity extreme occurred before the adverse extreme.
@@ -100,6 +102,11 @@ def simulate(bars, signals, delay=0, cost=6.0):
                 position = {**pending, "entry_price": entry_price}
                 signed_value = position["side"] * POINT_VALUE
                 exit_minute = minute + HOLD_MINUTES
+                if exit_schedule is not None:
+                    key = (date, position["signal_minute"])
+                    exit_minute = exit_schedule.get(key, exit_minute)
+                    if type(exit_minute) is not int or not minute < exit_minute <= minute + HOLD_MINUTES:
+                        raise ValueError(f"invalid scheduled exit for {key}: {exit_minute}")
                 pending = None
                 intrabar_exposure = True
 

@@ -1,0 +1,237 @@
+{
+  "receipt": {
+    "path": "MNQH4-q1.csv",
+    "sha256": "9835c5503a7eac9a82230da178cfe059d6084bb3e9030aa52e189ea99739651a",
+    "symbol": "MNQH4",
+    "instrument_id": 7101,
+    "rtype": 33,
+    "publisher_id": 1,
+    "contract_source_rows": 73583,
+    "timestamp_timezone": "UTC",
+    "timestamp_convention": "minute_start",
+    "session_timezone": "America/New_York",
+    "tick_size": 0.25,
+    "requested_start": "2024-01-02",
+    "requested_end": "2024-02-29",
+    "returned_sessions": 41,
+    "returned_bars": 15990,
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q1-2024.csv?datasetVersionNumber=1"
+  },
+  "coverage": {
+    "2024-01-02": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-03": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-04": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-05": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-08": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-09": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-10": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-11": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-12": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-15": {
+      "count": 210,
+      "quality": "excluded_cash_holiday",
+      "admission": false
+    },
+    "2024-01-16": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-17": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-18": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-19": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-22": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-23": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-24": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-25": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-26": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-29": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-30": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-01-31": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-01": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-02": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-05": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-06": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-07": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-08": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-09": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-12": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-13": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-14": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-15": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-16": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-19": {
+      "count": 210,
+      "quality": "excluded_cash_holiday",
+      "admission": false
+    },
+    "2024-02-20": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-21": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-22": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-23": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-26": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-27": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-28": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-02-29": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    }
+  }
+}

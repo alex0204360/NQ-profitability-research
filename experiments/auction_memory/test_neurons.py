@@ -1,7 +1,9 @@
 import io
 import json
 from math import log
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
@@ -202,6 +204,64 @@ class PriorSessionTests(unittest.TestCase):
         with self.assertRaisesRegex(FeedError, "ended before"):
             observer.finish()
         self.assertEqual(observer.model.days, 0)
+
+    def test_checkpoint_roundtrip_recovers_predictions_and_enforces_next_date(self):
+        continuous = RangeObserver()
+        for day in range(16, 21):
+            for b in session(day, hot=day % 2 == 0):
+                continuous.step(b)
+        state = json.loads(json.dumps(continuous.checkpoint()))
+        resumed = RangeObserver()
+        resumed.restore(state)
+        self.assertEqual(resumed.checkpoint(), continuous.checkpoint())
+        current = session(21)
+        for b in current:
+            self.assertEqual(resumed.step(b), continuous.step(b))
+        self.assertEqual(resumed.checkpoint(), continuous.checkpoint())
+        with self.assertRaisesRegex(FeedError, "later date"):
+            resumed.step(current[0])
+
+    def test_checkpoint_rejects_invalid_versions_grids_dates_values_and_timing(self):
+        observer = RangeObserver()
+        for b in session(16):
+            observer.step(b)
+        state = observer.checkpoint()
+        minute = dict(state["minute"])
+        del minute["570"]
+        for malformed in (
+            {**state, "version": 2}, {**state, "last_date": "20261116"},
+            {**state, "days": True}, {**state, "days": 0}, {**state, "minute": minute},
+            {**state, "minute": {**state["minute"], "570": float("nan")}},
+            {**state, "span": {"0": state["span"]["0"]}},
+            {**state, "span": {**state["span"], "1": {**state["span"]["1"], "601": 0.0}}},
+        ):
+            with self.subTest(field=[key for key in state if state[key] != malformed[key]]):
+                with self.assertRaises(FeedError):
+                    observer.restore(malformed)
+                self.assertEqual(observer.checkpoint(), state)
+        observer.step(session(17)[0])
+        with self.assertRaisesRegex(FeedError, "boundary"):
+            observer.checkpoint()
+        with self.assertRaisesRegex(FeedError, "boundary"):
+            observer.restore(state)
+
+    def test_checkpoint_cli_saves_clean_input_and_preserves_file_after_failure(self):
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "state.json"
+            initial = "\n".join(map(json.dumps, session(16)))
+            with patch("sys.stdin", io.StringIO(initial)):
+                self.assertEqual(main(["--save-state", str(path)]), 0)
+            completed = path.read_bytes()
+            self.assertEqual(json.loads(completed)["days"], 1)
+            args = ["--load-state", str(path), "--save-state", str(path)]
+            incomplete = json.dumps(session(17)[0])
+            with patch("sys.stdin", io.StringIO(incomplete)), redirect_stderr(io.StringIO()):
+                self.assertEqual(main(args), 1)
+            self.assertEqual(path.read_bytes(), completed)
+            following = "\n".join(map(json.dumps, session(17)))
+            with patch("sys.stdin", io.StringIO(following)):
+                self.assertEqual(main(args), 0)
+            self.assertEqual(json.loads(path.read_bytes())["days"], 2)
 
 
 if __name__ == "__main__":

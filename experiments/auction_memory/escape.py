@@ -28,14 +28,17 @@ class Escape:
                 if s*(extreme-limits[s])<=-0.5:
                     filled[s]=True
             pulse=0
+            canceled=False
             for s in (-1,1):
-                if (not filled[s] and filled[-s] and half not in self.used
-                        and cancel_due(s,limits[s],span,b,4-age)):
-                    pulse=s
-                    self.used.add(half)
+                if not filled[s] and cancel_due(s,limits[s],span,b,4-age):
+                    canceled=True
+                    if filled[-s] and half not in self.used:
+                        pulse=s
+                        self.used.add(half)
             trace=dict(issue=issue,age=age,span=span,buy_touched=filled[1],
                        sell_touched=filled[-1],pulse=pulse,center=center)
-            if age>=4 or pulse:
+            # Once either quote is canceled, it cannot provide a later penetration.
+            if age>=4 or canceled:
                 self.probe=None
         if minute in ISSUES and self.scale.days>=5:
             half=int(minute>=780)

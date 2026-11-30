@@ -1,0 +1,104 @@
+[
+  {
+    "rule": "return_exit",
+    "delay": 0,
+    "cost": 3,
+    "n": 62,
+    "net": 1307.0,
+    "expectancy": 21.080645161290324,
+    "drawdown_upper": 1227.5,
+    "drawdown_close": 1166.0,
+    "active_dates": 31,
+    "delta": 562.5,
+    "early": 38,
+    "daily_mean_ci": [
+      -47.11527777777778,
+      133.98888888888885
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 0,
+    "cost": 6,
+    "n": 62,
+    "net": 1121.0,
+    "expectancy": 18.080645161290324,
+    "drawdown_upper": 1275.5,
+    "drawdown_close": 1214.0,
+    "active_dates": 31,
+    "delta": 562.5,
+    "early": 38,
+    "daily_mean_ci": [
+      -52.32083333333333,
+      128.82951388888875
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 0,
+    "cost": 9,
+    "n": 62,
+    "net": 935.0,
+    "expectancy": 15.080645161290322,
+    "drawdown_upper": 1323.5,
+    "drawdown_close": 1262.0,
+    "active_dates": 31,
+    "delta": 562.5,
+    "early": 38,
+    "daily_mean_ci": [
+      -57.77847222222222,
+      124.18159722222221
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 1,
+    "cost": 3,
+    "n": 62,
+    "net": 1960.5,
+    "expectancy": 31.620967741935484,
+    "drawdown_upper": 819.5,
+    "drawdown_close": 731.0,
+    "active_dates": 31,
+    "delta": 770.0,
+    "early": 37,
+    "daily_mean_ci": [
+      -26.238888888888887,
+      149.82118055555554
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 1,
+    "cost": 6,
+    "n": 62,
+    "net": 1774.5,
+    "expectancy": 28.620967741935484,
+    "drawdown_upper": 874.5,
+    "drawdown_close": 787.0,
+    "active_dates": 31,
+    "delta": 770.0,
+    "early": 37,
+    "daily_mean_ci": [
+      -31.348611111111108,
+      144.44618055555554
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 1,
+    "cost": 9,
+    "n": 62,
+    "net": 1588.5,
+    "expectancy": 25.620967741935484,
+    "drawdown_upper": 982.5,
+    "drawdown_close": 895.0,
+    "active_dates": 31,
+    "delta": 770.0,
+    "early": 37,
+    "daily_mean_ci": [
+      -36.38958333333333,
+      139.13645833333317
+    ]
+  }
+]

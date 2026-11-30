@@ -1,0 +1,104 @@
+[
+  {
+    "rule": "return_exit",
+    "delay": 0,
+    "cost": 3,
+    "n": 107,
+    "net": 439.0,
+    "expectancy": 4.102803738317757,
+    "drawdown_upper": 823.5,
+    "drawdown_close": 795.5,
+    "active_dates": 55,
+    "delta": -379.0,
+    "early": 52,
+    "daily_mean_ci": [
+      -21.175625,
+      35.43416666666665
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 0,
+    "cost": 6,
+    "n": 107,
+    "net": 118.0,
+    "expectancy": 1.102803738317757,
+    "drawdown_upper": 942.5,
+    "drawdown_close": 902.0,
+    "active_dates": 55,
+    "delta": -379.0,
+    "early": 52,
+    "daily_mean_ci": [
+      -26.618541666666665,
+      30.017083333333325
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 0,
+    "cost": 9,
+    "n": 107,
+    "net": -203.0,
+    "expectancy": -1.897196261682243,
+    "drawdown_upper": 1062.5,
+    "drawdown_close": 1022.0,
+    "active_dates": 55,
+    "delta": -379.0,
+    "early": 52,
+    "daily_mean_ci": [
+      -32.200625,
+      24.70062499999999
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 1,
+    "cost": 3,
+    "n": 107,
+    "net": 468.5,
+    "expectancy": 4.378504672897196,
+    "drawdown_upper": 945.0,
+    "drawdown_close": 883.5,
+    "active_dates": 55,
+    "delta": 139.5,
+    "early": 51,
+    "daily_mean_ci": [
+      -22.667291666666667,
+      38.075
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 1,
+    "cost": 6,
+    "n": 107,
+    "net": 147.5,
+    "expectancy": 1.3785046728971964,
+    "drawdown_upper": 999.0,
+    "drawdown_close": 937.5,
+    "active_dates": 55,
+    "delta": 139.5,
+    "early": 51,
+    "daily_mean_ci": [
+      -28.041875,
+      32.82541666666666
+    ]
+  },
+  {
+    "rule": "return_exit",
+    "delay": 1,
+    "cost": 9,
+    "n": 107,
+    "net": -173.5,
+    "expectancy": -1.6214953271028036,
+    "drawdown_upper": 1053.0,
+    "drawdown_close": 991.5,
+    "active_dates": 55,
+    "delta": 139.5,
+    "early": 51,
+    "daily_mean_ci": [
+      -33.39333333333333,
+      27.400416666666658
+    ]
+  }
+]

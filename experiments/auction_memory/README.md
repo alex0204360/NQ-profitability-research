@@ -2,6 +2,41 @@
 
 **Two frozen risk forecasts passed separate historical contract tests. The directional candidates have yet to establish an after-cost edge.** Both observers run locally on finalized one-minute bars. They issue forecasts before the modeled entry and update their learned state only after a complete session.
 
+[Download the offline Python kit](local-observers.zip) · [Exact auction weights](weights.json) · [Experimental ledgers and receipts](results)
+
+### The strongest directional candidate and where it failed
+
+The new network places two virtual limits around an issue close. If one would fill and the other would be abandoned as price moves away, the network records a directional event. A real simulated position can begin only at a subsequent open. It exits when price crosses back through the original center or the 24-minute horizon expires. The two-sided rule earned $935 / $1,588.50 in the later 2026 archive at $9 friction and lost $203 / $173.50 in the earlier archive. Looking at both 2026 outcomes selected a short-only variant. The short gate and original time slots were then frozen before applying it to two earlier individual contracts. [Directional protocol](escape_protocol.md) · [Selection and transfer protocol](downside_protocol.md)
+
+| Short-only panel | Trades | Next-open net at $3 / $6 / $9 | Extra-minute net at $3 / $6 / $9 | $9 upper drawdown, next / extra |
+|---|---:|---:|---:|---:|
+| Jan–Apr 2026, selection | 61 | +679 / +496 / +313 | +605.50 / +422.50 / +239.50 | 584.50 / 690 |
+| Sep–Nov 2026, selection | 30 | +2,149 / +2,059 / +1,969 | +2,396 / +2,306 / +2,216 | 925.50 / 830.50 |
+| MNQZ3, Oct–Nov 2023 transfer | 27 | −366 / −447 / −528 | −15 / −96 / −177 | 643 / 373 |
+| MNQZ4, Oct–Nov 2024 transfer | 26 | +568.50 / +490.50 / +412.50 | +392.50 / +314.50 / +236.50 | 292 / 354 |
+
+All four upper drawdowns met the $1,500 objective. The rule failed its absolute net requirement on MNQZ3 even at $3 friction. Removing the three best dates also turns each 2026 selection panel negative at $9, at both delays. The individual contract windows had been used by earlier repository research. No fresh economic holdout was spent on this candidate. [2023 scorecard](results/downside-z3/summary.json) · [2024 scorecard](results/downside-z4/summary.json)
+
+A follow-up delayed the short until price rebounded halfway toward the original anchor and then closed back below that halfway level. Its $9 next-open nets were −$244.50 and +$637 on the two 2026 panels, −$274 on MNQZ3 and −$5.50 on MNQZ4. It reduced exposure and missed substantial winning trades. Every missed original position is counted in the attribution. This variant also failed. [Retest protocol](retest_protocol.md) · [2026 development attribution](results/retest-development/attribution.json) · [2026 transfer attribution](results/retest-transfer/attribution.json)
+
+A synthetic test caught a probe that could stay active after its first cancellation when the other limit had not yet been touched. Retiring it immediately restored the registered first-cancellation rule. Replaying both exposed escape panels and all four downside panels reproduced the entire archived outputs byte for byte. The final kit can restore both observers offline, including the last 20 completed forecast-date buckets for each tail delay. It was tested in a clean directory with Python site packages disabled.
+
+### What individual trades changed about the fill assumptions
+
+The four-minute deadline execution rule tried to improve the entry price of a trader who already knew their side. Waiting beat immediate execution on many filled limits, but costly cancellations and missed orders more than offset the gains on both 2026 panels. With next-open arrival and two ticks of required penetration, the mean loss relative to immediate entry was $1.91 per intended order in development and $1.43 on transfer. The resting-order model was corrected after one run encountered a gap placing its conservative fill outside the traded bar: it now uses the worst traded price consistent with the limit. The correction improved the sum over 16 development side-scenarios by $13, and two transfer side-scenarios by $2. It did not reverse either conclusion. [Frozen rule and correction](execution_protocol.md) · [Development results](results/execution-development/summary.json) · [Transfer results](results/execution-transfer/summary.json)
+
+A first-access MNQZ6 trade-print sample allowed an execution audit on Nov 9, 2026, a previously studied date. It contained 1,960,403 regular-session prints across all 390 minutes. All 180 scheduled reference marks were available. Its zero-shift median close discrepancy was 0.25 points; shifting one minute gave medians of 6.00 and 6.25 points. Trade volumes differed in 355 of 390 minutes. Adding nine seconds changed the modeled fill route for six of 30 side-intents under the extra-minute, two-tick model. The delay-zero deadline book at $9 went from −$198 to −$224.50 under that nine-second shift. These are modeled trades against observed prints; no best bid/offer, resting queue, exchange receipt or broker fill was recorded. The public sample comes from a third party, and its checksum pins the file received in this study. [Audit protocol](tick_audit.md) · [Aggregate tick results](results/tick-audit/summary.json)
+
+### Other designs evaluated
+
+| Mechanism | Result at $9 round-trip cost |
+|---|---|
+| First passage through virtual premarket holders' break-even prices | Next-open net −$400.50 on 59 2026 dates, −$471 on MNQZ3 and −$623 on MNQZ4. [Protocol](inventory_protocol.md) |
+| Closed price–volume path at two scales | Next-open net +$258 and +$549.50 across the two 2026 panels, with only 20 and 18 trades. Development became −$52.50 with delay. Continuous two-close persistence increased coverage and lost on both panels. This extends the repository's earlier signed-area research. [Fixed clock](circulation.md) · [First-passage clock](circulation_clock.md) · [Earlier signed-area experiment](../path_order/protocol.md) |
+| Displacement shared by ES, YM and RTY but missing in MNQ | Two MNQ entries in Jan–Feb and zero in Mar–Apr. The four-market common grid contained 59 sessions; all included five-minute OHLCV groups reconciled exactly. [Protocol](breadth_protocol.md) |
+| A 45-minute hold after translation of five price quantiles | Next-open net −$88.50 in development and −$452.50 on transfer. The later upper drawdown was $1,811.50. [Protocol](transport_protocol.md) |
+| Original NQ impulse v08 re-expressed at MNQ fees | With a 4.5-point hurdle and four-minute open-to-open holds, next-open net −$391 and −$657.50; delayed net −$528 and −$811. Matrix outputs were checked against an independent algebraic reduction. [Protocol](impulse_transfer.md) |
+
 ### What survived a new contract
 
 | Frozen question | First-scored contract | Result at the next open |
@@ -35,12 +70,13 @@ From the repository root, or from an extracted local kit, use Python 3.10+ and a
 {"date":"2026-11-30","minute":570,"open":20000,"high":20001,"low":19999,"close":20000.5,"volume":100}
 ```
 
-Supply complete 09:30–15:59 ET sessions in chronological order. A connected feed can pipe one line per completed bar to stdin. With cold memories the range observer starts on session six and the tail observer on session eleven. The optional range checkpoint contains 390 learned minute weights and 58 horizon weights from 36 exposed sessions ending Nov 25, 2026. Use it only on later dates. Cold start is required to reproduce each historical comparison.
+Supply complete 09:30–15:59 ET sessions in chronological order. A connected feed can pipe one line per completed bar to stdin. With cold memories the range observer starts on session six and the tail observer on session eleven. Both observers support completed-session checkpoints. The optional range checkpoint contains 390 learned minute weights and 58 horizon weights from 36 exposed sessions ending Nov 25, 2026. Use it only on later dates. Cold start is required to reproduce each historical comparison.
 
 ```bash
 python -m experiments.auction_memory.range_observer bars.jsonl
 python -m experiments.auction_memory.range_observer later-bars.jsonl --load-state experiments/auction_memory/results/transfer/range_state.json --save-state next-state.json
 python -m experiments.auction_memory.tail_observer bars.jsonl
+python -m experiments.auction_memory.tail_observer later-bars.jsonl --load-state experiments/auction_memory/results/transfer/tail_state.json.gz --save-state next-tail.json.gz
 python -m experiments.auction_memory.paper bars.jsonl --delay 1 --cost 9
 python -m unittest discover -s experiments/auction_memory -v
 ```
@@ -70,4 +106,14 @@ The two independent trial receipts contain exact download URLs, byte sizes, SHA-
 python -m experiments.auction_memory.contract_range market/MNQH4-q1.csv 9835c5503a7eac9a82230da178cfe059d6084bb3e9030aa52e189ea99739651a /tmp/mnqh4
 python -m experiments.auction_memory.verify_range --source market/MNQH4-q1.csv --out /tmp/range-verification.json
 python -m experiments.auction_memory.score_tail mnqh3 market/MNQH3-q1.csv /tmp/mnqh3 --sha256 2ddbb4e046a1119a8a482cdaba21fb538e9999a87a7b323aeafeb265e80ee91b
+```
+
+The tick audit additionally requires PyArrow and the named free MNQZ6 Parquet sample. Its bytes and raw trades stay outside Git. The commands below replay the frozen directional programs and print study from the checkout. Use `results` directories here as published references; write fresh runs to separate locations.
+
+```bash
+python -m experiments.auction_memory.score_impulse external market /tmp/impulse
+python -m experiments.auction_memory.score_escape discovery market /tmp/escape
+python -m experiments.auction_memory.score_downside z3 market /tmp/downside-z3
+python -m experiments.auction_memory.score_downside z4 market /tmp/downside-z4
+python -m experiments.auction_memory.tick_execution market/cme.mnq.tick.MNQZ6.2026-11-09.parquet experiments/auction_memory/results/execution-transfer/intents.csv.gz /tmp/tick-audit
 ```

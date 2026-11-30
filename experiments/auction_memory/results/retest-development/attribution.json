@@ -1,0 +1,42 @@
+[
+  {
+    "rule": "retest",
+    "delay": 0,
+    "matched": 28,
+    "omitted": 33,
+    "omitted_original_net": 660.0,
+    "entry_price_change": 102.5,
+    "exit_price_change": 0.0,
+    "net_change": -557.5
+  },
+  {
+    "rule": "defer",
+    "delay": 0,
+    "matched": 52,
+    "omitted": 9,
+    "omitted_original_net": -642.5,
+    "entry_price_change": -1564.0,
+    "exit_price_change": 0.0,
+    "net_change": -921.5
+  },
+  {
+    "rule": "retest",
+    "delay": 1,
+    "matched": 28,
+    "omitted": 33,
+    "omitted_original_net": 391.5,
+    "entry_price_change": -0.5,
+    "exit_price_change": 16.5,
+    "net_change": -375.5
+  },
+  {
+    "rule": "defer",
+    "delay": 1,
+    "matched": 52,
+    "omitted": 9,
+    "omitted_original_net": -344.0,
+    "entry_price_change": -918.5,
+    "exit_price_change": 17.0,
+    "net_change": -557.5
+  }
+]

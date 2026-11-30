@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import json
 import unittest
-from datetime import date, timedelta
 from pathlib import Path
 
 import numpy as np
@@ -88,7 +87,7 @@ def matrix_reduction(x: np.ndarray) -> dict[str, float]:
             b = np.asarray(layer["b"], dtype=float)
             a = np.maximum(w @ a + b, 0.0)
         out = model["output"]
-        result[version] = float(np.asarray(out["W"], dtype=float) @ a + np.asarray(out["b"], dtype=float))
+        result[version] = float((np.asarray(out["W"], dtype=float) @ a + np.asarray(out["b"], dtype=float)).item())
     return result
 
 

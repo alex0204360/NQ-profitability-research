@@ -1,0 +1,614 @@
+[
+  {
+    "rule": "pressure",
+    "delay": 0,
+    "cost": 3,
+    "n": 27,
+    "net": -309.0,
+    "expectancy": -11.444444444444445,
+    "drawdown_upper": 540.0,
+    "drawdown_close": 491.5,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -109.0,
+    "daily_mean_ci": [
+      -30.966666666666665,
+      9.567083333333327
+    ]
+  },
+  {
+    "rule": "pressure",
+    "delay": 0,
+    "cost": 6,
+    "n": 27,
+    "net": -390.0,
+    "expectancy": -14.444444444444445,
+    "drawdown_upper": 573.0,
+    "drawdown_close": 524.5,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -112.0,
+    "daily_mean_ci": [
+      -33.500416666666666,
+      6.750416666666661
+    ]
+  },
+  {
+    "rule": "pressure",
+    "delay": 0,
+    "cost": 9,
+    "n": 27,
+    "net": -471.0,
+    "expectancy": -17.444444444444443,
+    "drawdown_upper": 606.0,
+    "drawdown_close": 557.5,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -115.0,
+    "daily_mean_ci": [
+      -36.08375,
+      3.867083333333327
+    ]
+  },
+  {
+    "rule": "pressure",
+    "delay": 1,
+    "cost": 3,
+    "n": 27,
+    "net": -260.0,
+    "expectancy": -9.62962962962963,
+    "drawdown_upper": 568.5,
+    "drawdown_close": 534.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -144.5,
+    "daily_mean_ci": [
+      -32.26708333333333,
+      14.283333333333333
+    ]
+  },
+  {
+    "rule": "pressure",
+    "delay": 1,
+    "cost": 6,
+    "n": 27,
+    "net": -341.0,
+    "expectancy": -12.62962962962963,
+    "drawdown_upper": 607.0,
+    "drawdown_close": 573.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -147.5,
+    "daily_mean_ci": [
+      -34.83375,
+      11.466666666666667
+    ]
+  },
+  {
+    "rule": "pressure",
+    "delay": 1,
+    "cost": 9,
+    "n": 27,
+    "net": -422.0,
+    "expectancy": -15.62962962962963,
+    "drawdown_upper": 646.0,
+    "drawdown_close": 612.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -150.5,
+    "daily_mean_ci": [
+      -37.400416666666665,
+      8.584999999999976
+    ]
+  },
+  {
+    "rule": "unit",
+    "delay": 0,
+    "cost": 3,
+    "n": 27,
+    "net": -354.5,
+    "expectancy": -13.12962962962963,
+    "drawdown_upper": 540.0,
+    "drawdown_close": 494.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -109.0,
+    "daily_mean_ci": [
+      -32.6,
+      10.001249999999981
+    ]
+  },
+  {
+    "rule": "unit",
+    "delay": 0,
+    "cost": 6,
+    "n": 27,
+    "net": -435.5,
+    "expectancy": -16.12962962962963,
+    "drawdown_upper": 573.0,
+    "drawdown_close": 533.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -112.0,
+    "daily_mean_ci": [
+      -35.1175,
+      7.150833333333321
+    ]
+  },
+  {
+    "rule": "unit",
+    "delay": 0,
+    "cost": 9,
+    "n": 27,
+    "net": -516.5,
+    "expectancy": -19.12962962962963,
+    "drawdown_upper": 607.0,
+    "drawdown_close": 572.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -115.0,
+    "daily_mean_ci": [
+      -37.70041666666667,
+      4.300416666666661
+    ]
+  },
+  {
+    "rule": "unit",
+    "delay": 1,
+    "cost": 3,
+    "n": 27,
+    "net": -267.5,
+    "expectancy": -9.907407407407407,
+    "drawdown_upper": 568.5,
+    "drawdown_close": 525.5,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -144.5,
+    "daily_mean_ci": [
+      -32.68416666666666,
+      14.650416666666661
+    ]
+  },
+  {
+    "rule": "unit",
+    "delay": 1,
+    "cost": 6,
+    "n": 27,
+    "net": -348.5,
+    "expectancy": -12.907407407407407,
+    "drawdown_upper": 599.0,
+    "drawdown_close": 550.5,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -147.5,
+    "daily_mean_ci": [
+      -35.217083333333335,
+      11.85
+    ]
+  },
+  {
+    "rule": "unit",
+    "delay": 1,
+    "cost": 9,
+    "n": 27,
+    "net": -429.5,
+    "expectancy": -15.907407407407407,
+    "drawdown_upper": 632.0,
+    "drawdown_close": 588.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -150.5,
+    "daily_mean_ci": [
+      -37.750416666666666,
+      8.950833333333321
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 0,
+    "cost": 3,
+    "n": 27,
+    "net": -50.0,
+    "expectancy": -1.8518518518518519,
+    "drawdown_upper": 417.5,
+    "drawdown_close": 389.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -94.5,
+    "daily_mean_ci": [
+      -15.916666666666666,
+      13.100833333333322
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 0,
+    "cost": 6,
+    "n": 27,
+    "net": -131.0,
+    "expectancy": -4.851851851851852,
+    "drawdown_upper": 471.5,
+    "drawdown_close": 443.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -97.5,
+    "daily_mean_ci": [
+      -18.667083333333334,
+      10.384166666666655
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 0,
+    "cost": 9,
+    "n": 27,
+    "net": -212.0,
+    "expectancy": -7.851851851851852,
+    "drawdown_upper": 525.5,
+    "drawdown_close": 497.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -100.5,
+    "daily_mean_ci": [
+      -21.466666666666665,
+      7.733333333333333
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 1,
+    "cost": 3,
+    "n": 27,
+    "net": 29.0,
+    "expectancy": 1.0740740740740742,
+    "drawdown_upper": 348.0,
+    "drawdown_close": 328.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -144.5,
+    "daily_mean_ci": [
+      -13.200416666666666,
+      15.251666666666642
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 1,
+    "cost": 6,
+    "n": 27,
+    "net": -52.0,
+    "expectancy": -1.9259259259259258,
+    "drawdown_upper": 384.0,
+    "drawdown_close": 364.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -147.5,
+    "daily_mean_ci": [
+      -15.93375,
+      12.617499999999989
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 1,
+    "cost": 9,
+    "n": 27,
+    "net": -133.0,
+    "expectancy": -4.925925925925926,
+    "drawdown_upper": 428.5,
+    "drawdown_close": 400.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -150.5,
+    "daily_mean_ci": [
+      -18.68375,
+      9.983333333333333
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 0,
+    "cost": 3,
+    "n": 27,
+    "net": -112.0,
+    "expectancy": -4.148148148148148,
+    "drawdown_upper": 349.0,
+    "drawdown_close": 323.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -109.0,
+    "daily_mean_ci": [
+      -18.500416666666666,
+      10.35
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 0,
+    "cost": 6,
+    "n": 27,
+    "net": -193.0,
+    "expectancy": -7.148148148148148,
+    "drawdown_upper": 370.0,
+    "drawdown_close": 344.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -112.0,
+    "daily_mean_ci": [
+      -21.150416666666665,
+      7.600416666666661
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 0,
+    "cost": 9,
+    "n": 27,
+    "net": -274.0,
+    "expectancy": -10.148148148148149,
+    "drawdown_upper": 391.0,
+    "drawdown_close": 365.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -115.0,
+    "daily_mean_ci": [
+      -23.8,
+      4.816666666666666
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 1,
+    "cost": 3,
+    "n": 27,
+    "net": -191.0,
+    "expectancy": -7.074074074074074,
+    "drawdown_upper": 386.5,
+    "drawdown_close": 365.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -144.0,
+    "daily_mean_ci": [
+      -20.617083333333333,
+      7.717499999999988
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 1,
+    "cost": 6,
+    "n": 27,
+    "net": -272.0,
+    "expectancy": -10.074074074074074,
+    "drawdown_upper": 449.5,
+    "drawdown_close": 428.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -147.0,
+    "daily_mean_ci": [
+      -23.333333333333332,
+      5.016666666666667
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 1,
+    "cost": 9,
+    "n": 27,
+    "net": -353.0,
+    "expectancy": -13.074074074074074,
+    "drawdown_upper": 512.5,
+    "drawdown_close": 491.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -150.0,
+    "daily_mean_ci": [
+      -26.017083333333332,
+      2.316666666666667
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 0,
+    "cost": 3,
+    "n": 27,
+    "net": 147.0,
+    "expectancy": 5.444444444444445,
+    "drawdown_upper": 451.5,
+    "drawdown_close": 410.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -108.5,
+    "daily_mean_ci": [
+      -15.333333333333334,
+      25.81749999999999
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 0,
+    "cost": 6,
+    "n": 27,
+    "net": 66.0,
+    "expectancy": 2.4444444444444446,
+    "drawdown_upper": 490.5,
+    "drawdown_close": 449.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -111.5,
+    "daily_mean_ci": [
+      -18.183333333333334,
+      23.30041666666666
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 0,
+    "cost": 9,
+    "n": 27,
+    "net": -15.0,
+    "expectancy": -0.5555555555555556,
+    "drawdown_upper": 529.5,
+    "drawdown_close": 488.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -114.5,
+    "daily_mean_ci": [
+      -21.033333333333335,
+      20.767083333333325
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 1,
+    "cost": 3,
+    "n": 27,
+    "net": 98.0,
+    "expectancy": 3.6296296296296298,
+    "drawdown_upper": 504.5,
+    "drawdown_close": 468.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -133.5,
+    "daily_mean_ci": [
+      -19.95,
+      27.101249999999983
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 1,
+    "cost": 6,
+    "n": 27,
+    "net": 17.0,
+    "expectancy": 0.6296296296296297,
+    "drawdown_upper": 540.5,
+    "drawdown_close": 504.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -136.5,
+    "daily_mean_ci": [
+      -22.78375,
+      24.533749999999994
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 1,
+    "cost": 9,
+    "n": 27,
+    "net": -64.0,
+    "expectancy": -2.3703703703703702,
+    "drawdown_upper": 576.5,
+    "drawdown_close": 540.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -139.5,
+    "daily_mean_ci": [
+      -25.667083333333334,
+      21.95
+    ]
+  },
+  {
+    "rule": "fade5",
+    "delay": 0,
+    "cost": 3,
+    "n": 27,
+    "net": -198.0,
+    "expectancy": -7.333333333333333,
+    "drawdown_upper": 449.0,
+    "drawdown_close": 408.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -109.0,
+    "daily_mean_ci": [
+      -24.0175,
+      9.884583333333314
+    ]
+  },
+  {
+    "rule": "fade5",
+    "delay": 0,
+    "cost": 6,
+    "n": 27,
+    "net": -279.0,
+    "expectancy": -10.333333333333334,
+    "drawdown_upper": 464.0,
+    "drawdown_close": 423.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -112.0,
+    "daily_mean_ci": [
+      -26.618333333333332,
+      7.216666666666667
+    ]
+  },
+  {
+    "rule": "fade5",
+    "delay": 0,
+    "cost": 9,
+    "n": 27,
+    "net": -360.0,
+    "expectancy": -13.333333333333334,
+    "drawdown_upper": 479.0,
+    "drawdown_close": 438.0,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -115.0,
+    "daily_mean_ci": [
+      -29.3,
+      4.367083333333327
+    ]
+  },
+  {
+    "rule": "fade5",
+    "delay": 1,
+    "cost": 3,
+    "n": 27,
+    "net": -128.0,
+    "expectancy": -4.7407407407407405,
+    "drawdown_upper": 441.5,
+    "drawdown_close": 400.5,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -144.0,
+    "daily_mean_ci": [
+      -22.916666666666668,
+      15.150416666666661
+    ]
+  },
+  {
+    "rule": "fade5",
+    "delay": 1,
+    "cost": 6,
+    "n": 27,
+    "net": -209.0,
+    "expectancy": -7.7407407407407405,
+    "drawdown_upper": 456.5,
+    "drawdown_close": 415.5,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -147.0,
+    "daily_mean_ci": [
+      -25.48375,
+      12.416666666666666
+    ]
+  },
+  {
+    "rule": "fade5",
+    "delay": 1,
+    "cost": 9,
+    "n": 27,
+    "net": -290.0,
+    "expectancy": -10.74074074074074,
+    "drawdown_upper": 471.5,
+    "drawdown_close": 430.5,
+    "active_dates": 27,
+    "dates": 30,
+    "worst_date_net": -150.0,
+    "daily_mean_ci": [
+      -28.150416666666665,
+      9.767916666666649
+    ]
+  }
+]

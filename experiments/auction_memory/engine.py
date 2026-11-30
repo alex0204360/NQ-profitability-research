@@ -43,7 +43,8 @@ def _sessions(bars):
     return sessions
 
 
-def simulate(bars, signals, delay=0, cost=6.0, exit_schedule=None):
+def simulate(bars, signals, delay=0, cost=6.0, exit_schedule=None,
+             signal_window=(SIGNAL_START, SIGNAL_END)):
     """Replay aligned signed entry pulses and return trades, daily P&L, and risk.
 
     Delay is the number of additional minutes before the next-open fill. It
@@ -60,6 +61,9 @@ def simulate(bars, signals, delay=0, cost=6.0, exit_schedule=None):
         raise ValueError("cost must be finite and nonnegative")
     if len(bars) != len(signals) or any(signal not in (-1, 0, 1) for signal in signals):
         raise ValueError("signals must contain one signed pulse per bar")
+    first_signal, last_signal = signal_window
+    if not SESSION_OPEN <= first_signal <= last_signal < SESSION_END:
+        raise ValueError("invalid regular-session signal window")
     sessions = _sessions(bars)
     fee = cost / 2
     cash = 0.0
@@ -130,7 +134,7 @@ def simulate(bars, signals, delay=0, cost=6.0, exit_schedule=None):
             signal = signals[index]
             fill_minute = minute + 1 + delay
             if (signal and position is None and pending is None
-                    and SIGNAL_START <= minute <= SIGNAL_END
+                    and first_signal <= minute <= last_signal
                     and fill_minute + HOLD_MINUTES <= LAST_EXIT):
                 pending = {
                     "date": date,

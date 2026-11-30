@@ -33,12 +33,12 @@ def bounds(values):
     return list(np.percentile(samples, [2.5, 97.5]))
 
 
-def score(bars, pulses, out, activations):
+def score(bars, pulses, out, activations, **execution):
     rows, books, days = [], [], []
     for name, signals in pulses.items():
         for delay in (0, 1):
             for fee in (3, 6, 9):
-                result = simulate(bars, signals, delay, fee)
+                result = simulate(bars, signals, delay, fee, **execution)
                 pnls = [d["pnl"] for d in result["daily"]]
                 interval = bounds(pnls)
                 trades = result["trades"]

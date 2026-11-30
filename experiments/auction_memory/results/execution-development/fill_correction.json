@@ -1,0 +1,26 @@
+{
+  "changed_side_scenarios": 16,
+  "total_saving_change": 13.0,
+  "original_deadline_mean": [
+    {
+      "delay": 0,
+      "ticks": 2,
+      "mean": -1.9139393939393938
+    },
+    {
+      "delay": 0,
+      "ticks": 4,
+      "mean": -2.6524242424242424
+    },
+    {
+      "delay": 1,
+      "ticks": 2,
+      "mean": -1.413030303030303
+    },
+    {
+      "delay": 1,
+      "ticks": 4,
+      "mean": -1.8324242424242425
+    }
+  ]
+}

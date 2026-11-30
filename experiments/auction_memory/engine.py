@@ -44,7 +44,7 @@ def _sessions(bars):
 
 
 def simulate(bars, signals, delay=0, cost=6.0, exit_schedule=None,
-             signal_window=(SIGNAL_START, SIGNAL_END)):
+             signal_window=(SIGNAL_START, SIGNAL_END), hold_minutes=HOLD_MINUTES):
     """Replay aligned signed entry pulses and return trades, daily P&L, and risk.
 
     Delay is the number of additional minutes before the next-open fill. It
@@ -61,6 +61,8 @@ def simulate(bars, signals, delay=0, cost=6.0, exit_schedule=None,
         raise ValueError("cost must be finite and nonnegative")
     if len(bars) != len(signals) or any(signal not in (-1, 0, 1) for signal in signals):
         raise ValueError("signals must contain one signed pulse per bar")
+    if type(hold_minutes) is not int or hold_minutes < 1:
+        raise ValueError("hold_minutes must be a positive integer")
     first_signal, last_signal = signal_window
     if not SESSION_OPEN <= first_signal <= last_signal < SESSION_END:
         raise ValueError("invalid regular-session signal window")
@@ -105,11 +107,11 @@ def simulate(bars, signals, delay=0, cost=6.0, exit_schedule=None,
                 entry_price = bar["open"]
                 position = {**pending, "entry_price": entry_price}
                 signed_value = position["side"] * POINT_VALUE
-                exit_minute = minute + HOLD_MINUTES
+                exit_minute = minute + hold_minutes
                 if exit_schedule is not None:
                     key = (date, position["signal_minute"])
                     exit_minute = exit_schedule.get(key, exit_minute)
-                    if type(exit_minute) is not int or not minute < exit_minute <= minute + HOLD_MINUTES:
+                    if type(exit_minute) is not int or not minute < exit_minute <= minute + hold_minutes:
                         raise ValueError(f"invalid scheduled exit for {key}: {exit_minute}")
                 pending = None
                 intrabar_exposure = True
@@ -135,7 +137,7 @@ def simulate(bars, signals, delay=0, cost=6.0, exit_schedule=None,
             fill_minute = minute + 1 + delay
             if (signal and position is None and pending is None
                     and first_signal <= minute <= last_signal
-                    and fill_minute + HOLD_MINUTES <= LAST_EXIT):
+                    and fill_minute + hold_minutes <= LAST_EXIT):
                 pending = {
                     "date": date,
                     "side": signal,

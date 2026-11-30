@@ -1,0 +1,388 @@
+{
+  "source_repo": "axb0306/cme-futures-ohlc",
+  "source_commit": "60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264",
+  "timestamp_source_convention": "UTC minute start, converted to America/New_York",
+  "session_rule": "09:30 through 15:59 ET, exactly 390 unique minute starts",
+  "price_grid_tolerance": 1e-07,
+  "five_minute_price_tolerance": 1e-08,
+  "volume_tolerance": 0,
+  "symbols": {
+    "MNQ": {
+      "1min": {
+        "path": "/workspace/work/market/MNQ_1min_20260120_20260415.csv",
+        "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/MNQ/MNQ_1min_20260120_20260415.csv",
+        "git_blob_sha1": "946c6b76d68548e5b1fe584b6e16de0f19f6d0d4",
+        "sha256": "129623f45308a98a1a345473ac5fe4d03d5d53f7dd177a608d946eb3d3d6ea99",
+        "bytes": 4904282,
+        "rows": 84077
+      },
+      "5min": {
+        "path": "/workspace/work/market/MNQ_5min_20260120_20260415.csv",
+        "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/MNQ/MNQ_5min_20260120_20260415.csv",
+        "git_blob_sha1": "079f0e098b63fcecee9231831185debf11f90b0e",
+        "sha256": "1e42bc9a8a682c19e7cd460ab003b522b8643bda23b70e5f8235633d1ccf08f4",
+        "bytes": 994134,
+        "rows": 16818
+      },
+      "native_tick": 0.25
+    },
+    "ES": {
+      "1min": {
+        "path": "/workspace/work/market/ES_1min_20260120_20260415.csv",
+        "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/ES/ES_1min_20260120_20260415.csv",
+        "git_blob_sha1": "1c40a7db43166ccb50d7d2d297d606d7a8d0ee38",
+        "sha256": "e24e9a02d5e69e075b48965eb83e14f0a49c5355c298362a468af067f160ccfb",
+        "bytes": 4540566,
+        "rows": 83924
+      },
+      "5min": {
+        "path": "/workspace/work/market/ES_5min_20260120_20260415.csv",
+        "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/ES/ES_5min_20260120_20260415.csv",
+        "git_blob_sha1": "13ec2566013a06ab6372d41d88faf9563a3be7f8",
+        "sha256": "e35f45fcac9e02e24af37ea72817e73e66a9c98fec1b6be63d0abb1bc05848a0",
+        "bytes": 920275,
+        "rows": 16786
+      },
+      "native_tick": 0.25
+    },
+    "YM": {
+      "1min": {
+        "path": "/workspace/work/market/YM_1min_20260120_20260415.csv",
+        "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/YM/YM_1min_20260120_20260415.csv",
+        "git_blob_sha1": "5f92ef6ca56ec55e3d55bc6f5021a7dcef4eec1e",
+        "sha256": "cc21d605d9f73813830683ba175fa4c038659e65955af2a36a3bd36accff3bce",
+        "bytes": 4590933,
+        "rows": 83370
+      },
+      "5min": {
+        "path": "/workspace/work/market/YM_5min_20260120_20260415.csv",
+        "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/YM/YM_5min_20260120_20260415.csv",
+        "git_blob_sha1": "7b10714fc13ff265e412dd3f45e226b9fbafe334",
+        "sha256": "bff363289122a9024d18d368bdcd0fe50bd3af1a6d6d808007965f9387dabb09",
+        "bytes": 936181,
+        "rows": 16784
+      },
+      "native_tick": 1.0
+    },
+    "RTY": {
+      "1min": {
+        "path": "/workspace/work/market/RTY_1min_20260120_20260415.csv",
+        "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/RTY/RTY_1min_20260120_20260415.csv",
+        "git_blob_sha1": "b8e297a861935e8f5312bde66623271bbb2b63fd",
+        "sha256": "6bc28cd8a656a28346df48faac79f8a773a0e9e38ab724cf4e2a77151310f86f",
+        "bytes": 4236570,
+        "rows": 82788
+      },
+      "5min": {
+        "path": "/workspace/work/market/RTY_5min_20260120_20260415.csv",
+        "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/RTY/RTY_5min_20260120_20260415.csv",
+        "git_blob_sha1": "8295029d001cff02e5c286a02c5a6f512852246a",
+        "sha256": "9caae57b3babbbb746113aae35fb802746021e05888e7927ed31b4ed29c935af",
+        "bytes": 870784,
+        "rows": 16774
+      },
+      "native_tick": 0.1
+    }
+  },
+  "baseline_mnq_dates": [
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-13",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-20",
+    "2026-03-23",
+    "2026-03-24",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-27",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-04-01",
+    "2026-04-02",
+    "2026-04-06",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-10",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15"
+  ],
+  "baseline_mnq_date_count": 60,
+  "included_date_count": 59,
+  "included_dates": [
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-13",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-20",
+    "2026-03-23",
+    "2026-03-24",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-27",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-04-01",
+    "2026-04-02",
+    "2026-04-06",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-10",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15"
+  ],
+  "excluded_dates": {
+    "2026-01-20": {
+      "ES": {
+        "count": 302,
+        "missing_minutes": [
+          0
+        ],
+        "reason": "session_grid_mismatch"
+      },
+      "YM": {
+        "count": 294,
+        "missing_minutes": [
+          0
+        ],
+        "reason": "session_grid_mismatch"
+      },
+      "RTY": {
+        "count": 250,
+        "missing_minutes": [
+          0
+        ],
+        "reason": "session_grid_mismatch"
+      }
+    }
+  },
+  "session_coverage": {
+    "MNQ": {
+      "baseline_sessions": 60,
+      "complete_sessions": 59,
+      "bars": 23400
+    },
+    "ES": {
+      "baseline_sessions": 60,
+      "complete_sessions": 59,
+      "bars": 23312
+    },
+    "YM": {
+      "baseline_sessions": 60,
+      "complete_sessions": 59,
+      "bars": 23304
+    },
+    "RTY": {
+      "baseline_sessions": 60,
+      "complete_sessions": 59,
+      "bars": 23260
+    }
+  },
+  "five_minute_reconciliation": {
+    "MNQ": {
+      "baseline_sessions": 60,
+      "expected_groups": 4680,
+      "minute_complete_sessions": 60,
+      "valid_published_sessions": 60,
+      "aligned_groups": 4680,
+      "exact_ohlcv_groups": 4680,
+      "within_price_tolerance_and_exact_volume_groups": 4680,
+      "minute_group_rows": 4680,
+      "published_group_rows": 4680,
+      "column_exact_counts": {
+        "open": 4680,
+        "high": 4680,
+        "low": 4680,
+        "close": 4680,
+        "volume": 4680
+      },
+      "column_tolerance_counts": {
+        "open": 4680,
+        "high": 4680,
+        "low": 4680,
+        "close": 4680
+      },
+      "price_tolerance": 1e-08,
+      "volume_tolerance": 0,
+      "max_abs_price_error": 0.0,
+      "missing_or_invalid_dates": []
+    },
+    "ES": {
+      "baseline_sessions": 60,
+      "expected_groups": 4680,
+      "minute_complete_sessions": 59,
+      "valid_published_sessions": 59,
+      "aligned_groups": 4602,
+      "exact_ohlcv_groups": 4602,
+      "within_price_tolerance_and_exact_volume_groups": 4602,
+      "minute_group_rows": 4602,
+      "published_group_rows": 4602,
+      "column_exact_counts": {
+        "open": 4602,
+        "high": 4602,
+        "low": 4602,
+        "close": 4602,
+        "volume": 4602
+      },
+      "column_tolerance_counts": {
+        "open": 4602,
+        "high": 4602,
+        "low": 4602,
+        "close": 4602
+      },
+      "price_tolerance": 1e-08,
+      "volume_tolerance": 0,
+      "max_abs_price_error": 0.0,
+      "missing_or_invalid_dates": [
+        {
+          "date": "2026-01-20",
+          "reason": "minute_session_not_exact_390"
+        }
+      ]
+    },
+    "YM": {
+      "baseline_sessions": 60,
+      "expected_groups": 4680,
+      "minute_complete_sessions": 59,
+      "valid_published_sessions": 59,
+      "aligned_groups": 4602,
+      "exact_ohlcv_groups": 4602,
+      "within_price_tolerance_and_exact_volume_groups": 4602,
+      "minute_group_rows": 4602,
+      "published_group_rows": 4602,
+      "column_exact_counts": {
+        "open": 4602,
+        "high": 4602,
+        "low": 4602,
+        "close": 4602,
+        "volume": 4602
+      },
+      "column_tolerance_counts": {
+        "open": 4602,
+        "high": 4602,
+        "low": 4602,
+        "close": 4602
+      },
+      "price_tolerance": 1e-08,
+      "volume_tolerance": 0,
+      "max_abs_price_error": 0.0,
+      "missing_or_invalid_dates": [
+        {
+          "date": "2026-01-20",
+          "reason": "minute_session_not_exact_390"
+        }
+      ]
+    },
+    "RTY": {
+      "baseline_sessions": 60,
+      "expected_groups": 4680,
+      "minute_complete_sessions": 59,
+      "valid_published_sessions": 59,
+      "aligned_groups": 4602,
+      "exact_ohlcv_groups": 4602,
+      "within_price_tolerance_and_exact_volume_groups": 4602,
+      "minute_group_rows": 4602,
+      "published_group_rows": 4602,
+      "column_exact_counts": {
+        "open": 4602,
+        "high": 4602,
+        "low": 4602,
+        "close": 4602,
+        "volume": 4602
+      },
+      "column_tolerance_counts": {
+        "open": 4602,
+        "high": 4602,
+        "low": 4602,
+        "close": 4602
+      },
+      "price_tolerance": 1e-08,
+      "volume_tolerance": 0,
+      "max_abs_price_error": 0.0,
+      "missing_or_invalid_dates": [
+        {
+          "date": "2026-01-20",
+          "reason": "minute_session_not_exact_390"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,716 @@
+[
+  {
+    "rule": "primary",
+    "delay": 0,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "primary",
+    "delay": 0,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "primary",
+    "delay": 0,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "primary",
+    "delay": 1,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "primary",
+    "delay": 1,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "primary",
+    "delay": 1,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "stale_minute",
+    "delay": 0,
+    "cost": 3,
+    "n": 1,
+    "net": 8.0,
+    "expectancy": 8.0,
+    "drawdown_upper": 248.0,
+    "drawdown_close": 201.5,
+    "active_dates": 1,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.75
+    ]
+  },
+  {
+    "rule": "stale_minute",
+    "delay": 0,
+    "cost": 6,
+    "n": 1,
+    "net": 5.0,
+    "expectancy": 5.0,
+    "drawdown_upper": 248.0,
+    "drawdown_close": 201.5,
+    "active_dates": 1,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.46875
+    ]
+  },
+  {
+    "rule": "stale_minute",
+    "delay": 0,
+    "cost": 9,
+    "n": 1,
+    "net": 2.0,
+    "expectancy": 2.0,
+    "drawdown_upper": 248.0,
+    "drawdown_close": 201.5,
+    "active_dates": 1,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.1875
+    ]
+  },
+  {
+    "rule": "stale_minute",
+    "delay": 1,
+    "cost": 3,
+    "n": 1,
+    "net": -17.5,
+    "expectancy": -17.5,
+    "drawdown_upper": 248.0,
+    "drawdown_close": 201.5,
+    "active_dates": 1,
+    "dates": 32,
+    "worst_date_net": -17.5,
+    "daily_mean_ci": [
+      -1.640625,
+      0.0
+    ]
+  },
+  {
+    "rule": "stale_minute",
+    "delay": 1,
+    "cost": 6,
+    "n": 1,
+    "net": -20.5,
+    "expectancy": -20.5,
+    "drawdown_upper": 248.0,
+    "drawdown_close": 201.5,
+    "active_dates": 1,
+    "dates": 32,
+    "worst_date_net": -20.5,
+    "daily_mean_ci": [
+      -1.921875,
+      0.0
+    ]
+  },
+  {
+    "rule": "stale_minute",
+    "delay": 1,
+    "cost": 9,
+    "n": 1,
+    "net": -23.5,
+    "expectancy": -23.5,
+    "drawdown_upper": 248.0,
+    "drawdown_close": 201.5,
+    "active_dates": 1,
+    "dates": 32,
+    "worst_date_net": -23.5,
+    "daily_mean_ci": [
+      -2.203125,
+      0.0
+    ]
+  },
+  {
+    "rule": "prior_date",
+    "delay": 0,
+    "cost": 3,
+    "n": 58,
+    "net": -298.0,
+    "expectancy": -5.137931034482759,
+    "drawdown_upper": 874.0,
+    "drawdown_close": 752.5,
+    "active_dates": 31,
+    "dates": 32,
+    "worst_date_net": -242.0,
+    "daily_mean_ci": [
+      -46.032421875,
+      23.078515624999994
+    ]
+  },
+  {
+    "rule": "prior_date",
+    "delay": 0,
+    "cost": 6,
+    "n": 58,
+    "net": -472.0,
+    "expectancy": -8.137931034482758,
+    "drawdown_upper": 955.0,
+    "drawdown_close": 853.0,
+    "active_dates": 31,
+    "dates": 32,
+    "worst_date_net": -248.0,
+    "daily_mean_ci": [
+      -51.453515625,
+      17.45390624999999
+    ]
+  },
+  {
+    "rule": "prior_date",
+    "delay": 0,
+    "cost": 9,
+    "n": 58,
+    "net": -646.0,
+    "expectancy": -11.137931034482758,
+    "drawdown_upper": 1039.0,
+    "drawdown_close": 959.5,
+    "active_dates": 31,
+    "dates": 32,
+    "worst_date_net": -254.0,
+    "daily_mean_ci": [
+      -56.89140625,
+      11.844531249999989
+    ]
+  },
+  {
+    "rule": "prior_date",
+    "delay": 1,
+    "cost": 3,
+    "n": 58,
+    "net": -528.5,
+    "expectancy": -9.112068965517242,
+    "drawdown_upper": 1065.0,
+    "drawdown_close": 957.0,
+    "active_dates": 31,
+    "dates": 32,
+    "worst_date_net": -245.5,
+    "daily_mean_ci": [
+      -55.4078125,
+      17.625390624999994
+    ]
+  },
+  {
+    "rule": "prior_date",
+    "delay": 1,
+    "cost": 6,
+    "n": 58,
+    "net": -702.5,
+    "expectancy": -12.112068965517242,
+    "drawdown_upper": 1170.0,
+    "drawdown_close": 1062.0,
+    "active_dates": 31,
+    "dates": 32,
+    "worst_date_net": -251.5,
+    "daily_mean_ci": [
+      -60.75078125,
+      12.063671874999983
+    ]
+  },
+  {
+    "rule": "prior_date",
+    "delay": 1,
+    "cost": 9,
+    "n": 58,
+    "net": -876.5,
+    "expectancy": -15.112068965517242,
+    "drawdown_upper": 1275.0,
+    "drawdown_close": 1167.0,
+    "active_dates": 31,
+    "dates": 32,
+    "worst_date_net": -257.5,
+    "daily_mean_ci": [
+      -66.34453125,
+      6.454296874999983
+    ]
+  },
+  {
+    "rule": "own",
+    "delay": 0,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "own",
+    "delay": 0,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "own",
+    "delay": 0,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "own",
+    "delay": 1,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "own",
+    "delay": 1,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "own",
+    "delay": 1,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 0,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 0,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 0,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 1,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 1,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "reverse",
+    "delay": 1,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 0,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 0,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 0,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 1,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 1,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "long",
+    "delay": 1,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 0,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 0,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 0,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 1,
+    "cost": 3,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 1,
+    "cost": 6,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "rule": "short",
+    "delay": 1,
+    "cost": 9,
+    "n": 0,
+    "net": 0.0,
+    "expectancy": 0.0,
+    "drawdown_upper": 0.0,
+    "drawdown_close": 0.0,
+    "active_dates": 0,
+    "dates": 32,
+    "worst_date_net": 0.0,
+    "daily_mean_ci": [
+      0.0,
+      0.0
+    ]
+  }
+]

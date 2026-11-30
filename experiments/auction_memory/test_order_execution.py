@@ -66,6 +66,14 @@ class OrderTests(unittest.TestCase):
                 self.assertEqual((four["minute"], four["reason"], four["price"], four["limit"]),
                                  (603, "limit_open", 100 - 1.75 * side, 100 - 0.75 * side))
 
+    def test_gap_inside_queue_buffer_never_books_outside_the_bar(self):
+        day = session()
+        set_bar(day, 601, 99, low=98.5, close=98.75)
+        for side,bars in ((1,day),(-1,mirror(day))):
+            fill = entry(bars,30,side,5,0,2,"static")
+            self.assertEqual(fill["price"],100-side)
+            self.assertEqual(fill["reason"],"limit_intrabar")
+
     def test_cancel_takes_priority_at_effective_open(self):
         day = session()
         set_bar(day, 601, 100, high=104, close=104)

@@ -61,7 +61,8 @@ def entry(day, i, side, span, delay, ticks, policy):
         if side * (opening - through) <= 0:
             return filled(idx, opening, "limit_open")
         if side * (bar[extreme] - through) <= 0:
-            return filled(idx, limit, "limit_intrabar")
+            worst_traded = min(limit, bar["high"]) if side > 0 else max(limit, bar["low"])
+            return filled(idx, worst_traded, "limit_intrabar")
         remaining = fallback - (idx + 1)
         if (policy == "deadline" and cancel_at is None and remaining > 0
                 and cancel_due(side, limit, span, bar, remaining)):

@@ -18,7 +18,7 @@ def run(name,market,out):
         for b in session["pre"]:
             primary.step(b,premarket=True)
             unit.step(b,premarket=True)
-        day=session["rth"]
+        day=[dict(b,date=session["date"]) for b in session["rth"]]
         for i,b in enumerate(day):
             sig=clock=0
             if b["minute"]<=629:

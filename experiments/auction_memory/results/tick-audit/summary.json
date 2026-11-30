@@ -1,0 +1,3083 @@
+{
+  "date": "2026-11-09",
+  "instrument": "MNQZ6",
+  "scored": true,
+  "market_mark_window_seconds_inclusive": 2,
+  "route_means_suppressed_if_any_route_has_fewer_than": 3,
+  "source_receipt": {
+    "source_url": "https://historicalfuturesdata.com/samples/MNQ/tick/cme.mnq.tick.MNQZ6.2026-11-09.parquet",
+    "local_file": "cme.mnq.tick.MNQZ6.2026-11-09.parquet",
+    "sha256": "0d2c7066dcd0b174b1ca93f866e820c1ea8df6b9b3f37f399e0f5b58197986c9",
+    "bytes": 16664592,
+    "advertised_bytes_match": true,
+    "integrity_method": "HTTP content-length/advertised size plus valid Parquet footer and locally computed SHA-256; no publisher SHA was advertised for this individual file",
+    "rows": 3254762,
+    "schema": {
+      "ts": "timestamp[ns, tz=UTC]",
+      "price": "double",
+      "volume": "uint32",
+      "bid_sz": "uint32",
+      "ask_sz": "uint32",
+      "trade_count": "uint32",
+      "symbol": "string",
+      "exchange": "string"
+    },
+    "timestamp_semantics": "UTC nanosecond feed-receive timestamp; precision is not latency accuracy",
+    "contract": "MNQZ6",
+    "provider_order_preserved": true,
+    "timestamp_non_decreasing": true,
+    "duplicate_timestamp_rows": 0,
+    "tick_size": 0.25,
+    "positive_integral_trade_sizes": true,
+    "sample_utc_window": [
+      "2026-11-09T00:00:00Z",
+      "2026-11-10T00:00:00Z"
+    ],
+    "rth_definition": "2026-11-09 09:30-16:00 America/New_York; half-open",
+    "rth_trade_rows": 1960403,
+    "rth_distinct_minute_bins": 390,
+    "rth_complete_390_minute_grid": true,
+    "limits": [
+      "trade prints only; no BBO updates or resting depth",
+      "feed-receive time is not exchange-event or order-arrival time",
+      "trade sequence does not establish queue position or guaranteed fills",
+      "sample license permits private/internal research and backtesting; no redistribution or commercial use"
+    ],
+    "archived_ohlcv_concordance": {
+      "archive_date": "2026-11-09",
+      "tick_minute_bins": 390,
+      "archive_minute_bars": 390,
+      "shifts": {
+        "-1": {
+          "matched_minute_count": 389,
+          "exact_field_matches": 16,
+          "field_comparisons": 1945,
+          "all_fields_match": false,
+          "max_absolute_error_by_field": {
+            "open": 87.25,
+            "high": 98.75,
+            "low": 77.75,
+            "close": 88.5,
+            "volume": 20303.0
+          }
+        },
+        "0": {
+          "matched_minute_count": 390,
+          "exact_field_matches": 1137,
+          "field_comparisons": 1950,
+          "all_fields_match": false,
+          "max_absolute_error_by_field": {
+            "open": 3.5,
+            "high": 0.5,
+            "low": 0.5,
+            "close": 1.5,
+            "volume": 61.0
+          }
+        },
+        "1": {
+          "matched_minute_count": 389,
+          "exact_field_matches": 17,
+          "field_comparisons": 1945,
+          "all_fields_match": false,
+          "max_absolute_error_by_field": {
+            "open": 88.75,
+            "high": 98.75,
+            "low": 77.75,
+            "close": 87.75,
+            "volume": 20303.0
+          }
+        }
+      }
+    }
+  },
+  "admission": {
+    "admitted": true,
+    "archived_regular_minutes": 390,
+    "reconstructed_regular_minutes": 390,
+    "complete_regular_grid": true,
+    "close_shift_definition": "reconstructed minute m compared with archive minute m+shift",
+    "close_alignment": {
+      "-1": {
+        "compared_minutes": 389,
+        "median_absolute_difference_points": 6.25,
+        "fraction_within_two_points": 0.18508997429305912
+      },
+      "0": {
+        "compared_minutes": 390,
+        "median_absolute_difference_points": 0.25,
+        "fraction_within_two_points": 1.0
+      },
+      "1": {
+        "compared_minutes": 389,
+        "median_absolute_difference_points": 6.0,
+        "fraction_within_two_points": 0.19023136246786632
+      }
+    },
+    "zero_shift_price_errors": {
+      "open": {
+        "median_absolute_difference_points": 0.25
+      },
+      "high": {
+        "median_absolute_difference_points": 0.0
+      },
+      "low": {
+        "median_absolute_difference_points": 0.0
+      }
+    },
+    "volume": {
+      "archive_total": 2142367.0,
+      "reconstructed_total": 2142352,
+      "minutes_with_difference": 355,
+      "median_absolute_difference": 4.0
+    }
+  },
+  "intent_ledger_sha256": "8a901607b3a1bc2d016144c5292563a9b90b0a785928eb8c8cb0074103e2d091",
+  "reference_marks": {
+    "immediate_entry": {
+      "required_distinct_timestamps": 60,
+      "missing": 0
+    },
+    "deferral_or_fallback": {
+      "required_distinct_timestamps": 60,
+      "missing": 0
+    },
+    "liquidation": {
+      "required_distinct_timestamps": 60,
+      "missing": 0
+    }
+  },
+  "scenarios": [
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "deadline",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 21,
+        "timeout": 3,
+        "cancel": 6
+      },
+      "cancel_requests": 6,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": -2.12,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 6,
+              "mean_usd": -55.08
+            },
+            "limit_intrabar": {
+              "n": 21,
+              "mean_usd": 15.31
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": -18.17
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -108.0,
+              "print_marked_drawdown_usd": 581.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -153.0,
+              "print_marked_drawdown_usd": 602.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -198.0,
+              "print_marked_drawdown_usd": 623.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": -1.77,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 6,
+              "mean_usd": -55.08
+            },
+            "limit_intrabar": {
+              "n": 21,
+              "mean_usd": 15.81
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": -18.17
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -117.5,
+              "print_marked_drawdown_usd": 586.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -162.5,
+              "print_marked_drawdown_usd": 607.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -207.5,
+              "print_marked_drawdown_usd": 628.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "defer",
+      "intents": 30,
+      "planned_routes": {
+        "defer": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -116.5,
+              "print_marked_drawdown_usd": 483.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -161.5,
+              "print_marked_drawdown_usd": 498.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -206.5,
+              "print_marked_drawdown_usd": 513.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -131.5,
+              "print_marked_drawdown_usd": 488.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -176.5,
+              "print_marked_drawdown_usd": 503.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -221.5,
+              "print_marked_drawdown_usd": 518.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "immediate",
+      "intents": 30,
+      "planned_routes": {
+        "market": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -165.0,
+              "print_marked_drawdown_usd": 612.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -210.0,
+              "print_marked_drawdown_usd": 627.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -255.0,
+              "print_marked_drawdown_usd": 642.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -180.0,
+              "print_marked_drawdown_usd": 617.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -225.0,
+              "print_marked_drawdown_usd": 632.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -270.0,
+              "print_marked_drawdown_usd": 647.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "static",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 22,
+        "timeout": 8
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": -0.92,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 22,
+              "mean_usd": 15.27
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": -45.44
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -85.5,
+              "print_marked_drawdown_usd": 551.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -130.5,
+              "print_marked_drawdown_usd": 566.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -175.5,
+              "print_marked_drawdown_usd": 581.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": -0.55,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 22,
+              "mean_usd": 15.77
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": -45.44
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -94.5,
+              "print_marked_drawdown_usd": 554.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -139.5,
+              "print_marked_drawdown_usd": 569.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -184.5,
+              "print_marked_drawdown_usd": 584.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "deadline",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 21,
+        "timeout": 3,
+        "cancel": 6
+      },
+      "cancel_requests": 6,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": -2.12,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 6,
+              "mean_usd": -55.08
+            },
+            "limit_intrabar": {
+              "n": 21,
+              "mean_usd": 15.31
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": -18.17
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -108.0,
+              "print_marked_drawdown_usd": 581.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -153.0,
+              "print_marked_drawdown_usd": 602.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -198.0,
+              "print_marked_drawdown_usd": 623.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": -1.77,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 6,
+              "mean_usd": -55.08
+            },
+            "limit_intrabar": {
+              "n": 21,
+              "mean_usd": 15.81
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": -18.17
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -117.5,
+              "print_marked_drawdown_usd": 586.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -162.5,
+              "print_marked_drawdown_usd": 607.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -207.5,
+              "print_marked_drawdown_usd": 628.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "defer",
+      "intents": 30,
+      "planned_routes": {
+        "defer": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -116.5,
+              "print_marked_drawdown_usd": 483.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -161.5,
+              "print_marked_drawdown_usd": 498.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -206.5,
+              "print_marked_drawdown_usd": 513.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -131.5,
+              "print_marked_drawdown_usd": 488.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -176.5,
+              "print_marked_drawdown_usd": 503.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -221.5,
+              "print_marked_drawdown_usd": 518.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "immediate",
+      "intents": 30,
+      "planned_routes": {
+        "market": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -165.0,
+              "print_marked_drawdown_usd": 612.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -210.0,
+              "print_marked_drawdown_usd": 627.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -255.0,
+              "print_marked_drawdown_usd": 642.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -180.0,
+              "print_marked_drawdown_usd": 617.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -225.0,
+              "print_marked_drawdown_usd": 632.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -270.0,
+              "print_marked_drawdown_usd": 647.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "static",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 22,
+        "timeout": 8
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": -0.92,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 22,
+              "mean_usd": 15.27
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": -45.44
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -85.5,
+              "print_marked_drawdown_usd": 551.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -130.5,
+              "print_marked_drawdown_usd": 566.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -175.5,
+              "print_marked_drawdown_usd": 581.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": -0.55,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 22,
+              "mean_usd": 15.77
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": -45.44
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -94.5,
+              "print_marked_drawdown_usd": 554.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -139.5,
+              "print_marked_drawdown_usd": 569.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -184.5,
+              "print_marked_drawdown_usd": 584.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "deadline",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 16,
+        "timeout": 3,
+        "cancel": 5,
+        "limit_open": 6
+      },
+      "cancel_requests": 5,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 3.35,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 5,
+              "mean_usd": -34.4
+            },
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 15.19
+            },
+            "limit_open": {
+              "n": 6,
+              "mean_usd": 0.0
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": 9.83
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -83.0,
+              "print_marked_drawdown_usd": 578.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -128.0,
+              "print_marked_drawdown_usd": 593.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -173.0,
+              "print_marked_drawdown_usd": 608.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 3.72,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 5,
+              "mean_usd": -34.4
+            },
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 15.69
+            },
+            "limit_open": {
+              "n": 6,
+              "mean_usd": 0.5
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": 9.83
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -92.5,
+              "print_marked_drawdown_usd": 581.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -137.5,
+              "print_marked_drawdown_usd": 596.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -182.5,
+              "print_marked_drawdown_usd": 611.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "defer",
+      "intents": 30,
+      "planned_routes": {
+        "defer": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -168.5,
+              "print_marked_drawdown_usd": 534.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -213.5,
+              "print_marked_drawdown_usd": 549.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -258.5,
+              "print_marked_drawdown_usd": 564.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -183.5,
+              "print_marked_drawdown_usd": 539.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -228.5,
+              "print_marked_drawdown_usd": 554.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -273.5,
+              "print_marked_drawdown_usd": 569.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "immediate",
+      "intents": 30,
+      "planned_routes": {
+        "market": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -118.5,
+              "print_marked_drawdown_usd": 579.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -163.5,
+              "print_marked_drawdown_usd": 600.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -208.5,
+              "print_marked_drawdown_usd": 621.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -133.5,
+              "print_marked_drawdown_usd": 586.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -178.5,
+              "print_marked_drawdown_usd": 607.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -223.5,
+              "print_marked_drawdown_usd": 628.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "static",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 16,
+        "timeout": 8,
+        "limit_open": 6
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 1.38,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 15.19
+            },
+            "limit_open": {
+              "n": 6,
+              "mean_usd": 0.0
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": -25.19
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -97.0,
+              "print_marked_drawdown_usd": 592.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -142.0,
+              "print_marked_drawdown_usd": 607.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -187.0,
+              "print_marked_drawdown_usd": 622.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 1.75,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 15.69
+            },
+            "limit_open": {
+              "n": 6,
+              "mean_usd": 0.5
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": -25.19
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -106.5,
+              "print_marked_drawdown_usd": 595.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -151.5,
+              "print_marked_drawdown_usd": 610.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -196.5,
+              "print_marked_drawdown_usd": 625.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "deadline",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 16,
+        "timeout": 4,
+        "cancel": 5,
+        "limit_open": 5
+      },
+      "cancel_requests": 5,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 1.45,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 5,
+              "mean_usd": -34.4
+            },
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 14.72
+            },
+            "limit_open": {
+              "n": 5,
+              "mean_usd": 0.0
+            },
+            "timeout": {
+              "n": 4,
+              "mean_usd": -5.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -140.0,
+              "print_marked_drawdown_usd": 634.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -185.0,
+              "print_marked_drawdown_usd": 649.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -230.0,
+              "print_marked_drawdown_usd": 664.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 1.8,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 5,
+              "mean_usd": -34.4
+            },
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 15.22
+            },
+            "limit_open": {
+              "n": 5,
+              "mean_usd": 0.5
+            },
+            "timeout": {
+              "n": 4,
+              "mean_usd": -5.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -150.0,
+              "print_marked_drawdown_usd": 637.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -195.0,
+              "print_marked_drawdown_usd": 652.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -240.0,
+              "print_marked_drawdown_usd": 667.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "defer",
+      "intents": 30,
+      "planned_routes": {
+        "defer": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -168.5,
+              "print_marked_drawdown_usd": 534.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -213.5,
+              "print_marked_drawdown_usd": 549.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -258.5,
+              "print_marked_drawdown_usd": 564.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -183.5,
+              "print_marked_drawdown_usd": 539.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -228.5,
+              "print_marked_drawdown_usd": 554.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -273.5,
+              "print_marked_drawdown_usd": 569.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "immediate",
+      "intents": 30,
+      "planned_routes": {
+        "market": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -118.5,
+              "print_marked_drawdown_usd": 579.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -163.5,
+              "print_marked_drawdown_usd": 600.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -208.5,
+              "print_marked_drawdown_usd": 621.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -133.5,
+              "print_marked_drawdown_usd": 586.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -178.5,
+              "print_marked_drawdown_usd": 607.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -223.5,
+              "print_marked_drawdown_usd": 628.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 0,
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "static",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 16,
+        "timeout": 9,
+        "limit_open": 5
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": -0.52,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 14.72
+            },
+            "limit_open": {
+              "n": 5,
+              "mean_usd": 0.0
+            },
+            "timeout": {
+              "n": 9,
+              "mean_usd": -27.89
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -154.0,
+              "print_marked_drawdown_usd": 648.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -199.0,
+              "print_marked_drawdown_usd": 663.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -244.0,
+              "print_marked_drawdown_usd": 678.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": -0.17,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 15.22
+            },
+            "limit_open": {
+              "n": 5,
+              "mean_usd": 0.5
+            },
+            "timeout": {
+              "n": 9,
+              "mean_usd": -27.89
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -164.0,
+              "print_marked_drawdown_usd": 652.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -209.0,
+              "print_marked_drawdown_usd": 667.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -254.0,
+              "print_marked_drawdown_usd": 682.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "deadline",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 20,
+        "timeout": 3,
+        "limit_open": 1,
+        "cancel": 6
+      },
+      "cancel_requests": 6,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": -0.77,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 6,
+              "mean_usd": null
+            },
+            "limit_intrabar": {
+              "n": 20,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 1,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -134.5,
+              "print_marked_drawdown_usd": 602.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -179.5,
+              "print_marked_drawdown_usd": 623.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -224.5,
+              "print_marked_drawdown_usd": 644.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": -0.42,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 6,
+              "mean_usd": null
+            },
+            "limit_intrabar": {
+              "n": 20,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 1,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -144.0,
+              "print_marked_drawdown_usd": 607.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -189.0,
+              "print_marked_drawdown_usd": 628.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -234.0,
+              "print_marked_drawdown_usd": 649.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "defer",
+      "intents": 30,
+      "planned_routes": {
+        "defer": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -208.5,
+              "print_marked_drawdown_usd": 549.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -253.5,
+              "print_marked_drawdown_usd": 564.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -298.5,
+              "print_marked_drawdown_usd": 579.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -223.5,
+              "print_marked_drawdown_usd": 554.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -268.5,
+              "print_marked_drawdown_usd": 569.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -313.5,
+              "print_marked_drawdown_usd": 584.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "immediate",
+      "intents": 30,
+      "planned_routes": {
+        "market": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -172.0,
+              "print_marked_drawdown_usd": 632.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -217.0,
+              "print_marked_drawdown_usd": 647.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -262.0,
+              "print_marked_drawdown_usd": 662.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -187.0,
+              "print_marked_drawdown_usd": 637.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -232.0,
+              "print_marked_drawdown_usd": 652.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -277.0,
+              "print_marked_drawdown_usd": 667.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "static",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 21,
+        "timeout": 8,
+        "limit_open": 1
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": -0.5,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 21,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 1,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -142.0,
+              "print_marked_drawdown_usd": 608.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -187.0,
+              "print_marked_drawdown_usd": 623.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -232.0,
+              "print_marked_drawdown_usd": 638.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": -0.13,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 21,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 1,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -151.0,
+              "print_marked_drawdown_usd": 611.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -196.0,
+              "print_marked_drawdown_usd": 626.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -241.0,
+              "print_marked_drawdown_usd": 641.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "deadline",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 20,
+        "timeout": 3,
+        "limit_open": 1,
+        "cancel": 6
+      },
+      "cancel_requests": 6,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": -0.77,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 6,
+              "mean_usd": null
+            },
+            "limit_intrabar": {
+              "n": 20,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 1,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -134.5,
+              "print_marked_drawdown_usd": 602.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -179.5,
+              "print_marked_drawdown_usd": 623.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -224.5,
+              "print_marked_drawdown_usd": 644.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": -0.42,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 6,
+              "mean_usd": null
+            },
+            "limit_intrabar": {
+              "n": 20,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 1,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 3,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -144.0,
+              "print_marked_drawdown_usd": 607.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -189.0,
+              "print_marked_drawdown_usd": 628.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -234.0,
+              "print_marked_drawdown_usd": 649.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "defer",
+      "intents": 30,
+      "planned_routes": {
+        "defer": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -208.5,
+              "print_marked_drawdown_usd": 549.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -253.5,
+              "print_marked_drawdown_usd": 564.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -298.5,
+              "print_marked_drawdown_usd": 579.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -223.5,
+              "print_marked_drawdown_usd": 554.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -268.5,
+              "print_marked_drawdown_usd": 569.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -313.5,
+              "print_marked_drawdown_usd": 584.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "immediate",
+      "intents": 30,
+      "planned_routes": {
+        "market": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -172.0,
+              "print_marked_drawdown_usd": 632.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -217.0,
+              "print_marked_drawdown_usd": 647.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -262.0,
+              "print_marked_drawdown_usd": 662.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -187.0,
+              "print_marked_drawdown_usd": 637.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -232.0,
+              "print_marked_drawdown_usd": 652.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -277.0,
+              "print_marked_drawdown_usd": 667.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "static",
+      "intents": 30,
+      "planned_routes": {
+        "limit_intrabar": 21,
+        "timeout": 8,
+        "limit_open": 1
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": -0.5,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 21,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 1,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -142.0,
+              "print_marked_drawdown_usd": 608.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -187.0,
+              "print_marked_drawdown_usd": 623.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -232.0,
+              "print_marked_drawdown_usd": 638.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": -0.13,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 21,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 1,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 8,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -151.0,
+              "print_marked_drawdown_usd": 611.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -196.0,
+              "print_marked_drawdown_usd": 626.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -241.0,
+              "print_marked_drawdown_usd": 641.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "deadline",
+      "intents": 30,
+      "planned_routes": {
+        "limit_open": 8,
+        "limit_intrabar": 16,
+        "cancel": 5,
+        "timeout": 1
+      },
+      "cancel_requests": 5,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 5.22,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 5,
+              "mean_usd": null
+            },
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 8,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 1,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -35.5,
+              "print_marked_drawdown_usd": 573.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -80.5,
+              "print_marked_drawdown_usd": 588.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -125.5,
+              "print_marked_drawdown_usd": 603.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 5.62,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 5,
+              "mean_usd": null
+            },
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 8,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 1,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -44.5,
+              "print_marked_drawdown_usd": 576.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -89.5,
+              "print_marked_drawdown_usd": 591.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -134.5,
+              "print_marked_drawdown_usd": 606.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "defer",
+      "intents": 30,
+      "planned_routes": {
+        "defer": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -217.5,
+              "print_marked_drawdown_usd": 544.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -262.5,
+              "print_marked_drawdown_usd": 559.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -307.5,
+              "print_marked_drawdown_usd": 574.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -232.5,
+              "print_marked_drawdown_usd": 549.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -277.5,
+              "print_marked_drawdown_usd": 564.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -322.5,
+              "print_marked_drawdown_usd": 579.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "immediate",
+      "intents": 30,
+      "planned_routes": {
+        "market": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -84.0,
+              "print_marked_drawdown_usd": 593.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -129.0,
+              "print_marked_drawdown_usd": 614.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -174.0,
+              "print_marked_drawdown_usd": 635.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -99.0,
+              "print_marked_drawdown_usd": 600.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -144.0,
+              "print_marked_drawdown_usd": 621.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -189.0,
+              "print_marked_drawdown_usd": 642.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "static",
+      "intents": 30,
+      "planned_routes": {
+        "limit_open": 8,
+        "limit_intrabar": 16,
+        "timeout": 6
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 6.1,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 22.69
+            },
+            "limit_open": {
+              "n": 8,
+              "mean_usd": 0.0
+            },
+            "timeout": {
+              "n": 6,
+              "mean_usd": -30.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": 11.0,
+              "print_marked_drawdown_usd": 559.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -34.0,
+              "print_marked_drawdown_usd": 574.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -79.0,
+              "print_marked_drawdown_usd": 589.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 6.5,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 16,
+              "mean_usd": 23.19
+            },
+            "limit_open": {
+              "n": 8,
+              "mean_usd": 0.5
+            },
+            "timeout": {
+              "n": 6,
+              "mean_usd": -30.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": 2.0,
+              "print_marked_drawdown_usd": 562.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -43.0,
+              "print_marked_drawdown_usd": 577.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -88.0,
+              "print_marked_drawdown_usd": 592.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "deadline",
+      "intents": 30,
+      "planned_routes": {
+        "limit_open": 8,
+        "limit_intrabar": 15,
+        "timeout": 2,
+        "cancel": 5
+      },
+      "cancel_requests": 5,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 2.55,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 5,
+              "mean_usd": null
+            },
+            "limit_intrabar": {
+              "n": 15,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 8,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 2,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -115.5,
+              "print_marked_drawdown_usd": 653.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -160.5,
+              "print_marked_drawdown_usd": 668.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -205.5,
+              "print_marked_drawdown_usd": 683.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 2.93,
+          "paired_entry_savings_by_route": {
+            "cancel": {
+              "n": 5,
+              "mean_usd": null
+            },
+            "limit_intrabar": {
+              "n": 15,
+              "mean_usd": null
+            },
+            "limit_open": {
+              "n": 8,
+              "mean_usd": null
+            },
+            "timeout": {
+              "n": 2,
+              "mean_usd": null
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -125.0,
+              "print_marked_drawdown_usd": 657.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -170.0,
+              "print_marked_drawdown_usd": 672.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -215.0,
+              "print_marked_drawdown_usd": 687.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "defer",
+      "intents": 30,
+      "planned_routes": {
+        "defer": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -217.5,
+              "print_marked_drawdown_usd": 544.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -262.5,
+              "print_marked_drawdown_usd": 559.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -307.5,
+              "print_marked_drawdown_usd": 574.0
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "defer": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -232.5,
+              "print_marked_drawdown_usd": 549.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -277.5,
+              "print_marked_drawdown_usd": 564.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -322.5,
+              "print_marked_drawdown_usd": 579.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "immediate",
+      "intents": 30,
+      "planned_routes": {
+        "market": 30
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -84.0,
+              "print_marked_drawdown_usd": 593.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -129.0,
+              "print_marked_drawdown_usd": 614.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -174.0,
+              "print_marked_drawdown_usd": 635.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 0.0,
+          "paired_entry_savings_by_route": {
+            "market": {
+              "n": 30,
+              "mean_usd": 0.0
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -99.0,
+              "print_marked_drawdown_usd": 600.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -144.0,
+              "print_marked_drawdown_usd": 621.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -189.0,
+              "print_marked_drawdown_usd": 642.5
+            }
+          }
+        }
+      }
+    },
+    {
+      "lag_seconds": 9,
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "static",
+      "intents": 30,
+      "planned_routes": {
+        "limit_open": 8,
+        "limit_intrabar": 15,
+        "timeout": 7
+      },
+      "cancel_requests": 0,
+      "missing_policy_entry": 0,
+      "missing_immediate_entry": 0,
+      "missing_liquidation": 0,
+      "paired_intents": 30,
+      "alternating_book_missing": 0,
+      "fill_models": {
+        "raw_print": {
+          "mean_paired_entry_saving_usd": 3.43,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 15,
+              "mean_usd": 23.4
+            },
+            "limit_open": {
+              "n": 8,
+              "mean_usd": 0.0
+            },
+            "timeout": {
+              "n": 7,
+              "mean_usd": -35.43
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -69.0,
+              "print_marked_drawdown_usd": 639.5
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -114.0,
+              "print_marked_drawdown_usd": 654.5
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -159.0,
+              "print_marked_drawdown_usd": 669.5
+            }
+          }
+        },
+        "one_adverse_tick": {
+          "mean_paired_entry_saving_usd": 3.82,
+          "paired_entry_savings_by_route": {
+            "limit_intrabar": {
+              "n": 15,
+              "mean_usd": 23.9
+            },
+            "limit_open": {
+              "n": 8,
+              "mean_usd": 0.5
+            },
+            "timeout": {
+              "n": 7,
+              "mean_usd": -35.43
+            }
+          },
+          "alternating_book_by_fee": {
+            "3": {
+              "n": 15,
+              "net_usd": -78.5,
+              "print_marked_drawdown_usd": 643.0
+            },
+            "6": {
+              "n": 15,
+              "net_usd": -123.5,
+              "print_marked_drawdown_usd": 658.0
+            },
+            "9": {
+              "n": 15,
+              "net_usd": -168.5,
+              "print_marked_drawdown_usd": 673.0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "route_changes_at_nine_seconds": [
+    {
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "deadline",
+      "intents": 30,
+      "route_changes": 1,
+      "changes": [
+        {
+          "from": "limit_intrabar",
+          "to": "limit_open",
+          "count": 1
+        }
+      ],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 1.35
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 1.35
+        }
+      }
+    },
+    {
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "defer",
+      "intents": 30,
+      "route_changes": 0,
+      "changes": [],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        }
+      }
+    },
+    {
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "immediate",
+      "intents": 30,
+      "route_changes": 0,
+      "changes": [],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        }
+      }
+    },
+    {
+      "delay_minutes": 0,
+      "queue_ticks": 2,
+      "policy": "static",
+      "intents": 30,
+      "route_changes": 1,
+      "changes": [
+        {
+          "from": "limit_intrabar",
+          "to": "limit_open",
+          "count": 1
+        }
+      ],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.42
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.42
+        }
+      }
+    },
+    {
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "deadline",
+      "intents": 30,
+      "route_changes": 1,
+      "changes": [
+        {
+          "from": "limit_intrabar",
+          "to": "limit_open",
+          "count": 1
+        }
+      ],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 1.35
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 1.35
+        }
+      }
+    },
+    {
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "defer",
+      "intents": 30,
+      "route_changes": 0,
+      "changes": [],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        }
+      }
+    },
+    {
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "immediate",
+      "intents": 30,
+      "route_changes": 0,
+      "changes": [],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        }
+      }
+    },
+    {
+      "delay_minutes": 0,
+      "queue_ticks": 4,
+      "policy": "static",
+      "intents": 30,
+      "route_changes": 1,
+      "changes": [
+        {
+          "from": "limit_intrabar",
+          "to": "limit_open",
+          "count": 1
+        }
+      ],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.42
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.42
+        }
+      }
+    },
+    {
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "deadline",
+      "intents": 30,
+      "route_changes": 6,
+      "changes": [
+        {
+          "from": "limit_intrabar",
+          "to": "limit_open",
+          "count": 3
+        },
+        {
+          "from": "limit_open",
+          "to": "limit_intrabar",
+          "count": 1
+        },
+        {
+          "from": "timeout",
+          "to": "limit_intrabar",
+          "count": 2
+        }
+      ],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 1.87
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 1.9
+        }
+      }
+    },
+    {
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "defer",
+      "intents": 30,
+      "route_changes": 0,
+      "changes": [],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        }
+      }
+    },
+    {
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "immediate",
+      "intents": 30,
+      "route_changes": 0,
+      "changes": [],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        }
+      }
+    },
+    {
+      "delay_minutes": 1,
+      "queue_ticks": 2,
+      "policy": "static",
+      "intents": 30,
+      "route_changes": 6,
+      "changes": [
+        {
+          "from": "limit_intrabar",
+          "to": "limit_open",
+          "count": 3
+        },
+        {
+          "from": "limit_open",
+          "to": "limit_intrabar",
+          "count": 1
+        },
+        {
+          "from": "timeout",
+          "to": "limit_intrabar",
+          "count": 2
+        }
+      ],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 4.72
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 4.75
+        }
+      }
+    },
+    {
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "deadline",
+      "intents": 30,
+      "route_changes": 5,
+      "changes": [
+        {
+          "from": "limit_intrabar",
+          "to": "limit_open",
+          "count": 3
+        },
+        {
+          "from": "timeout",
+          "to": "limit_intrabar",
+          "count": 2
+        }
+      ],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 1.1
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 1.13
+        }
+      }
+    },
+    {
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "defer",
+      "intents": 30,
+      "route_changes": 0,
+      "changes": [],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        }
+      }
+    },
+    {
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "immediate",
+      "intents": 30,
+      "route_changes": 0,
+      "changes": [],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 0.0
+        }
+      }
+    },
+    {
+      "delay_minutes": 1,
+      "queue_ticks": 4,
+      "policy": "static",
+      "intents": 30,
+      "route_changes": 5,
+      "changes": [
+        {
+          "from": "limit_intrabar",
+          "to": "limit_open",
+          "count": 3
+        },
+        {
+          "from": "timeout",
+          "to": "limit_intrabar",
+          "count": 2
+        }
+      ],
+      "matched_savings_change": {
+        "raw_print": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 3.95
+        },
+        "one_adverse_tick": {
+          "paired_intents": 30,
+          "mean_9s_minus_0s_usd": 3.98
+        }
+      }
+    }
+  ]
+}

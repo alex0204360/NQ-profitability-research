@@ -1,0 +1,351 @@
+{
+  "source": "z3",
+  "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q4-2023.csv?datasetVersionNumber=1",
+  "sha256": "a5d7bc9c2dcbb055a62d4ba968d0486d43a44bfa050f796f6575c7945b239469",
+  "bytes": 6951785,
+  "etag": "543e97077b62c2303efd5bc29bf5b5ee",
+  "symbol": "MNQZ3",
+  "instrument_id": 34070,
+  "rtype": 33,
+  "publisher_id": 1,
+  "requested_dates": [
+    "2023-10-02",
+    "2023-10-03",
+    "2023-10-04",
+    "2023-10-05",
+    "2023-10-06",
+    "2023-10-09",
+    "2023-10-10",
+    "2023-10-11",
+    "2023-10-12",
+    "2023-10-13",
+    "2023-10-16",
+    "2023-10-17",
+    "2023-10-18",
+    "2023-10-19",
+    "2023-10-20",
+    "2023-10-23",
+    "2023-10-24",
+    "2023-10-25",
+    "2023-10-26",
+    "2023-10-27",
+    "2023-10-30",
+    "2023-10-31",
+    "2023-11-01",
+    "2023-11-02",
+    "2023-11-03",
+    "2023-11-06",
+    "2023-11-07",
+    "2023-11-08",
+    "2023-11-09",
+    "2023-11-10"
+  ],
+  "included_dates": [
+    "2023-10-02",
+    "2023-10-03",
+    "2023-10-04",
+    "2023-10-05",
+    "2023-10-06",
+    "2023-10-09",
+    "2023-10-10",
+    "2023-10-11",
+    "2023-10-12",
+    "2023-10-13",
+    "2023-10-16",
+    "2023-10-17",
+    "2023-10-18",
+    "2023-10-19",
+    "2023-10-20",
+    "2023-10-23",
+    "2023-10-24",
+    "2023-10-25",
+    "2023-10-26",
+    "2023-10-27",
+    "2023-10-30",
+    "2023-10-31",
+    "2023-11-01",
+    "2023-11-02",
+    "2023-11-03",
+    "2023-11-06",
+    "2023-11-07",
+    "2023-11-08",
+    "2023-11-09",
+    "2023-11-10"
+  ],
+  "excluded_dates": {},
+  "date_counts": {
+    "2023-10-02": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-03": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-04": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-05": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-06": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-09": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-10": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-11": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-12": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-13": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-16": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-17": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-18": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-19": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-20": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-23": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-24": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-25": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-26": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-27": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-30": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-10-31": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-11-01": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-11-02": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-11-03": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-11-06": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-11-07": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-11-08": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-11-09": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    },
+    "2023-11-10": {
+      "rth_minutes": 390,
+      "rth_complete": true,
+      "premarket_minutes": 210,
+      "premarket_missing_minutes": 0,
+      "has_0929": true,
+      "included": true,
+      "reason": "included"
+    }
+  },
+  "requested_date_count": 30,
+  "included_date_count": 30,
+  "rth_full_dates": 30
+}

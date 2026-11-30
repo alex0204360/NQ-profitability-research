@@ -1,12 +1,15 @@
 from contextlib import redirect_stderr, redirect_stdout
 from datetime import date, timedelta
+import gzip
 import io
 import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
 from experiments.auction_memory.paper import FeedError
-from experiments.auction_memory.tail_observer import TailObserver, main
+from experiments.auction_memory.tail_observer import MAX_STATE_BYTES, TailObserver, main
 
 
 def session(offset, spike=133):
@@ -97,6 +100,59 @@ class TailTests(unittest.TestCase):
         self.assertFalse(any("breaches" in row for row in rows))
         with patch("sys.stdin", io.StringIO("{bad json")), redirect_stderr(io.StringIO()):
             self.assertEqual(main([]), 1)
+
+    def test_checkpoint_restores_predictions_exactly_across_eviction(self):
+        continuous = TailObserver()
+        train(continuous, 26)
+        resumed = TailObserver()
+        state = json.loads(json.dumps(continuous.checkpoint()))
+        resumed.restore(state)
+        self.assertEqual(resumed.checkpoint(), state)
+        for bar in session(26, spike=140) + session(27, spike=120):
+            self.assertEqual(resumed.step(bar), continuous.step(bar))
+        self.assertEqual(resumed.checkpoint(), continuous.checkpoint())
+        with self.assertRaisesRegex(FeedError, "later date"):
+            resumed.step(session(27)[0])
+
+    def test_corrupt_buckets_and_partial_state_are_rejected(self):
+        observer = TailObserver()
+        train(observer, 10)
+        valid = observer.checkpoint()
+        for mutation in (
+            lambda state: state.update(version=2),
+            lambda state: state.update(pending_targets=1),
+            lambda state: state["delay_buckets"]["0"].pop(),
+            lambda state: state["delay_buckets"]["0"][0]["ratios"]["flat"].pop(),
+            lambda state: state["delay_buckets"]["0"][0]["ratios"]["flat"].__setitem__(0, float("inf")),
+            lambda state: state["delay_buckets"]["0"][0].update(date="2026-01-05"),
+        ):
+            corrupt = json.loads(json.dumps(valid))
+            mutation(corrupt)
+            with self.assertRaises(FeedError):
+                observer.restore(corrupt)
+            self.assertEqual(observer.checkpoint(), valid)
+        observer.step(session(10)[0])
+        with self.assertRaisesRegex(FeedError, "boundary"):
+            observer.checkpoint()
+        with self.assertRaisesRegex(FeedError, "boundary"):
+            observer.restore(valid)
+
+    def test_cli_truncated_overlong_and_partial_inputs_preserve_saved_checkpoint(self):
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "tail.json.gz"
+            data = "\n".join(map(json.dumps, session(0)))
+            with patch("sys.stdin", io.StringIO(data)):
+                self.assertEqual(main(["--save-state", str(path)]), 0)
+            first = path.read_bytes()
+            args = ["--load-state", str(path), "--save-state", str(path)]
+            with patch("sys.stdin", io.StringIO(json.dumps(session(1)[0]))), redirect_stderr(io.StringIO()):
+                self.assertEqual(main(args), 1)
+            self.assertEqual(path.read_bytes(), first)
+            for corrupt in (first[:-8], gzip.compress(b" " * (MAX_STATE_BYTES + 1))):
+                path.write_bytes(corrupt)
+                with patch("sys.stdin", io.StringIO()), redirect_stderr(io.StringIO()):
+                    self.assertEqual(main(args), 1)
+                self.assertEqual(path.read_bytes(), corrupt)
 
 
 if __name__ == "__main__":

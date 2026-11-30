@@ -1,0 +1,434 @@
+[
+  {
+    "rule": "shorts",
+    "delay": 0,
+    "cost": 3,
+    "n": 26,
+    "net": 568.5,
+    "expectancy": 21.865384615384617,
+    "drawdown_upper": 274.0,
+    "drawdown_close": 236.5,
+    "active_dates": 21,
+    "dates": 40,
+    "worst_three_dates": -203.0,
+    "without_best_three": 68.5,
+    "daily_mean_ci": [
+      -4.0503124999999995,
+      33.43781249999999
+    ]
+  },
+  {
+    "rule": "shorts",
+    "delay": 0,
+    "cost": 6,
+    "n": 26,
+    "net": 490.5,
+    "expectancy": 18.865384615384617,
+    "drawdown_upper": 283.0,
+    "drawdown_close": 244.0,
+    "active_dates": 21,
+    "dates": 40,
+    "worst_three_dates": -215.0,
+    "without_best_three": 2.5,
+    "daily_mean_ci": [
+      -5.8628124999999995,
+      31.20062499999999
+    ]
+  },
+  {
+    "rule": "shorts",
+    "delay": 0,
+    "cost": 9,
+    "n": 26,
+    "net": 412.5,
+    "expectancy": 15.865384615384615,
+    "drawdown_upper": 292.0,
+    "drawdown_close": 251.5,
+    "active_dates": 21,
+    "dates": 40,
+    "worst_three_dates": -227.0,
+    "without_best_three": -63.5,
+    "daily_mean_ci": [
+      -7.6503125,
+      29.050312499999997
+    ]
+  },
+  {
+    "rule": "shorts",
+    "delay": 1,
+    "cost": 3,
+    "n": 26,
+    "net": 392.5,
+    "expectancy": 15.096153846153847,
+    "drawdown_upper": 336.0,
+    "drawdown_close": 325.5,
+    "active_dates": 21,
+    "dates": 40,
+    "worst_three_dates": -333.5,
+    "without_best_three": -92.0,
+    "daily_mean_ci": [
+      -11.637812499999999,
+      30.56374999999998
+    ]
+  },
+  {
+    "rule": "shorts",
+    "delay": 1,
+    "cost": 6,
+    "n": 26,
+    "net": 314.5,
+    "expectancy": 12.096153846153847,
+    "drawdown_upper": 345.0,
+    "drawdown_close": 334.5,
+    "active_dates": 21,
+    "dates": 40,
+    "worst_three_dates": -345.5,
+    "without_best_three": -155.0,
+    "daily_mean_ci": [
+      -13.476249999999999,
+      28.3875
+    ]
+  },
+  {
+    "rule": "shorts",
+    "delay": 1,
+    "cost": 9,
+    "n": 26,
+    "net": 236.5,
+    "expectancy": 9.096153846153847,
+    "drawdown_upper": 354.0,
+    "drawdown_close": 343.5,
+    "active_dates": 21,
+    "dates": 40,
+    "worst_three_dates": -357.5,
+    "without_best_three": -218.0,
+    "daily_mean_ci": [
+      -15.3009375,
+      26.287812499999998
+    ]
+  },
+  {
+    "rule": "longs",
+    "delay": 0,
+    "cost": 3,
+    "n": 39,
+    "net": -508.0,
+    "expectancy": -13.025641025641026,
+    "drawdown_upper": 822.0,
+    "drawdown_close": 801.5,
+    "active_dates": 28,
+    "dates": 40,
+    "worst_three_dates": -291.0,
+    "without_best_three": -909.5,
+    "daily_mean_ci": [
+      -29.0875,
+      5.462812499999996
+    ]
+  },
+  {
+    "rule": "longs",
+    "delay": 0,
+    "cost": 6,
+    "n": 39,
+    "net": -625.0,
+    "expectancy": -16.025641025641026,
+    "drawdown_upper": 912.0,
+    "drawdown_close": 891.5,
+    "active_dates": 28,
+    "dates": 40,
+    "worst_three_dates": -309.0,
+    "without_best_three": -1014.5,
+    "daily_mean_ci": [
+      -32.3628125,
+      2.8875
+    ]
+  },
+  {
+    "rule": "longs",
+    "delay": 0,
+    "cost": 9,
+    "n": 39,
+    "net": -742.0,
+    "expectancy": -19.025641025641026,
+    "drawdown_upper": 1002.0,
+    "drawdown_close": 981.5,
+    "active_dates": 28,
+    "dates": 40,
+    "worst_three_dates": -327.0,
+    "without_best_three": -1119.5,
+    "daily_mean_ci": [
+      -35.6259375,
+      0.17531249999999543
+    ]
+  },
+  {
+    "rule": "longs",
+    "delay": 1,
+    "cost": 3,
+    "n": 39,
+    "net": -93.0,
+    "expectancy": -2.3846153846153846,
+    "drawdown_upper": 604.5,
+    "drawdown_close": 583.0,
+    "active_dates": 28,
+    "dates": 40,
+    "worst_three_dates": -266.0,
+    "without_best_three": -573.0,
+    "daily_mean_ci": [
+      -21.4125,
+      19.275312499999995
+    ]
+  },
+  {
+    "rule": "longs",
+    "delay": 1,
+    "cost": 6,
+    "n": 39,
+    "net": -210.0,
+    "expectancy": -5.384615384615385,
+    "drawdown_upper": 697.5,
+    "drawdown_close": 676.0,
+    "active_dates": 28,
+    "dates": 40,
+    "worst_three_dates": -281.0,
+    "without_best_three": -675.0,
+    "daily_mean_ci": [
+      -24.6753125,
+      16.5375
+    ]
+  },
+  {
+    "rule": "longs",
+    "delay": 1,
+    "cost": 9,
+    "n": 39,
+    "net": -327.0,
+    "expectancy": -8.384615384615385,
+    "drawdown_upper": 790.5,
+    "drawdown_close": 769.0,
+    "active_dates": 28,
+    "dates": 40,
+    "worst_three_dates": -297.5,
+    "without_best_three": -777.0,
+    "daily_mean_ci": [
+      -28.0125,
+      14.037812499999996
+    ]
+  },
+  {
+    "rule": "parent",
+    "delay": 0,
+    "cost": 3,
+    "n": 65,
+    "net": 60.5,
+    "expectancy": 0.9307692307692308,
+    "drawdown_upper": 488.5,
+    "drawdown_close": 458.5,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -362.5,
+    "without_best_three": -479.5,
+    "daily_mean_ci": [
+      -23.850625,
+      26.501562499999977
+    ]
+  },
+  {
+    "rule": "parent",
+    "delay": 0,
+    "cost": 6,
+    "n": 65,
+    "net": -134.5,
+    "expectancy": -2.0692307692307694,
+    "drawdown_upper": 608.5,
+    "drawdown_close": 578.5,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -380.5,
+    "without_best_three": -659.5,
+    "daily_mean_ci": [
+      -28.8140625,
+      21.63812499999999
+    ]
+  },
+  {
+    "rule": "parent",
+    "delay": 0,
+    "cost": 9,
+    "n": 65,
+    "net": -329.5,
+    "expectancy": -5.069230769230769,
+    "drawdown_upper": 728.5,
+    "drawdown_close": 698.5,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -398.5,
+    "without_best_three": -839.5,
+    "daily_mean_ci": [
+      -33.9128125,
+      16.96374999999998
+    ]
+  },
+  {
+    "rule": "parent",
+    "delay": 1,
+    "cost": 3,
+    "n": 65,
+    "net": 299.5,
+    "expectancy": 4.607692307692307,
+    "drawdown_upper": 492.5,
+    "drawdown_close": 444.5,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -427.0,
+    "without_best_three": -216.5,
+    "daily_mean_ci": [
+      -22.8,
+      37.81281249999999
+    ]
+  },
+  {
+    "rule": "parent",
+    "delay": 1,
+    "cost": 6,
+    "n": 65,
+    "net": 104.5,
+    "expectancy": 1.6076923076923078,
+    "drawdown_upper": 525.5,
+    "drawdown_close": 483.5,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -445.0,
+    "without_best_three": -393.5,
+    "daily_mean_ci": [
+      -27.7009375,
+      32.950624999999995
+    ]
+  },
+  {
+    "rule": "parent",
+    "delay": 1,
+    "cost": 9,
+    "n": 65,
+    "net": -90.5,
+    "expectancy": -1.3923076923076922,
+    "drawdown_upper": 577.5,
+    "drawdown_close": 543.0,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -463.0,
+    "without_best_three": -570.5,
+    "daily_mean_ci": [
+      -32.5890625,
+      28.014062499999977
+    ]
+  },
+  {
+    "rule": "always_short",
+    "delay": 0,
+    "cost": 3,
+    "n": 65,
+    "net": 555.5,
+    "expectancy": 8.546153846153846,
+    "drawdown_upper": 301.0,
+    "drawdown_close": 263.5,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -234.0,
+    "without_best_three": 26.5,
+    "daily_mean_ci": [
+      -5.575,
+      35.100937499999986
+    ]
+  },
+  {
+    "rule": "always_short",
+    "delay": 0,
+    "cost": 6,
+    "n": 65,
+    "net": 360.5,
+    "expectancy": 5.546153846153846,
+    "drawdown_upper": 343.0,
+    "drawdown_close": 304.0,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -252.0,
+    "without_best_three": -153.5,
+    "daily_mean_ci": [
+      -10.4128125,
+      29.951562499999977
+    ]
+  },
+  {
+    "rule": "always_short",
+    "delay": 0,
+    "cost": 9,
+    "n": 65,
+    "net": 165.5,
+    "expectancy": 2.546153846153846,
+    "drawdown_upper": 385.0,
+    "drawdown_close": 344.5,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -270.0,
+    "without_best_three": -333.5,
+    "daily_mean_ci": [
+      -15.25,
+      24.838437499999984
+    ]
+  },
+  {
+    "rule": "always_short",
+    "delay": 1,
+    "cost": 3,
+    "n": 65,
+    "net": 414.0,
+    "expectancy": 6.369230769230769,
+    "drawdown_upper": 311.5,
+    "drawdown_close": 292.0,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -315.5,
+    "without_best_three": -70.5,
+    "daily_mean_ci": [
+      -10.539999999999997,
+      31.7
+    ]
+  },
+  {
+    "rule": "always_short",
+    "delay": 1,
+    "cost": 6,
+    "n": 65,
+    "net": 219.0,
+    "expectancy": 3.3692307692307693,
+    "drawdown_upper": 350.5,
+    "drawdown_close": 325.5,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -333.5,
+    "without_best_three": -250.5,
+    "daily_mean_ci": [
+      -15.2625,
+      26.50124999999998
+    ]
+  },
+  {
+    "rule": "always_short",
+    "delay": 1,
+    "cost": 9,
+    "n": 65,
+    "net": 24.0,
+    "expectancy": 0.36923076923076925,
+    "drawdown_upper": 389.5,
+    "drawdown_close": 385.5,
+    "active_dates": 35,
+    "dates": 40,
+    "worst_three_dates": -351.5,
+    "without_best_three": -430.5,
+    "daily_mean_ci": [
+      -20.0128125,
+      21.4
+    ]
+  }
+]

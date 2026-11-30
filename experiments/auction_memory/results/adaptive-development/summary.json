@@ -1,0 +1,104 @@
+[
+  {
+    "rule": "adaptive_sign",
+    "delay": 0,
+    "cost": 3,
+    "n": 48,
+    "net": 1552.5,
+    "expectancy": 32.34375,
+    "drawdown_upper": 879.5,
+    "drawdown_close": 804.0,
+    "active_dates": 29,
+    "dates": 60,
+    "worst_date_net": -294.5,
+    "daily_mean_ci": [
+      0.9164583333333335,
+      51.367499999999986
+    ]
+  },
+  {
+    "rule": "adaptive_sign",
+    "delay": 0,
+    "cost": 6,
+    "n": 48,
+    "net": 1408.5,
+    "expectancy": 29.34375,
+    "drawdown_upper": 909.5,
+    "drawdown_close": 839.0,
+    "active_dates": 29,
+    "dates": 60,
+    "worst_date_net": -297.5,
+    "daily_mean_ci": [
+      -1.1085416666666665,
+      48.45
+    ]
+  },
+  {
+    "rule": "adaptive_sign",
+    "delay": 0,
+    "cost": 9,
+    "n": 48,
+    "net": 1264.5,
+    "expectancy": 26.34375,
+    "drawdown_upper": 939.5,
+    "drawdown_close": 875.0,
+    "active_dates": 29,
+    "dates": 60,
+    "worst_date_net": -300.5,
+    "daily_mean_ci": [
+      -3.292499999999999,
+      45.466875
+    ]
+  },
+  {
+    "rule": "adaptive_sign",
+    "delay": 1,
+    "cost": 3,
+    "n": 46,
+    "net": 1999.5,
+    "expectancy": 43.46739130434783,
+    "drawdown_upper": 631.0,
+    "drawdown_close": 569.5,
+    "active_dates": 29,
+    "dates": 60,
+    "worst_date_net": -188.0,
+    "daily_mean_ci": [
+      9.575,
+      59.525
+    ]
+  },
+  {
+    "rule": "adaptive_sign",
+    "delay": 1,
+    "cost": 6,
+    "n": 46,
+    "net": 1861.5,
+    "expectancy": 40.46739130434783,
+    "drawdown_upper": 655.0,
+    "drawdown_close": 593.5,
+    "active_dates": 29,
+    "dates": 60,
+    "worst_date_net": -191.0,
+    "daily_mean_ci": [
+      7.790833333333334,
+      56.75874999999999
+    ]
+  },
+  {
+    "rule": "adaptive_sign",
+    "delay": 1,
+    "cost": 9,
+    "n": 46,
+    "net": 1723.5,
+    "expectancy": 37.46739130434783,
+    "drawdown_upper": 679.0,
+    "drawdown_close": 617.5,
+    "active_dates": 29,
+    "dates": 60,
+    "worst_date_net": -194.0,
+    "daily_mean_ci": [
+      5.965833333333334,
+      54.01958333333329
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "symbol": "MNQH3",
+    "sha256": "2ddbb4e046a1119a8a482cdaba21fb538e9999a87a7b323aeafeb265e80ee91b"
+  },
+  "admitted_sessions": 39,
+  "admitted_bars": 15210,
+  "ledger_sha256": "3229aaf429b94b29ed9ba0a373fde06b4a3719d5ff31d14209dcc446b16bfffc",
+  "stream_rows": 5046,
+  "ledger_rows": 5046,
+  "matched_unique_keys": 5046,
+  "missing_keys": 0,
+  "extra_keys": 0,
+  "prior_date_count_mismatches": 0,
+  "max_absolute_probability_error": {
+    "phase": 0.0,
+    "flat": 0.0,
+    "local": 0.0,
+    "atr": 0.0
+  },
+  "exact_match": true
+}

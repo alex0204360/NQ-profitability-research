@@ -1,0 +1,227 @@
+{
+  "receipt": {
+    "path": "MNQH3-q1.csv",
+    "sha256": "2ddbb4e046a1119a8a482cdaba21fb538e9999a87a7b323aeafeb265e80ee91b",
+    "symbol": "MNQH3",
+    "instrument_id": 8071,
+    "rtype": 33,
+    "publisher_id": 1,
+    "contract_source_rows": 73534,
+    "timestamp_timezone": "UTC",
+    "timestamp_convention": "minute_start",
+    "session_timezone": "America/New_York",
+    "tick_size": 0.25,
+    "requested_start": "2023-01-03",
+    "requested_end": "2023-02-28",
+    "returned_sessions": 39,
+    "returned_bars": 15210,
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q1-2023.csv?datasetVersionNumber=1"
+  },
+  "coverage": {
+    "2023-01-03": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-04": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-05": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-06": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-09": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-10": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-11": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-12": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-13": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-16": {
+      "count": 210,
+      "quality": "excluded_cash_holiday",
+      "admission": false
+    },
+    "2023-01-17": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-18": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-19": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-20": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-23": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-24": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-25": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-26": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-27": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-30": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-01-31": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-01": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-02": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-03": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-06": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-07": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-08": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-09": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-10": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-13": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-14": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-15": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-16": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-17": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-20": {
+      "count": 210,
+      "quality": "excluded_cash_holiday",
+      "admission": false
+    },
+    "2023-02-21": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-22": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-23": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-24": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-27": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2023-02-28": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    }
+  }
+}

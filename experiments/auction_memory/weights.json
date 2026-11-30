@@ -1,0 +1,13 @@
+{
+  "window": 20,
+  "price_map": [0.25, 0.25, 0.5],
+  "width_map": [1.0, 0.5],
+  "min_width": 0.25,
+  "outer": 1.5,
+  "inside": 1.0,
+  "touch": 1.25,
+  "accept": 1.5,
+  "fail": 0.5,
+  "expiry": 8,
+  "min_close_location": 0.5
+}

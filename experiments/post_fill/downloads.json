@@ -1,0 +1,37 @@
+{
+  "MNQ.csv": {
+    "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/MNQ/MNQ_1min_20260120_20260415.csv",
+    "bytes": 4904282,
+    "sha256": "129623f45308a98a1a345473ac5fe4d03d5d53f7dd177a608d946eb3d3d6ea99"
+  },
+  "MNQ_5min.csv": {
+    "url": "https://raw.githubusercontent.com/axb0306/cme-futures-ohlc/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264/MNQ/MNQ_5min_20260120_20260415.csv",
+    "bytes": 994134,
+    "sha256": "1e42bc9a8a682c19e7cd460ab003b522b8643bda23b70e5f8235633d1ccf08f4"
+  },
+  "mnqh3.csv": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q1-2023.csv?datasetVersionNumber=1",
+    "bytes": 6655947,
+    "sha256": "2ddbb4e046a1119a8a482cdaba21fb538e9999a87a7b323aeafeb265e80ee91b"
+  },
+  "mnqh4.csv": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q1-2024.csv?datasetVersionNumber=1",
+    "bytes": 6983297,
+    "sha256": "9835c5503a7eac9a82230da178cfe059d6084bb3e9030aa52e189ea99739651a"
+  },
+  "mnqm4.csv": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q2-2024.csv?datasetVersionNumber=1",
+    "bytes": 7508099,
+    "sha256": "fbe03d9ff49e461f8c430fe772e32230847546e68219250907a16d95ecff3367"
+  },
+  "z3.csv": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q4-2023.csv?datasetVersionNumber=1",
+    "bytes": 6951785,
+    "sha256": "a5d7bc9c2dcbb055a62d4ba968d0486d43a44bfa050f796f6575c7945b239469"
+  },
+  "z4.csv": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q4-2024.csv?datasetVersionNumber=1",
+    "bytes": 7648205,
+    "sha256": "faad2f3fffb8e19ef93e1866a5c7c9c1102a78f059fc4ba8846e5a13ea8a4308"
+  }
+}

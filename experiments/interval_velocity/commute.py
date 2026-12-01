@@ -74,19 +74,29 @@ def detect(day):
     return events
 
 
-def score(frame,directory):
+def score(frame,directory,dense=False):
     rows = [e for _,day in frame.groupby('date',sort=False) for e in detect(day)]
     events = pd.DataFrame(rows,columns=['date','minute','lane','up_time','down_time','up_volume',
                                         'down_volume','last_side','both','time'])
+    if dense:
+        # Use the time-only pulse's original consumption of the one-use latch.
+        t = events.time
+        keep = ((t.gt(0) & events.up_volume.mul(2).gt(events.down_volume)) |
+                (t.lt(0) & events.down_volume.mul(2).gt(events.up_volume)))
+        events['dense'] = t.where(keep,0)
+        events['complement'] = t.where(~keep,0)
     directory.mkdir(parents=True,exist_ok=True)
     events.to_csv(directory/'activations.csv.gz',index=False)
     g = frame[['date','minute']].merge(events,how='left',on=['date','minute'],validate='one_to_one')
-    main = g.both.fillna(0).astype(int)
+    name_main = 'dense' if dense else 'both'
+    main = g[name_main].fillna(0).astype(int)
     live = main.ne(0)
     metrics = {'paired_central_observations':len(events),'pulses':int(live.sum()),
                'disagree_last':int((live & main.ne(g.last_side)).sum()),'runs':{}}
-    signals = {'both':main,'time':g.time.fillna(0).astype(int),'last':g.last_side.where(live,0),
+    signals = {name_main:main,'time':g.time.fillna(0).astype(int),'last':g.last_side.where(live,0),
                'long':live.astype(int),'short':-live.astype(int),'inverted':-main}
+    if dense:
+        signals['complement'] = g.complement.fillna(0).astype(int)
     trades,days=[],[]
     bars = frame.to_dict('records')
     for name, signal in signals.items():
@@ -112,5 +122,6 @@ if __name__ == '__main__':
     p=argparse.ArgumentParser()
     p.add_argument('source',type=Path)
     p.add_argument('directory',type=Path)
+    p.add_argument('--dense',action='store_true')
     args=p.parse_args()
-    score(pd.read_csv(args.source),args.directory)
+    score(pd.read_csv(args.source),args.directory,args.dense)

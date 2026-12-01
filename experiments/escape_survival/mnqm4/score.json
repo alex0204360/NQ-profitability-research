@@ -1,0 +1,239 @@
+{
+  "passed": false,
+  "rows": [
+    {
+      "rule": "survival",
+      "delay": 0,
+      "cost": 3,
+      "n": 27,
+      "net": 146.5,
+      "expectancy": 5.425925925925926,
+      "drawdown_upper": 466.0,
+      "drawdown_close": 431.0,
+      "dates": 39,
+      "active": 19,
+      "without_best_three": -243.0,
+      "daily_mean_ci": [
+        -12.205448717948716,
+        19.87243589743589
+      ],
+      "paired_net": 277.0,
+      "paired_daily_ci": [
+        -0.3849358974358972,
+        14.577243589743585
+      ]
+    },
+    {
+      "rule": "clock_control",
+      "delay": 0,
+      "cost": 3,
+      "n": 39,
+      "net": -130.5,
+      "expectancy": -3.3461538461538463,
+      "drawdown_upper": 659.5,
+      "drawdown_close": 624.5,
+      "dates": 39,
+      "active": 28,
+      "without_best_three": -520.0,
+      "daily_mean_ci": [
+        -23.603205128205126,
+        16.73076923076923
+      ]
+    },
+    {
+      "rule": "survival",
+      "delay": 0,
+      "cost": 6,
+      "n": 27,
+      "net": 65.5,
+      "expectancy": 2.425925925925926,
+      "drawdown_upper": 508.0,
+      "drawdown_close": 476.0,
+      "dates": 39,
+      "active": 19,
+      "without_best_three": -309.0,
+      "daily_mean_ci": [
+        -14.014102564102563,
+        17.55128205128205
+      ],
+      "paired_net": 313.0,
+      "paired_daily_ci": [
+        0.4358974358974359,
+        15.76923076923077
+      ]
+    },
+    {
+      "rule": "clock_control",
+      "delay": 0,
+      "cost": 6,
+      "n": 39,
+      "net": -247.5,
+      "expectancy": -6.346153846153846,
+      "drawdown_upper": 719.5,
+      "drawdown_close": 687.5,
+      "dates": 39,
+      "active": 28,
+      "without_best_three": -622.0,
+      "daily_mean_ci": [
+        -26.5,
+        13.397756410256406
+      ]
+    },
+    {
+      "rule": "survival",
+      "delay": 0,
+      "cost": 9,
+      "n": 27,
+      "net": -15.5,
+      "expectancy": -0.5740740740740741,
+      "drawdown_upper": 551.0,
+      "drawdown_close": 521.0,
+      "dates": 39,
+      "active": 19,
+      "without_best_three": -375.0,
+      "daily_mean_ci": [
+        -15.846474358974358,
+        15.371794871794872
+      ],
+      "paired_net": 349.0,
+      "paired_daily_ci": [
+        1.2817307692307696,
+        16.94871794871795
+      ]
+    },
+    {
+      "rule": "clock_control",
+      "delay": 0,
+      "cost": 9,
+      "n": 39,
+      "net": -364.5,
+      "expectancy": -9.346153846153847,
+      "drawdown_upper": 780.5,
+      "drawdown_close": 750.5,
+      "dates": 39,
+      "active": 28,
+      "without_best_three": -724.0,
+      "daily_mean_ci": [
+        -29.32179487179487,
+        10.102564102564102
+      ]
+    },
+    {
+      "rule": "survival",
+      "delay": 1,
+      "cost": 3,
+      "n": 27,
+      "net": 214.5,
+      "expectancy": 7.944444444444445,
+      "drawdown_upper": 440.5,
+      "drawdown_close": 418.5,
+      "dates": 39,
+      "active": 19,
+      "without_best_three": -182.0,
+      "daily_mean_ci": [
+        -9.884935897435897,
+        20.371794871794872
+      ],
+      "paired_net": 247.0,
+      "paired_daily_ci": [
+        1.4743589743589745,
+        11.257051282051274
+      ]
+    },
+    {
+      "rule": "clock_control",
+      "delay": 1,
+      "cost": 3,
+      "n": 39,
+      "net": -32.5,
+      "expectancy": -0.8333333333333334,
+      "drawdown_upper": 569.5,
+      "drawdown_close": 547.5,
+      "dates": 39,
+      "active": 28,
+      "without_best_three": -429.0,
+      "daily_mean_ci": [
+        -18.384935897435895,
+        15.987499999999995
+      ]
+    },
+    {
+      "rule": "survival",
+      "delay": 1,
+      "cost": 6,
+      "n": 27,
+      "net": 133.5,
+      "expectancy": 4.944444444444445,
+      "drawdown_upper": 482.5,
+      "drawdown_close": 460.5,
+      "dates": 39,
+      "active": 19,
+      "without_best_three": -248.0,
+      "daily_mean_ci": [
+        -11.692307692307692,
+        18.025641025641026
+      ],
+      "paired_net": 283.0,
+      "paired_daily_ci": [
+        2.2051282051282053,
+        12.5
+      ]
+    },
+    {
+      "rule": "clock_control",
+      "delay": 1,
+      "cost": 6,
+      "n": 39,
+      "net": -149.5,
+      "expectancy": -3.8333333333333335,
+      "drawdown_upper": 629.5,
+      "drawdown_close": 607.5,
+      "dates": 39,
+      "active": 28,
+      "without_best_three": -531.0,
+      "daily_mean_ci": [
+        -21.192628205128205,
+        12.795512820512812
+      ]
+    },
+    {
+      "rule": "survival",
+      "delay": 1,
+      "cost": 9,
+      "n": 27,
+      "net": 52.5,
+      "expectancy": 1.9444444444444444,
+      "drawdown_upper": 524.5,
+      "drawdown_close": 502.5,
+      "dates": 39,
+      "active": 19,
+      "without_best_three": -314.0,
+      "daily_mean_ci": [
+        -13.564423076923076,
+        15.756410256410257
+      ],
+      "paired_net": 319.0,
+      "paired_daily_ci": [
+        2.871474358974359,
+        13.705448717948713
+      ]
+    },
+    {
+      "rule": "clock_control",
+      "delay": 1,
+      "cost": 9,
+      "n": 39,
+      "net": -266.5,
+      "expectancy": -6.833333333333333,
+      "drawdown_upper": 689.5,
+      "drawdown_close": 667.5,
+      "dates": 39,
+      "active": 28,
+      "without_best_three": -633.0,
+      "daily_mean_ci": [
+        -23.987499999999997,
+        9.58974358974359
+      ]
+    }
+  ]
+}

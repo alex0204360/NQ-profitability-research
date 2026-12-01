@@ -1,0 +1,248 @@
+{
+  "receipt": {
+    "path": "MNQM4.csv",
+    "sha256": "fbe03d9ff49e461f8c430fe772e32230847546e68219250907a16d95ecff3367",
+    "symbol": "MNQM4",
+    "instrument_id": 10,
+    "rtype": 33,
+    "publisher_id": 1,
+    "contract_source_rows": 81689,
+    "timestamp_timezone": "UTC",
+    "timestamp_convention": "minute_start",
+    "session_timezone": "America/New_York",
+    "tick_size": 0.25,
+    "requested_start": "2024-04-01",
+    "requested_end": "2024-05-31",
+    "returned_sessions": 44,
+    "returned_bars": 17160,
+    "url": "https://www.kaggle.com/api/v1/datasets/download/brandenmorris/mnq-1m-q4-2022-q4-2025-ts-ohlcv-sym/mnq-1m%2Fmnq-q2-2024.csv?datasetVersionNumber=1",
+    "bytes": 7508099
+  },
+  "coverage": {
+    "2024-04-01": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-02": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-03": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-04": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-05": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-08": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-09": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-10": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-11": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-12": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-15": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-16": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-17": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-18": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-19": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-22": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-23": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-24": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-25": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-26": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-29": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-04-30": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-01": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-02": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-03": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-06": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-07": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-08": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-09": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-10": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-13": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-14": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-15": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-16": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-17": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-20": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-21": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-22": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-23": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-24": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-27": {
+      "count": 210,
+      "quality": "incomplete_session_210_of_390",
+      "admission": false
+    },
+    "2024-05-28": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-29": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-30": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    },
+    "2024-05-31": {
+      "count": 390,
+      "quality": "complete_390_exact_et_grid",
+      "admission": true
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "sessions": 60,
+  "pulses": 455,
+  "positive_pulses": 241,
+  "endpoint_differs": 9,
+  "feasible_fraction": 0.5124645892351275,
+  "state_occupied_fraction": 0.021671388101983,
+  "runs": {
+    "neuron_d0_c3": {
+      "n": 392,
+      "net": -604.0,
+      "expectancy": -1.5408163265306123,
+      "drawdown_upper": 2045.5,
+      "drawdown_close": 2003.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -1772.0
+    },
+    "neuron_d0_c6": {
+      "n": 392,
+      "net": -1780.0,
+      "expectancy": -4.540816326530612,
+      "drawdown_upper": 2447.5,
+      "drawdown_close": 2405.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -2888.0
+    },
+    "neuron_d0_c9": {
+      "n": 392,
+      "net": -2956.0,
+      "expectancy": -7.540816326530612,
+      "drawdown_upper": 3494.0,
+      "drawdown_close": 3450.5,
+      "active_dates": 60,
+      "net_less_top3_dates": -4004.0
+    },
+    "neuron_d1_c3": {
+      "n": 383,
+      "net": -2057.0,
+      "expectancy": -5.370757180156658,
+      "drawdown_upper": 2694.0,
+      "drawdown_close": 2657.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -3229.0
+    },
+    "neuron_d1_c6": {
+      "n": 383,
+      "net": -3206.0,
+      "expectancy": -8.370757180156659,
+      "drawdown_upper": 3596.0,
+      "drawdown_close": 3552.5,
+      "active_dates": 60,
+      "net_less_top3_dates": -4321.0
+    },
+    "neuron_d1_c9": {
+      "n": 383,
+      "net": -4355.0,
+      "expectancy": -11.370757180156659,
+      "drawdown_upper": 4628.0,
+      "drawdown_close": 4584.5,
+      "active_dates": 60,
+      "net_less_top3_dates": -5413.0
+    },
+    "endpoint_d0_c3": {
+      "n": 392,
+      "net": -248.0,
+      "expectancy": -0.6326530612244898,
+      "drawdown_upper": 1982.5,
+      "drawdown_close": 1890.5,
+      "active_dates": 60,
+      "net_less_top3_dates": -1416.0
+    },
+    "endpoint_d0_c6": {
+      "n": 392,
+      "net": -1424.0,
+      "expectancy": -3.63265306122449,
+      "drawdown_upper": 2389.0,
+      "drawdown_close": 2317.5,
+      "active_dates": 60,
+      "net_less_top3_dates": -2532.0
+    },
+    "endpoint_d0_c9": {
+      "n": 392,
+      "net": -2600.0,
+      "expectancy": -6.63265306122449,
+      "drawdown_upper": 3394.0,
+      "drawdown_close": 3334.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -3648.0
+    },
+    "endpoint_d1_c3": {
+      "n": 383,
+      "net": -1833.0,
+      "expectancy": -4.785900783289817,
+      "drawdown_upper": 2628.0,
+      "drawdown_close": 2593.5,
+      "active_dates": 60,
+      "net_less_top3_dates": -2970.0
+    },
+    "endpoint_d1_c6": {
+      "n": 383,
+      "net": -2982.0,
+      "expectancy": -7.785900783289817,
+      "drawdown_upper": 3453.0,
+      "drawdown_close": 3412.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -4062.0
+    },
+    "endpoint_d1_c9": {
+      "n": 383,
+      "net": -4131.0,
+      "expectancy": -10.785900783289817,
+      "drawdown_upper": 4479.0,
+      "drawdown_close": 4438.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -5154.0
+    },
+    "inverted_d0_c3": {
+      "n": 392,
+      "net": -1748.0,
+      "expectancy": -4.459183673469388,
+      "drawdown_upper": 2581.5,
+      "drawdown_close": 2563.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -2630.5
+    },
+    "inverted_d0_c6": {
+      "n": 392,
+      "net": -2924.0,
+      "expectancy": -7.459183673469388,
+      "drawdown_upper": 3319.0,
+      "drawdown_close": 3306.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -3731.5
+    },
+    "inverted_d0_c9": {
+      "n": 392,
+      "net": -4100.0,
+      "expectancy": -10.459183673469388,
+      "drawdown_upper": 4345.0,
+      "drawdown_close": 4333.5,
+      "active_dates": 60,
+      "net_less_top3_dates": -4832.5
+    },
+    "inverted_d1_c3": {
+      "n": 383,
+      "net": -241.0,
+      "expectancy": -0.6292428198433421,
+      "drawdown_upper": 1492.5,
+      "drawdown_close": 1471.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -1394.5
+    },
+    "inverted_d1_c6": {
+      "n": 383,
+      "net": -1390.0,
+      "expectancy": -3.629242819843342,
+      "drawdown_upper": 2032.0,
+      "drawdown_close": 1989.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -2480.5
+    },
+    "inverted_d1_c9": {
+      "n": 383,
+      "net": -2539.0,
+      "expectancy": -6.629242819843342,
+      "drawdown_upper": 2894.5,
+      "drawdown_close": 2855.0,
+      "active_dates": 60,
+      "net_less_top3_dates": -3566.5
+    }
+  }
+}

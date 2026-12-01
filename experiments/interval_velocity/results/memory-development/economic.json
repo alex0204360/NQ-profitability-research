@@ -1,0 +1,164 @@
+{
+  "mirror_d0_c3": {
+    "n": 1,
+    "net": -102.5,
+    "expectancy": -102.5,
+    "drawdown_upper": 212.5,
+    "drawdown_close": 148.0,
+    "active_dates": 1,
+    "net_less_top3_dates": -102.5
+  },
+  "mirror_d0_c6": {
+    "n": 1,
+    "net": -105.5,
+    "expectancy": -105.5,
+    "drawdown_upper": 212.5,
+    "drawdown_close": 149.5,
+    "active_dates": 1,
+    "net_less_top3_dates": -105.5
+  },
+  "mirror_d0_c9": {
+    "n": 1,
+    "net": -108.5,
+    "expectancy": -108.5,
+    "drawdown_upper": 212.5,
+    "drawdown_close": 151.0,
+    "active_dates": 1,
+    "net_less_top3_dates": -108.5
+  },
+  "mirror_d1_c3": {
+    "n": 1,
+    "net": -91.5,
+    "expectancy": -91.5,
+    "drawdown_upper": 212.5,
+    "drawdown_close": 145.5,
+    "active_dates": 1,
+    "net_less_top3_dates": -91.5
+  },
+  "mirror_d1_c6": {
+    "n": 1,
+    "net": -94.5,
+    "expectancy": -94.5,
+    "drawdown_upper": 212.5,
+    "drawdown_close": 145.5,
+    "active_dates": 1,
+    "net_less_top3_dates": -94.5
+  },
+  "mirror_d1_c9": {
+    "n": 1,
+    "net": -97.5,
+    "expectancy": -97.5,
+    "drawdown_upper": 212.5,
+    "drawdown_close": 145.5,
+    "active_dates": 1,
+    "net_less_top3_dates": -97.5
+  },
+  "inverted_d0_c3": {
+    "n": 1,
+    "net": 96.5,
+    "expectancy": 96.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 48.5,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "inverted_d0_c6": {
+    "n": 1,
+    "net": 93.5,
+    "expectancy": 93.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 50.0,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "inverted_d0_c9": {
+    "n": 1,
+    "net": 90.5,
+    "expectancy": 90.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 51.5,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "inverted_d1_c3": {
+    "n": 1,
+    "net": 85.5,
+    "expectancy": 85.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 46.0,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "inverted_d1_c6": {
+    "n": 1,
+    "net": 82.5,
+    "expectancy": 82.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 47.5,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "inverted_d1_c9": {
+    "n": 1,
+    "net": 79.5,
+    "expectancy": 79.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 49.0,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "endpoint_d0_c3": {
+    "n": 1,
+    "net": 96.5,
+    "expectancy": 96.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 48.5,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "endpoint_d0_c6": {
+    "n": 1,
+    "net": 93.5,
+    "expectancy": 93.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 50.0,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "endpoint_d0_c9": {
+    "n": 1,
+    "net": 90.5,
+    "expectancy": 90.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 51.5,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "endpoint_d1_c3": {
+    "n": 1,
+    "net": 85.5,
+    "expectancy": 85.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 46.0,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "endpoint_d1_c6": {
+    "n": 1,
+    "net": 82.5,
+    "expectancy": 82.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 47.5,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  },
+  "endpoint_d1_c9": {
+    "n": 1,
+    "net": 79.5,
+    "expectancy": 79.5,
+    "drawdown_upper": 130.0,
+    "drawdown_close": 49.0,
+    "active_dates": 1,
+    "net_less_top3_dates": 0.0
+  }
+}

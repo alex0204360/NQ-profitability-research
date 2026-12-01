@@ -1,0 +1,29 @@
+{
+  "matched_signals": 204,
+  "only_next": 6,
+  "only_delayed": 2,
+  "net_delayed_minus_next": -741.5,
+  "matched_entry_effect": -856.5,
+  "matched_exit_effect": 106.5,
+  "omitted_effect": -7.0,
+  "additional_effect": 15.5,
+  "mean_matched_worse_schedule_reserve": 12.529411764705882,
+  "mean_daily_net_95": {
+    "0": [
+      -0.900833333333333,
+      55.95
+    ],
+    "1": [
+      -17.3,
+      45.48416666666665
+    ]
+  },
+  "mean_daily_delayed_minus_next_95": [
+    -27.950208333333332,
+    3.6918749999999974
+  ],
+  "breakeven_round_trip_cost": {
+    "0": 16.5,
+    "1": 13.04611650485437
+  }
+}
